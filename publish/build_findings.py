@@ -232,11 +232,16 @@ for f in F:
         f['照会'] = ('期限までに回答なし・資料の改訂あり' if _dl and _dtm.date.today().isoformat() > _dl else '照会中・資料の改訂あり')
 # 決着（publish/settled.tsv。2026-11-29）：公表元が記録の箇所を直した（回答の有無を問わない）と LLM の段が資料で確かめた記録。
 # 列：id・日付（直ったことを検出した日）・決着（公表元が訂正）・回答（あり／なし）・説明（何がどう直ったか。資料の引用だけ）。ここに行があれば照会の状態をこれで置き換える。
+_SE = _json.load(open('publish/settled_evidence.json', encoding='utf-8')) if os.path.exists('publish/settled_evidence.json') else {}
 _ST = {r['id']: r for r in csv.DictReader(open('publish/settled.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/settled.tsv') else {}
 for f in F:
     if f['id'] in _ST:
         r = _ST[f['id']]; f['決着'] = dict(r)
-        f['照会'] = f"{r['決着']}（{'回答あり' if r['回答'] == 'あり' else '回答なし'}）"
+        # 2026-11-30：機械で確かめた事実（crawl/settle_evidence.py）を付け、照会の期限を過ぎて回答がなければ、照会文で約束した言い方に変える
+        f['決着']['証拠'] = _SE.get(f['id'])
+        _dl = f.get('期限') or (_SENT or {}).get('deadline')
+        _late = r['回答'] != 'あり' and _dl and _dtm.date.today().isoformat() > _dl
+        f['照会'] = f"{r['決着']}（{'回答あり' if r['回答'] == 'あり' else ('30日までに回答なし' if _late else '回答なし')}）"
 import csv as _csv
 
 _R = {r['id']: r for r in _csv.DictReader(open('publish/headlines.tsv'), delimiter='\t')}

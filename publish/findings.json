@@ -1318,7 +1318,25 @@
    "日付": "2026-11-30",
    "決着": "公表元が訂正",
    "回答": "なし",
-   "説明": "報道発表ページ（https://www.mlit.go.jp/report/press/joho04_hh_001301.html）の日付。前の版（2026-11-22 の写し）：「令和6年5月13日」。新しい版（2026-11-29 の写し）：「令和7年5月13日」。"
+   "説明": "報道発表ページ（https://www.mlit.go.jp/report/press/joho04_hh_001301.html）の日付。前の版（2026-11-22 の写し）：「令和6年5月13日」。新しい版（2026-11-29 の写し）：「令和7年5月13日」。",
+   "証拠": {
+    "url": "https://www.mlit.go.jp/report/press/joho04_hh_001301.html",
+    "detected_crawl": "2026-11-29",
+    "previous_crawl": "2026-11-22",
+    "sha256_old": "aa8ab2cf34766bd7621124d7d82bfdb405e8756ee6435f5c10d4d71a17583c26",
+    "sha256_new": "4e614da62f8ac0791fdba84f68d877268ba1e1f6e140a84f2b0c3a517357f15c",
+    "removed": [
+     "令和6年5月13日"
+    ],
+    "added": [
+     "令和7年5月13日"
+    ],
+    "changed_lines": 1,
+    "notice": "なし",
+    "notice_lines": [],
+    "wayback_before": "https://web.archive.org/web/20261122092847/https://www.mlit.go.jp/report/press/joho04_hh_001301.html",
+    "wayback_after": "https://web.archive.org/web/20261128204846/https://www.mlit.go.jp/report/press/joho04_hh_001301.html"
+   }
   },
   "見出し": "建設工事受注動態統計 令和6年度計の報道発表ページの日付が「令和6年5月13日」（資料は令和7年5月13日）",
   "影響": 1

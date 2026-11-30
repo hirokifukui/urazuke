@@ -1,0 +1,20 @@
+{
+ "KJ-I1": {
+  "url": "https://www.mlit.go.jp/report/press/joho04_hh_001301.html",
+  "detected_crawl": "2026-11-29",
+  "previous_crawl": "2026-11-22",
+  "sha256_old": "aa8ab2cf34766bd7621124d7d82bfdb405e8756ee6435f5c10d4d71a17583c26",
+  "sha256_new": "4e614da62f8ac0791fdba84f68d877268ba1e1f6e140a84f2b0c3a517357f15c",
+  "removed": [
+   "令和6年5月13日"
+  ],
+  "added": [
+   "令和7年5月13日"
+  ],
+  "changed_lines": 1,
+  "notice": "なし",
+  "notice_lines": [],
+  "wayback_before": "https://web.archive.org/web/20261122092847/https://www.mlit.go.jp/report/press/joho04_hh_001301.html",
+  "wayback_after": "https://web.archive.org/web/20261128204846/https://www.mlit.go.jp/report/press/joho04_hh_001301.html"
+ }
+}

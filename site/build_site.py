@@ -125,7 +125,7 @@ ol.flow li:not(:last-child)::after{content:"";position:absolute;right:-1.05rem;t
 ol.flow .fn{font-size:.75rem;color:var(--sub);letter-spacing:.1em}
 ol.flow b{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:1.15rem;letter-spacing:.08em}
 ol.flow li span:last-child{font-size:.82rem;color:var(--sub);line-height:1.6}
-p.loop{margin:.9rem 0 0;font-size:.9rem;color:var(--sub)}p.loop b{color:var(--acc);font-weight:600}
+ol.tl{list-style:none;margin:.6rem 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 0}ol.tl li{display:flex;flex-direction:column;padding:.2rem 1rem .2rem .7rem;border-left:2px solid var(--acc);font-size:.85rem}ol.tl li b{font-family:"Hiragino Mincho ProN",serif;font-size:1.05rem;font-weight:600}ol.tl li span{color:var(--sub)}ol.tl li.open{border-left-style:dashed}p.loop{margin:.9rem 0 0;font-size:.9rem;color:var(--sub)}p.loop b{color:var(--acc);font-weight:600}
 .why{margin:2.6rem 0 0;padding:1.3rem 1.5rem;border-left:3px solid var(--acc);background:var(--paper)}
 .why b{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;letter-spacing:.08em}.why p{margin:.4rem 0 0;max-width:40em}
 .nums.top{margin:2.6rem 0 0}
@@ -616,12 +616,45 @@ RECS = (f'<p class="muted">重点領域の記録 {len(INSCOPE)} 件（ほかに�
 TIERS = ''
 # 確かめたことの説明（何と何を照合したか）。数は verified.json から。説明つきの食い違いは、件数が想定と同じときだけ説明を出す
 STAGE_OF = lambda f: 3 if f['照会'].startswith('公表元が訂正') else {'未照会': 0, '未照会（追加の照会を送る前）': 0, '照会中': 1, '照会中・資料の改訂あり': 1, '回答あり': 2, '期限までに回答なし': 2, '期限までに回答なし・資料の改訂あり': 2}.get(f['照会'], 1)
-def setblock(f):
-    """決着（publish/settled.tsv。2026-11-29）：公表元が記録の箇所を直したこと。回答がないまま直された場合も同じに出す。判定の言葉は付けない。"""
+def setblock(f, en=False):
+    """決着（publish/settled.tsv。2026-11-29）：公表元が記録の箇所を直したこと。判定の言葉は付けない。
+    2026-11-30：日付の並び（照会→前の写し→変更の検出→回答）、取得元の告知の有無、変わった行、前後の写し（ハッシュ・Wayback）を事実だけで並べる。
+    回答がない間は、照会からの日数を毎週の build で数え続ける（crawl/settle_evidence.py が publish/settled_evidence.json を作る）。"""
     d = f.get('決着')
     if not d: return ''
-    return (f'<h2>決着</h2><p><b>{e(d["決着"])}</b>（{e(d["日付"])} に検出。照会への回答は{"あり" if d["回答"] == "あり" else "なし"}）</p>'
-            + (f'<p class="muted">{e(d["説明"])}</p>' if d.get('説明') else ''))
+    v = d.get('証拠') or {}
+    q0, dl = f.get('照会日', ''), f.get('期限', '')
+    ans = d['回答'] == 'あり'
+    def _days(a, b):
+        try: return (_dt.date.fromisoformat(b) - _dt.date.fromisoformat(a)).days
+        except Exception: return None
+    det = v.get('detected_crawl', d['日付'])
+    dd, nd = _days(q0, det), _days(q0, _dt.date.today().isoformat())
+    if en:
+        st = [(q0, 'Inquiry sent', ''), (v.get('previous_crawl', ''), 'Our weekly copy: unchanged', ''),
+              (det, 'Change detected in our weekly copy' + (f' ({dd} days after the inquiry)' if dd is not None else ''), ''),
+              ('Received' if ans else 'None', 'Response to the inquiry' + ('' if ans or nd is None else f' ({nd} days since the inquiry; deadline {dl}; any response will be added)'), '' if ans else 'open')]
+        head = '<h2>Settled</h2><p><b>Corrected by the publisher</b></p>'
+        body = (f'<p>Notice of this change on the source page (correction, update, replacement): <b>{"yes" if v.get("notice") == "あり" else "none"}</b>'
+                + (f'. Lines changed in the page text: {v["changed_lines"]}' if v.get('changed_lines') else '') + '.</p>') if v else ''
+    else:
+        st = [(q0, '照会', ''), (v.get('previous_crawl', ''), '巡回の写し：前の版のまま', ''),
+              (det, '巡回の写しで変更を検出' + (f'（照会から {dd} 日）' if dd is not None else ''), ''),
+              ('あり' if ans else 'なし', '照会への回答' + ('' if ans or nd is None else f'（照会から {nd} 日。期限の目安 {dl}。回答があれば追記します）'), '' if ans else 'open')]
+        head = f'<h2>決着</h2><p><b>{e(d["決着"])}</b></p>'
+        body = f'<p class="muted">{e(d["説明"])}</p>' if d.get('説明') and not v else ''
+        if v:
+            body = (f'<p>取得元のページに、この変更についての告知（訂正・更新・差替などの記載）：<b>{"あり" if v.get("notice") == "あり" else "なし"}</b>'
+                    + (f'。ページの本文で変わったのは {v["changed_lines"]} 行' if v.get('changed_lines') else '') + '。</p>'
+                    + ''.join(f'<div class="qt"><span class="muted">前の版</span><br>{e(x)}</div>' for x in v.get('removed', [])[:3])
+                    + ''.join(f'<div class="qt"><span class="muted">新しい版</span><br>{e(x)}</div>' for x in v.get('added', [])[:3])
+                    + f'<p class="muted"><a href="{e(v["url"])}">取得元のページ</a>'
+                    + (f'　<a href="{e(v["wayback_before"])}">前の版の写し（Wayback Machine）</a>' if v.get('wayback_before') else '')
+                    + (f'　<a href="{e(v["wayback_after"])}">新しい版の写し（Wayback Machine）</a>' if v.get('wayback_after') else '')
+                    + f'<br>SHA-256　前 <code>{e(v["sha256_old"][:16])}…</code>　後 <code>{e(v["sha256_new"][:16])}…</code>'
+                    + '<br>告知の有無は、新しい版で足された文に「修正・訂正・更新・正誤・差替・差し替・変更」があるかを機械で見たものです（前の版からある文は数えません）。</p>')
+    li = ''.join(f'<li class="{c}"><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b, c in st if a)
+    return head + f'<ol class="tl">{li}</ol>' + body
 def revblock(f):
     """資料の差し替え（publish/revisions.json）。判定はせず、検出日・資料・引用した箇所の前後・改訂前の写しを並べる（2026-11-20）。"""
     R_ = f.get('改訂') or []
@@ -1103,7 +1136,7 @@ for f in F:
 <dt>Withdrawal condition</dt><dd>{inline(ftr(f, '撤回の条件'))}</dd>
 <dt>Addressee of inquiry</dt><dd>{inline(ftr(f, '照会先'))}　<a href="../../inquiries.html#{qslug(_fname(f['照会先']))}">inquiry letter (Japanese only)</a></dd><dt>Inquiry status</dt><dd>{inline(ftr(f, '照会'))}</dd></dl></div>
 {CV.block(f['id'], 'en', lambda x, _i=f['id']: T(x, CV.SRC, 'cit-' + _i))}
-{('<h2>Settled</h2><p><b>Corrected by the publisher</b> (detected ' + e(f['決着']['日付']) + '; ' + ('a response was received' if f['決着']['回答'] == 'あり' else 'no response to the inquiry') + ')</p>') if f.get('決着') else ''}<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').'} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
+{setblock(f, en=True)}<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else (('Inquiry sent ' + f.get('照会日', '') + '. ' + ('' if f['決着']['回答'] == 'あり' else 'No response to the inquiry.')) if f.get('決着') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').')} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
 {sens(f, True)}<h2>History</h2><ul>{hist(f, True)[0]}</ul>""")
 # 統計
 def _row_en(s):
