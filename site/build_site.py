@@ -125,7 +125,7 @@ ol.flow li:not(:last-child)::after{content:"";position:absolute;right:-1.05rem;t
 ol.flow .fn{font-size:.75rem;color:var(--sub);letter-spacing:.1em}
 ol.flow b{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:1.15rem;letter-spacing:.08em}
 ol.flow li span:last-child{font-size:.82rem;color:var(--sub);line-height:1.6}
-ol.tl{list-style:none;margin:.6rem 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 0}ol.tl li{display:flex;flex-direction:column;padding:.2rem 1rem .2rem .7rem;border-left:2px solid var(--acc);font-size:.85rem}ol.tl li b{font-family:"Hiragino Mincho ProN",serif;font-size:1.05rem;font-weight:600}ol.tl li span{color:var(--sub)}ol.tl li.open{border-left-style:dashed}p.loop{margin:.9rem 0 0;font-size:.9rem;color:var(--sub)}p.loop b{color:var(--acc);font-weight:600}
+table.resp td.rk{font-size:.8rem;line-height:1.5}table.resp td.rk b{font-family:"Hiragino Mincho ProN",serif;font-size:1rem;margin-right:.3rem}table.resp td.z{color:var(--sub);text-align:center}table.resp td.fix b,table.resp td.late b{color:var(--acc)}table.resp tr.rsum td{border-top:2px solid var(--line,#ccc)}ol.tl{list-style:none;margin:.6rem 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 0}ol.tl li{display:flex;flex-direction:column;padding:.2rem 1rem .2rem .7rem;border-left:2px solid var(--acc);font-size:.85rem}ol.tl li b{font-family:"Hiragino Mincho ProN",serif;font-size:1.05rem;font-weight:600}ol.tl li span{color:var(--sub)}ol.tl li.open{border-left-style:dashed}p.loop{margin:.9rem 0 0;font-size:.9rem;color:var(--sub)}p.loop b{color:var(--acc);font-weight:600}
 .why{margin:2.6rem 0 0;padding:1.3rem 1.5rem;border-left:3px solid var(--acc);background:var(--paper)}
 .why b{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;letter-spacing:.08em}.why p{margin:.4rem 0 0;max-width:40em}
 .nums.top{margin:2.6rem 0 0}
@@ -816,7 +816,36 @@ kinds = sorted({f['区分'].split('（')[0] for f in F}); stats = sorted({f['統
 _rowj = lambda f: f'<tr data-v="{f["影響"]}" data-k="{e(f["区分"].split("（")[0])}" data-s="{e(f["統計"].split("（")[0])}" data-d="{STATE(f)}"><td><a href="{f["id"]}.html">{f["id"]}</a></td><td class="lv{f["影響"]}">{LV[f["影響"]][0]}</td><td>{tag(f["区分"])}</td><td>{e(f["統計"].split("（")[0])}</td><td>{e(HEAD(f))}</td><td class="muted">{e(f["確実さ"])}</td><td class="muted">{ST_JA[STATE(f)]}</td><td class="muted">{e(f["照会"])}</td></tr>'
 rows = type_rows(_rowj, F)
 opts = lambda xs: ''.join(f'<option>{e(x)}</option>' for x in xs)
+# 照会への対応の一覧（2026-11-30）。照会先（省庁・局）ごとに、照会の状態を事実の区分だけで数え、記録の ID を並べる。意図の言葉は使わない。
+RESP_COLS = [('ans', '回答あり', 'Responded'), ('fix', '回答なしで訂正', 'Corrected without responding'),
+             ('late', '期限までに回答なし', 'No response by the deadline'), ('wait', '回答待ち（期限前）', 'Awaiting response (before deadline)'),
+             ('none', '未照会', 'Not yet sent')]
+def resp_kind(f):
+    q, d = f['照会'], f.get('決着')
+    if q.startswith('未照会'): return 'none'
+    if (d and d['回答'] == 'あり') or q.startswith('回答あり'): return 'ans'
+    if d: return 'fix'
+    if q.startswith('期限までに回答なし'): return 'late'
+    return 'wait'
+def resp_table(en=False):
+    g = {}
+    for f in F:
+        k = ' '.join(f['照会先'].split()[:2]); g.setdefault(k, {c[0]: [] for c in RESP_COLS})[resp_kind(f)].append(f['id'])
+    tot = {c[0]: sum(len(v[c[0]]) for v in g.values()) for c in RESP_COLS}
+    cols = [c for c in RESP_COLS if c[0] in ('ans', 'fix', 'late', 'wait') or tot[c[0]]]
+    nm = (lambda c: c[2]) if en else (lambda c: c[1])
+    cell = lambda ids, k: (f'<td class="rk {k}"><b>{len(ids)}</b> ' + ' '.join(f'<a href="{x}.html">{x}</a>' for x in ids) + '</td>') if ids else '<td class="rk z">–</td>'
+    def _ord(kv):
+        v = kv[1]; return (-len(v['fix']), -len(v['late']), -len(v['ans']), -sum(map(len, v.values())), kv[0])
+    rows = ''.join(f'<tr><td>{e(T(k, "records/index") if en else k)}</td>' + ''.join(cell(v[c[0]], c[0]) for c in cols) + '</tr>' for k, v in sorted(g.items(), key=_ord))
+    sums = '<tr class="rsum"><td>' + ('Total' if en else '計') + '</td>' + ''.join(f'<td class="rk {c[0]}"><b>{tot[c[0]]}</b></td>' for c in cols) + '</tr>'
+    lead = ('<p class="muted">Each record\'s inquiry, counted by the office it was sent to. "Corrected without responding": the publisher changed the cited passage while no response to the inquiry had arrived (see each record for the dates and before/after copies). Deadline: 30 days after the inquiry.</p>'
+            if en else '<p class="muted">記録ごとの照会を、照会先ごとに数えています。「回答なしで訂正」は、照会への回答が届かないまま、公表元が記録の箇所を直したものです（日付と前後の写しは各記録のページに）。期限は照会日から30日です。</p>')
+    return (('<h2>Responses to inquiries</h2>' if en else '<h2>照会への対応</h2>') + lead
+            + '<div class="tw"><table class="resp"><tr><th>' + ('Sent to' if en else '照会先') + '</th>' + ''.join(f'<th>{nm(c)}</th>' for c in cols) + '</tr>' + rows + sums + '</table></div>')
+
 page('records/index.html', '記録', f"""<h1>記録</h1><p class="muted">{len(F)} 件。区分は「進め方」、確実さ・確認の状態は「方法」を参照。</p>
+{resp_table()}<h2>記録の一覧</h2>
 <div class="filters"><select id="fv" aria-label="影響で絞り込む"><option value="">影響：すべて</option><option value="3">影響 大：結論・指標</option><option value="2">影響 中：値の食い違い</option><option value="1">影響 小：形式の不備</option></select><select id="fk" aria-label="区分で絞り込む"><option value="">区分：すべて</option>{opts(kinds)}</select><select id="fs" aria-label="統計で絞り込む"><option value="">統計：すべて</option>{opts(stats)}</select><select id="fd" aria-label="確認の状態で絞り込む"><option value="">確認の状態：すべて</option>{ST_OPTS_JA}</select></div>
 <table id="t"><tr><th>ID</th><th>影響</th><th>区分</th><th>統計</th><th>見出し</th><th>確実さ</th><th>確認の状態</th><th>照会</th></tr>{rows}</table>
 <script>const f=()=>{{const v=fv.value,k=fk.value,s=fs.value,d=fd.value;document.querySelectorAll('#t tr[data-k]').forEach(r=>{{r.style.display=(!v||r.dataset.v==v)&&(!k||r.dataset.k==k)&&(!s||r.dataset.s==s)&&(!d||r.dataset.d==d)?'':'none'}})}};[fv,fk,fs,fd].forEach(x=>x.onchange=f)</script>""")
@@ -1117,6 +1146,7 @@ kinds_en = sorted({kind_en(f['区分']) for f in F}); stats_en = sorted({stat_sh
 _rowe = lambda f: f'<tr data-v="{f["影響"]}" data-k="{e(kind_en(f["区分"]))}" data-s="{e(stat_short_en(f))}" data-d="{STATE(f)}"><td><a href="{f["id"]}.html">{f["id"]}</a></td><td class="lv{f["影響"]}">{LV_EN[f["影響"]][0].replace("Impact: ", "")}</td><td>{tag_en(f["区分"])}</td><td>{e(stat_short_en(f))}</td><td>{inline(ftr(f, "見出し"))}</td><td class="muted">{inline(ftr(f, "確実さ"))}</td><td class="muted">{ST_EN[STATE(f)]}</td><td class="muted">{inline(ftr(f, "照会"))}</td></tr>'
 rows_en = type_rows(_rowe, F, True)
 page_en('records/index.html', 'Records', f"""<h1>Records</h1><p class="muted">{len(F)} records. For categories see Process; for certainty and verification status see Methods.</p>
+{resp_table(en=True)}<h2>All records</h2>
 <div class="filters"><select id="fv" aria-label="Filter by impact"><option value="">Impact: all</option><option value="3">High: conclusions and indicators</option><option value="2">Medium: values disagree</option><option value="1">Low: format defects</option></select><select id="fk" aria-label="Filter by category"><option value="">Category: all</option>{opts(kinds_en)}</select><select id="fs" aria-label="Filter by statistic"><option value="">Statistic: all</option>{opts(stats_en)}</select><select id="fd" aria-label="Filter by verification status"><option value="">Verification status: all</option>{ST_OPTS_EN}</select></div>
 <table id="t"><tr><th>ID</th><th>Impact</th><th>Category</th><th>Statistic</th><th>Heading</th><th>Certainty</th><th>Verification status</th><th>Inquiry</th></tr>{rows_en}</table>
 <script>const f=()=>{{const v=fv.value,k=fk.value,s=fs.value,d=fd.value;document.querySelectorAll('#t tr[data-k]').forEach(r=>{{r.style.display=(!v||r.dataset.v==v)&&(!k||r.dataset.k==k)&&(!s||r.dataset.s==s)&&(!d||r.dataset.d==d)?'':'none'}})}};[fv,fk,fs,fd].forEach(x=>x.onchange=f)</script>""")

@@ -1,0 +1,69 @@
+{
+ "note": "English translation of URAZUKE (Japanese is authoritative). Each entry keeps the Japanese source text, its sha256, and the commit of the source file at translation time.",
+ "entries": {
+  "4037cfb302d43c73d67e46c3e1c2da884de685173a2c18219928c721700f600b": {
+   "ja": "国土交通省 総合政策局",
+   "en": "Policy Bureau, Ministry of Land, Infrastructure, Transport and Tourism",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "984dfae3fa50e4587082e4678cae70524b279454b4525beeecb2eb699f65ca13": {
+   "ja": "法務省 大臣官房司法法制部",
+   "en": "Judicial System Department, Minister's Secretariat, Ministry of Justice",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "ef11817fcfe9981e768b7cbb40b11bc3ae666de6657c9d76b09801ad6d021a39": {
+   "ja": "厚生労働省 政策統括官付参事官付",
+   "en": "Office of the Counsellor, Office of the Director-General for Policy Planning, Ministry of Health, Labour and Welfare",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "fe3c6457ec0d5076c2ac634ad263e7e3352d672c1a860fc380b805f1a6c2b921": {
+   "ja": "厚生労働省 社会・援護局",
+   "en": "Social Welfare and War Victims' Relief Bureau, Ministry of Health, Labour and Welfare",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "95d811a8008590551b572872b46563963b8bf47fbf752fa6aa7a6f8dcb6cc490": {
+   "ja": "文部科学省 総合教育政策局",
+   "en": "Comprehensive Education Policy Bureau, Ministry of Education, Culture, Sports, Science and Technology",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "918f70d42187c6c2f105b69c4c7a0bf7d9bbc1a2670a8b342a050844f683a585": {
+   "ja": "最高裁判所 事務総局",
+   "en": "General Secretariat, Supreme Court",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "fa604c988c41b4e286588127cef5382f131295253a134f6512a301bf2ae97868": {
+   "ja": "法務省 大臣官房秘書課",
+   "en": "Secretarial Division, Minister's Secretariat, Ministry of Justice",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "cd360c1e581a8549a3bf93ab8f99225aea59e4016c0722cf3971de6fb28f57ee": {
+   "ja": "総務省 自治財政局",
+   "en": "Local Public Finance Bureau, Ministry of Internal Affairs and Communications",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  }
+ }
+}
