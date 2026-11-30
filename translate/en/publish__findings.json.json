@@ -15000,6 +15000,14 @@
    "src_commit": "a1280e5+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-30"
+  },
+  "4ecae52227e8983c0879dcda59eeeaaab9c557aa4cd7ff2d6c4161a54fe45007": {
+   "ja": "法務省 矯正局（追加の照会 2026-11-30）",
+   "en": "Correction Bureau, Ministry of Justice (additional inquiry 2026-11-30)",
+   "src": "publish/findings.json",
+   "src_commit": "89a6b0a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
   }
  }
 }

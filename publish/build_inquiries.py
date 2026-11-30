@@ -116,9 +116,14 @@ by = collections.defaultdict(list); add_by = collections.defaultdict(list)
 import csv as _csv
 EXTRA = {r['id']: r for r in _csv.DictReader(open('publish/inquiry_extra.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/inquiry_extra.tsv') else {}
 ext_by = collections.defaultdict(list)
-for f in F: (add_by if f['id'] in PENDING else ext_by if f['id'] in EXTRA else by)[bureau(f['照会先'])].append(f)
+for f in F:
+    if f['id'] in EXTRA: ext_by[(bureau(f['照会先']), EXTRA[f['id']]['照会日'])].append(f)   # 2026-11-30：同じ部署でも照会日ごとに別の照会文（日付がずれないように）
+    else: (add_by if f['id'] in PENDING else by)[bureau(f['照会先'])].append(f)
+_first = {}
+for (d, dt) in sorted(ext_by): _first.setdefault(d, dt)
+_ext_fn = lambda d, dt: 'publish/inquiries/追加の照会_' + fname(d) + ('' if _first[d] == dt else '_' + dt) + '.md'
 JOBS = [(d, fs, 'publish/inquiries/' + fname(d) + '.md', SENT) for d, fs in by.items()] + \
-       [(d, fs, 'publish/inquiries/追加の照会_' + fname(d) + '.md', EXTRA[fs[0]['id']]['照会日']) for d, fs in ext_by.items()] + \
+       [(d, fs, _ext_fn(d, dt), dt) for (d, dt), fs in ext_by.items()] + \
        [(d, fs, 'publish/letters/追加の照会_' + fname(d) + '.md', '（送付時に記入）') for d, fs in add_by.items()]   # 追加の照会は送付まで公開しない（letters/ は公開から除く）
 os.makedirs('publish/letters', exist_ok=True)
 for dest, fs, fn, SENT in JOBS:

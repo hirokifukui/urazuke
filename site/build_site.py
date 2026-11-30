@@ -362,6 +362,14 @@ CHK.update({})  # r20
 import subprocess as _sp, unicodedata as _ud
 import sys as _sys0; _sys0.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'publish')); from inquiry_dest import fname as _fname
 def qslug(s): return 'q-' + re.sub(r'[\s_（）()]+', '', _ud.normalize('NFC', s))
+_QF = {}
+def qanchor(f):
+    """記録が入っている照会文の欄へのリンク先（2026-11-30：同じ部署に照会日の違う照会文があるため、部署名ではなく照会文の中身で探す）"""
+    if not _QF:
+        for _p in glob.glob(os.path.join(R, 'publish/inquiries/*.md')): _QF[os.path.basename(_p)[:-3]] = open(_p, encoding='utf-8').read()
+    for k, t in sorted(_QF.items()):
+        if re.search(r'### \d+\. ' + re.escape(f['id']) + '（', t): return qslug(k)
+    return qslug(_fname(f['照会先']))
 COMMIT = _sp.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=R, capture_output=True, text=True).stdout.strip()
 STATS = [
  ('hanzai-hakusho','犯罪白書','法務省 法務総合研究所','results/hanzai_hakusho/FINDINGS.md','HK'),
@@ -861,7 +869,7 @@ for f in F:
 <dt>原文の引用（頁・シート番号つき）</dt><dd>{''.join(f'<div class="qt"><span class="muted">{e(q["ラベル"])}　{e(q["ファイル"])}　{e(q["箇所"])}</span><br>「{e(q["文"])}」</div>' for q in f.get('原文の引用', [])) or '<span class="muted">準備中</span>'}</dd>
 <dt>確かめ方</dt><dd><code>{e(f['再現'])}</code><br><span class="muted">スクリプト：<a href="https://github.com/hirokifukui/urazuke/tree/main">公開リポジトリ</a>（公開リポジトリは版ごとに1つのコミットとして作り、コミットの文に作業用の版を書く。このページを作った作業用の版：{COMMIT}）</span></dd>
 <dt>撤回の条件</dt><dd>{e(f['撤回の条件'])}</dd>
-<dt>照会先</dt><dd>{e(f['照会先'])}　<a href="../inquiries.html#{qslug(_fname(f['照会先']))}">照会文</a></dd><dt>照会の状態</dt><dd>{e(f['照会'])}</dd></dl></div>
+<dt>照会先</dt><dd>{e(f['照会先'])}　<a href="../inquiries.html#{qanchor(f)}">照会文</a></dd><dt>照会の状態</dt><dd>{e(f['照会'])}</dd>{('<dt>照会の送付</dt><dd>' + e(f['照会方法']) + ('。配達 ' + e(f['配達日']) if f.get('配達日') else '') + '</dd>') if f.get('照会方法') else ''}</dl></div>
 {CV.block(f['id'], 'ja')}
 {setblock(f)}{revblock(f)}<h2>回答</h2><p class="muted">{'まだ照会していません（公開の日の照会の後に記録になったため、追加の照会を送ります）。' if f['照会'].startswith('未照会') else ('照会日 ' + f.get('照会日', '') + '。' + ('照会への回答はありません。' if f['決着']['回答'] != 'あり' else '') if f.get('決着') else '照会中です（照会日 ' + f.get('照会日', '') + '、回答の期限の目安 ' + f.get('期限', '') + '）。')}回答があれば、手を加えずに全文をここに載せ、論評は付けません。回答が記録の誤りを示した場合は、記録を訂正または撤回します。</p>
 {sens(f)}<h2>経過</h2><ul>{hist(f)[0]}</ul>""")
@@ -1164,7 +1172,7 @@ for f in F:
 <dt>Quotations from the source (with page or sheet), in the original Japanese</dt><dd>{quotes}</dd>
 <dt>How to reproduce</dt><dd><code>{e(f['再現'])}</code><br><span class="muted">Scripts: <a href="https://github.com/hirokifukui/urazuke/tree/main">public repository</a> (each release of the public repository is one commit whose message names the working version; working version when this page was built: {COMMIT})</span></dd>
 <dt>Withdrawal condition</dt><dd>{inline(ftr(f, '撤回の条件'))}</dd>
-<dt>Addressee of inquiry</dt><dd>{inline(ftr(f, '照会先'))}　<a href="../../inquiries.html#{qslug(_fname(f['照会先']))}">inquiry letter (Japanese only)</a></dd><dt>Inquiry status</dt><dd>{inline(ftr(f, '照会'))}</dd></dl></div>
+<dt>Addressee of inquiry</dt><dd>{inline(ftr(f, '照会先'))}　<a href="../../inquiries.html#{qanchor(f)}">inquiry letter (Japanese only)</a></dd><dt>Inquiry status</dt><dd>{inline(ftr(f, '照会'))}</dd></dl></div>
 {CV.block(f['id'], 'en', lambda x, _i=f['id']: T(x, CV.SRC, 'cit-' + _i))}
 {setblock(f, en=True)}<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else (('Inquiry sent ' + f.get('照会日', '') + '. ' + ('' if f['決着']['回答'] == 'あり' else 'No response to the inquiry.')) if f.get('決着') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').')} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
 {sens(f, True)}<h2>History</h2><ul>{hist(f, True)[0]}</ul>""")

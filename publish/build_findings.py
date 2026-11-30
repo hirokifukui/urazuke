@@ -215,6 +215,8 @@ add(id='SK-C2', 統計='問題性別就労指導プログラム及び就労問�
 F = [f for f in F if f['id'] not in _HOLD]
 os.makedirs('publish/cards', exist_ok=True)
 _PEND = {l.split('\t')[0] for l in open('publish/inquiry_pending.tsv', encoding='utf-8') if l.strip() and not l.startswith('id')} if os.path.exists('publish/inquiry_pending.tsv') else set()
+_METH = {r['id']: r.get('方法', '') for r in csv.DictReader(open('publish/inquiry_extra.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/inquiry_extra.tsv') else {}   # 2026-11-30：送付の方法
+_DELIV = {r['id']: r.get('配達日', '') for r in csv.DictReader(open('publish/naiyo/sent.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/naiyo/sent.tsv') else {}   # 内容証明の配達日（crawl/naiyo_track.py）
 _EXTRA = {r['id']: (r['照会日'], r['期限']) for r in csv.DictReader(open('publish/inquiry_extra.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/inquiry_extra.tsv') else {}
 _SENT0 = json.load(open('publish/inquiry_sent.json')) if os.path.exists('publish/inquiry_sent.json') else None
 keys = ['id','統計','区分','格付け','確実さ','確認','照会先','要旨','撤回の条件','再現','根拠','業務との関係']
@@ -233,6 +235,9 @@ for f in F:
 # 決着（publish/settled.tsv。2026-11-29）：公表元が記録の箇所を直した（回答の有無を問わない）と LLM の段が資料で確かめた記録。
 # 列：id・日付（直ったことを検出した日）・決着（公表元が訂正）・回答（あり／なし）・説明（何がどう直ったか。資料の引用だけ）。ここに行があれば照会の状態をこれで置き換える。
 _SE = _json.load(open('publish/settled_evidence.json', encoding='utf-8')) if os.path.exists('publish/settled_evidence.json') else {}
+for f in F:
+    if _METH.get(f['id']): f['照会方法'] = _METH[f['id']]
+    if _DELIV.get(f['id']): f['配達日'] = _DELIV[f['id']]
 _ST = {r['id']: r for r in csv.DictReader(open('publish/settled.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/settled.tsv') else {}
 for f in F:
     if f['id'] in _ST:
