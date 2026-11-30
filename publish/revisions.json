@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "id": "KJ-L1",
+  "label": "報道発表ページ",
+  "detected": "2026-11-29",
+  "url": "https://www.mlit.go.jp/report/press/joho04_hh_001301.html",
+  "file": "kensetsu_juchu/press/joho04_hh_001301.html",
+  "sha256_old": "aa8ab2cf34766bd7621124d7d82bfdb405e8756ee6435f5c10d4d71a17583c26",
+  "sha256_new": "4e614da62f8ac0791fdba84f68d877268ba1e1f6e140a84f2b0c3a517357f15c",
+  "quote_changed": false,
+  "before": "ページ本文：過去に公表した建設工事受注動態統計調査報告（甲調査）のうち、H27.2、R4.1、R5.3～R6.11において、データの取り込み漏れ等による公表値の誤りがありましたので、令和8年6月12日に公表資料の一部について差替を行いました。",
+  "after": "ページ本文：過去に公表した建設工事受注動態統計調査報告（甲調査）のうち、H27.2、R4.1、R5.3～R6.11において、データの取り込み漏れ等による公表値の誤りがありましたので、令和8年6月12日に公表資料の一部について差替を行いました。",
+  "wayback_before": "https://web.archive.org/web/20261122092847/https://www.mlit.go.jp/report/press/joho04_hh_001301.html"
+ },
+ {
+  "id": "KJ-I1",
+  "label": "報道発表ページ",
+  "detected": "2026-11-29",
+  "url": "https://www.mlit.go.jp/report/press/joho04_hh_001301.html",
+  "file": "kensetsu_juchu/press/joho04_hh_001301.html",
+  "sha256_old": "aa8ab2cf34766bd7621124d7d82bfdb405e8756ee6435f5c10d4d71a17583c26",
+  "sha256_new": "4e614da62f8ac0791fdba84f68d877268ba1e1f6e140a84f2b0c3a517357f15c",
+  "quote_changed": true,
+  "before": "ページ本文：令和6年5月13日",
+  "after": "（新しい版で見つからない）",
+  "wayback_before": "https://web.archive.org/web/20261122092847/https://www.mlit.go.jp/report/press/joho04_hh_001301.html"
+ }
+]

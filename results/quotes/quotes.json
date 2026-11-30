@@ -991,17 +991,17 @@
  },
  {
   "id": "KJ-I1",
-  "label": "報道発表ページ",
+  "label": "報道発表ページ（2026-11-29 の写し、訂正後。訂正前の「令和6年5月13日」は publish/settled.tsv）",
   "glob": "kensetsu_juchu/press/joho04_hh_001301.html",
   "tokens": [
-   "令和6年5月13日",
+   "令和7年5月13日",
    "令和6年度計分"
   ],
   "hits": [
    {
     "file": "kensetsu_juchu/press/joho04_hh_001301.html",
     "where": "ページ本文",
-    "text": "令和6年5月13日"
+    "text": "令和7年5月13日"
    }
   ]
  },
@@ -2690,6 +2690,86 @@
     "file": "saihan/R04/zentai_001389118.pdf",
     "where": "38頁",
     "text": "（【施策番号 35】参照）を実施している。また、入所時の年齢が 60 歳以上又はその言動や生活状況等"
+   }
+  ]
+ },
+ {
+  "id": "SK-C2",
+  "label": "第I章 目的（1頁）",
+  "glob": "moj_kyosei_kensho/001396881.pdf",
+  "tokens": [
+   "受けることを希望し",
+   "年間約"
+  ],
+  "hits": [
+   {
+    "file": "moj_kyosei_kensho/001396881.pdf",
+    "where": "5頁",
+    "text": "就労支援を受けることを希望しない者の中には、出所後の稼働能力はあるものの就労支"
+   }
+  ]
+ },
+ {
+  "id": "SK-C2",
+  "label": "第II章 まとめ（6頁）",
+  "glob": "moj_kyosei_kensho/001396881.pdf",
+  "tokens": [
+   "SCRP データの分析の結果",
+   "就労しやすいことが明らかになった"
+  ],
+  "hits": [
+   {
+    "file": "moj_kyosei_kensho/001396881.pdf",
+    "where": "10頁",
+    "text": "SCRP データの分析の結果、就労支援を受けている人は就労しやすいことが明らかにな"
+   }
+  ]
+ },
+ {
+  "id": "SK-C2",
+  "label": "第V章 3.(2) データセット（144頁）",
+  "glob": "moj_kyosei_kensho/001396881.pdf",
+  "tokens": [
+   "16,499",
+   "保護観察期間の満了"
+  ],
+  "hits": [
+   {
+    "file": "moj_kyosei_kensho/001396881.pdf",
+    "where": "148頁",
+    "text": "説明変数に用いる変数に欠損を含むレコードを除いた、16,499 人のデータを用い"
+   }
+  ]
+ },
+ {
+  "id": "SK-C2",
+  "label": "第V章 分析結果（145頁。図表100 は147頁の画像）",
+  "glob": "moj_kyosei_kensho/001396881.pdf",
+  "tokens": [
+   "図表100",
+   "オッズ比"
+  ],
+  "hits": [
+   {
+    "file": "moj_kyosei_kensho/001396881.pdf",
+    "where": "149頁",
+    "text": "ロジスティック回帰の推定結果は図表 100 に示すとおりである。"
+   }
+  ]
+ },
+ {
+  "id": "SK-C2",
+  "label": "第V章 4.(2)（152頁）",
+  "glob": "moj_kyosei_kensho/001396881.pdf",
+  "tokens": [
+   "相関分析にとどまっており",
+   "因果関係を論じることは難しい"
+  ],
+  "hits": [
+   {
+    "file": "moj_kyosei_kensho/001396881.pdf",
+    "where": "156頁",
+    "text": "本分析では相関分析にとどまっており、因果関係を論じることは難しい。"
    }
   ]
  }

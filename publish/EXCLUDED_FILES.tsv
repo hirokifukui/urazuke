@@ -30,7 +30,9 @@ lib/__pycache__/yearseries.cpython-314.pyc	個人名を含みうる資料、ま�
 lib/npa_csv.py.bak_20261116_200830	個人名を含みうる資料、またはキャッシュ
 publish/.DS_Store	個人名を含みうる資料、またはキャッシュ
 publish/__pycache__/inquiry_dest.cpython-314.pyc	個人名を含みうる資料、またはキャッシュ
+publish/__pycache__/public_build.cpython-314.pyc	個人名を含みうる資料、またはキャッシュ
 publish/__pycache__/send_mail.cpython-314.pyc	個人名を含みうる資料、またはキャッシュ
+publish/__pycache__/zenodo.cpython-314.pyc	個人名を含みうる資料、またはキャッシュ
 publish/inquiry_contacts.tsv	個人名を含みうる資料、またはキャッシュ
 publish/letters/saikosai_SJ-A1.html	個人名を含みうる資料、またはキャッシュ
 publish/letters/国土交通省_総合政策局_情報政策課_建設経済統計調査室_照会.pdf	個人名を含みうる資料、またはキャッシュ
@@ -44,6 +46,7 @@ publish/letters/追加の照会_法務省_法務総合研究所.md	個人名を�
 publish/letters/追加の照会_法務省_矯正局.md	個人名を含みうる資料、またはキャッシュ
 publish/plain/__pycache__/draft.cpython-314.pyc	個人名を含みうる資料、またはキャッシュ
 publish/plain/__pycache__/make_rounds.cpython-314.pyc	個人名を含みうる資料、またはキャッシュ
+publish/public_build.py.bak_20261126_indexnow	個人名を含みうる資料、またはキャッシュ
 publish/send_mail.py	個人名を含みうる資料、またはキャッシュ
 publish/zenodo_state.json	個人名を含みうる資料、またはキャッシュ
 replications/R001_claude_opus/PROTOCOL.md	個人名を含みうる資料、またはキャッシュ
@@ -105,6 +108,7 @@ replications/R073b_bodies/calls.jsonl	個人名を含みうる資料、または
 replications/R074_hrq1/calls.jsonl	個人名を含みうる資料、またはキャッシュ
 replications/R075_ninchi_904/calls.jsonl	個人名を含みうる資料、またはキャッシュ
 replications/R076_pairs/calls.jsonl	個人名を含みうる資料、またはキャッシュ
+replications/R078_pairs/calls.jsonl	個人名を含みうる資料、またはキャッシュ
 results/citations/citations_draft.tsv	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/630-D1.json	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/BV-P1.json	個人名を含みうる資料、またはキャッシュ
@@ -118,6 +122,7 @@ results/citations/perplexity/NK-K1.json	個人名を含みうる資料、また�
 results/citations/perplexity/SH-C1.json	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/SK-A1.json	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/SK-C1.json	個人名を含みうる資料、またはキャッシュ
+results/citations/perplexity/SK-C2.json	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/SO-P1.json	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/ST-C1.json	個人名を含みうる資料、またはキャッシュ
 results/citations/perplexity/ST-D1.json	個人名を含みうる資料、またはキャッシュ
@@ -125,6 +130,7 @@ results/citations/perplexity/ST-I2.json	個人名を含みうる資料、また�
 results/citations/perplexity/YK-C1.json	個人名を含みうる資料、またはキャッシュ
 results/crawl/2026-11-20/ANALYTICS.md	個人名を含みうる資料、またはキャッシュ
 results/crawl/2026-11-23/ANALYTICS.md	個人名を含みうる資料、またはキャッシュ
+results/crawl/2026-11-30/ANALYTICS.md	個人名を含みうる資料、またはキャッシュ
 results/kokkai/2026-11-21/PILOT.md	個人名を含みうる資料、またはキャッシュ
 results/kokkai/2026-11-21/QUERIES.tsv	個人名を含みうる資料、またはキャッシュ
 results/kokkai/2026-11-21/REPORT.md	個人名を含みうる資料、またはキャッシュ
@@ -386,6 +392,23 @@ results/kokkai/2026-11-23/refuted3.jsonl	個人名を含みうる資料、また
 results/kokkai/2026-11-23/refuted_shuisho.jsonl	個人名を含みうる資料、またはキャッシュ
 results/kokkai/2026-11-23/speeches.jsonl	個人名を含みうる資料、またはキャッシュ
 results/kokkai/2026-11-23/weekly.log	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/QUERIES.tsv	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/REPORT.md	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/candidates.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/candidates_shuisho.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/classified.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/classified2.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/classified3.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/classified_shuisho.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/confirmed.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/diagnose.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/negctl.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/refuted.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/refuted2.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/refuted3.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/refuted_shuisho.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/speeches.jsonl	個人名を含みうる資料、またはキャッシュ
+results/kokkai/2026-11-30/weekly.log	個人名を含みうる資料、またはキャッシュ
 results/llm_probe/FINDINGS.md	個人名を含みうる資料、またはキャッシュ
 results/llm_probe/PROMPTS.json	個人名を含みうる資料、またはキャッシュ
 results/llm_probe/PROMPTS2.json	個人名を含みうる資料、またはキャッシュ

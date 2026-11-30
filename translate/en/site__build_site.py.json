@@ -1712,6 +1712,22 @@
    "src_commit": "c7e6ae0+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-20"
+  },
+  "35836291cc4ae9fe98f365ec667bdfd2f6bc3bf9e6a802466185f8da5d337bd4": {
+   "ja": "KJ-I1：公表元が訂正。報道発表ページの日付が「令和6年5月13日」から「令和7年5月13日」に直った（2026-11-29 の巡回で検出。照会への回答はなし）。撤回の条件「ページの日付が直された場合（その場合は解消として残す）」に当たり、決着として残す。照会の文面と照会日（2026-11-20）は記録に残す。",
+   "en": "KJ-I1: Corrected by the publisher. The date on the press release page was corrected from \"13 May 2024\" to \"13 May 2025\" (detected in the periodic check on 2026-11-29; no response to the inquiry was received). This meets the withdrawal condition \"if the date on the page is corrected (in that case it is kept as resolved)\", and it is kept as settled. The text of the inquiry and the inquiry date (2026-11-20) are kept in the record.",
+   "src": "site/build_site.py",
+   "src_commit": "56cbd75+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "0b97e45f3096e995a330168c3a058331b4f1c33bb9b82da5d6c5518aa566a9e4": {
+   "ja": "SK-C2：R077 Q2 の反証で反証。文を書き直し、R079 Q1 で支持。",
+   "en": "SK-C2: Refuted in the refutation check R077 Q2. The sentence was rewritten and supported in R079 Q1.",
+   "src": "site/build_site.py",
+   "src_commit": "56cbd75+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
   }
  }
 }

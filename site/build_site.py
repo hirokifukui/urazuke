@@ -294,12 +294,16 @@ def alt_links(path):
     # hreflang：完全な URL で ja・en・x-default（日本語）を、日英のどちらのページにも同じに出す
     return (f'<link rel="alternate" hreflang="ja" href="{canon(path)}"><link rel="alternate" hreflang="en" href="{canon("en/" + path)}">'
             f'<link rel="alternate" hreflang="x-default" href="{canon(path)}">')
+# 題名（2026-11-26）：トップだけ名前を先に置き、何のサイトかを添える。他は「ページ名 — URAZUKE」
+TOP_TITLE = {'index.html': 'URAZUKE — 日本の犯罪・司法・精神医療・福祉の公開データを検証する',
+             'en/index.html': 'URAZUKE — Verifying Japanese public data on crime, justice, psychiatry and welfare'}
+def full_title(path, title): return TOP_TITLE.get(path, f'{title} — URAZUKE')
 def head_extra(root, og_img, path, title, desc, lang, canon_to=None):
     c = canon(canon_to or path) if path != '404.html' else None
     return ((f'<link rel="canonical" href="{c}">' if c else '') + f'<meta name="description" content="{e(desc)}">'
             f'<link rel="icon" href="{root}favicon.svg" type="image/svg+xml"><link rel="icon" href="{root}favicon-32.png" sizes="32x32" type="image/png">'
             f'<link rel="apple-touch-icon" href="{root}apple-touch-icon.png"><meta property="og:site_name" content="URAZUKE">'
-            f'<meta property="og:title" content="{e(title)} — URAZUKE"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">'
+            f'<meta property="og:title" content="{e(full_title(path, title))}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">'
             + (f'<meta property="og:url" content="{c}">' if c else '') + f'<meta property="og:image" content="{SITE_URL}{og_img}"><meta property="og:locale" content="{lang}"><meta name="twitter:card" content="summary_large_image">')
 # 構造化データ（JSON-LD）：トップに WebSite、data.html に Dataset（2026-11-25）
 def ldjson(o): return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False).replace('</', '<\\/') + '</script>'
@@ -339,7 +343,7 @@ def page(path, title, body, depth=None, desc=None, canon_to=None, head=''):
     nav = ''.join(f'<a href="{pre}{h}">{t}</a>' for h, t in NAV) + f'<a href="{en_href}" hreflang="en" lang="en">English</a>'
     desc = page_desc(body, with_h1=True) if desc == '@H1@' else (desc or page_desc(body))
     doc = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">{'' if path == '404.html' else alt_links(path)}{head_extra(pre, "og.png", path, title, desc, "ja_JP", canon_to)}{head}<title>{e(title)} — URAZUKE（草案）</title><link rel="stylesheet" href="{pre}style.css"><script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script><script defer src="/_vercel/insights/script.js"></script></head><body>
+<meta name="robots" content="noindex,nofollow">{'' if path == '404.html' else alt_links(path)}{head_extra(pre, "og.png", path, title, desc, "ja_JP", canon_to)}{head}<title>{e(full_title(path, title))}（草案）</title><link rel="stylesheet" href="{pre}style.css"><script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script><script defer src="/_vercel/insights/script.js"></script></head><body>
 <div class="draft">草案・非公開　顧問弁護士の確認前です。内容は確定していません。</div>
 {CRAWL.replace('@PRE@', pre)}
 <header class="site"><a class="logo" href="{pre}index.html">{MARK}URAZUKE</a><nav>{nav}</nav></header>
@@ -512,6 +516,7 @@ ERR = [('2026-11-19','犯罪白書','HK-A4 に「列が1つずれ」と書いて
  ('2026-11-20', 'ストーカー・DV・児童虐待事件', 'ST-I1 の根拠の原文が 762 の行だけで、年の見出し・内訳の行・相談等件数 19,131 がなかった。表の見出しと内訳の各行、19,131 の行を足し、和の式を添えた（要旨は変えていない）。サイトの定期の点検（2026-11-19）の指摘。', 'stalker'),
  ('2026-11-20', '教職員の懲戒処分（人事行政状況調査）', '「統計から探す」の記録の数で、MK-L1・MK-L2（人事行政状況調査（懲戒処分・性犯罪等）と免許失効データベースの記録）を、接頭辞が同じ「教職員の懲戒処分（人事行政状況調査）」に数えていた。記録を統計に明示して割り当て直した。サイトの定期の点検（2026-11-19）の指摘。', 'monka'),
  # r12 ERR END
+ ('2026-11-30', '建設工事受注動態統計', 'KJ-I1：公表元が訂正。報道発表ページの日付が「令和6年5月13日」から「令和7年5月13日」に直った（2026-11-29 の巡回で検出。照会への回答はなし）。撤回の条件「ページの日付が直された場合（その場合は解消として残す）」に当たり、決着として残す。照会の文面と照会日（2026-11-20）は記録に残す。', 'kensetsu-juchu'),
 ]
 # ---- 反証・判定不能で文を変えた記録を、訂正の記録に自動で足す（2026-11-19、点検 M7）。手で書いた行がある記録は足さない。
 SB = json.load(open(os.path.join(R, 'results/refute/scoreboard.json')))
@@ -610,7 +615,13 @@ RECS = (f'<p class="muted">重点領域の記録 {len(INSCOPE)} 件（ほかに�
         + ''.join(f'<tr class="rsep"><td colspan="5">{ST_JA[k]} {len(g)} 件</td></tr>' + ''.join(_rr(f) for f in g) for k in ST_PEND for g in [[f for f in _pen if STATE(f) == k]] if g) + '</table>')
 TIERS = ''
 # 確かめたことの説明（何と何を照合したか）。数は verified.json から。説明つきの食い違いは、件数が想定と同じときだけ説明を出す
-STAGE_OF = lambda f: {'未照会': 0, '未照会（追加の照会を送る前）': 0, '照会中': 1, '照会中・資料の改訂あり': 1, '回答あり': 2, '期限までに回答なし': 2, '期限までに回答なし・資料の改訂あり': 2}.get(f['照会'], 1)
+STAGE_OF = lambda f: 3 if f['照会'].startswith('公表元が訂正') else {'未照会': 0, '未照会（追加の照会を送る前）': 0, '照会中': 1, '照会中・資料の改訂あり': 1, '回答あり': 2, '期限までに回答なし': 2, '期限までに回答なし・資料の改訂あり': 2}.get(f['照会'], 1)
+def setblock(f):
+    """決着（publish/settled.tsv。2026-11-29）：公表元が記録の箇所を直したこと。回答がないまま直された場合も同じに出す。判定の言葉は付けない。"""
+    d = f.get('決着')
+    if not d: return ''
+    return (f'<h2>決着</h2><p><b>{e(d["決着"])}</b>（{e(d["日付"])} に検出。照会への回答は{"あり" if d["回答"] == "あり" else "なし"}）</p>'
+            + (f'<p class="muted">{e(d["説明"])}</p>' if d.get('説明') else ''))
 def revblock(f):
     """資料の差し替え（publish/revisions.json）。判定はせず、検出日・資料・引用した箇所の前後・改訂前の写しを並べる（2026-11-20）。"""
     R_ = f.get('改訂') or []
@@ -790,7 +801,7 @@ for f in F:
 <dt>撤回の条件</dt><dd>{e(f['撤回の条件'])}</dd>
 <dt>照会先</dt><dd>{e(f['照会先'])}　<a href="../inquiries.html#{qslug(_fname(f['照会先']))}">照会文</a></dd><dt>照会の状態</dt><dd>{e(f['照会'])}</dd></dl></div>
 {CV.block(f['id'], 'ja')}
-{revblock(f)}<h2>回答</h2><p class="muted">{'まだ照会していません（公開の日の照会の後に記録になったため、追加の照会を送ります）。' if f['照会'].startswith('未照会') else '照会中です（照会日 ' + f.get('照会日', '') + '、回答の期限の目安 ' + f.get('期限', '') + '）。'}回答があれば、手を加えずに全文をここに載せ、論評は付けません。回答が記録の誤りを示した場合は、記録を訂正または撤回します。</p>
+{setblock(f)}{revblock(f)}<h2>回答</h2><p class="muted">{'まだ照会していません（公開の日の照会の後に記録になったため、追加の照会を送ります）。' if f['照会'].startswith('未照会') else ('照会日 ' + f.get('照会日', '') + '。' + ('照会への回答はありません。' if f['決着']['回答'] != 'あり' else '') if f.get('決着') else '照会中です（照会日 ' + f.get('照会日', '') + '、回答の期限の目安 ' + f.get('期限', '') + '）。')}回答があれば、手を加えずに全文をここに載せ、論評は付けません。回答が記録の誤りを示した場合は、記録を訂正または撤回します。</p>
 {sens(f)}<h2>経過</h2><ul>{hist(f)[0]}</ul>""")
 # ---- 統計
 def _row(s):
@@ -899,7 +910,7 @@ def page_en(path, title, body, srcs='', desc=None, canon_to=None, head=''):
     nav = ''.join(f'<a href="{pre}{h}">{t}</a>' for h, t in NAV_EN) + f'<a href="{root}{path}" hreflang="ja" lang="ja">日本語</a>'
     notice = f'<p class="muted" style="border:1px solid var(--line);background:#fff;padding:.6rem .9rem">This page is an English translation. <strong>The Japanese version is authoritative</strong>; where the two differ, the Japanese prevails. <a href="{root}{path}" lang="ja" hreflang="ja">日本語（正本）</a>{srcs}</p>'
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">{alt_links(path)}{head_extra(root, "og-en.png", "en/" + path, title, desc, "en_US", canon_to and "en/" + canon_to)}{head}<title>{e(title)} — URAZUKE (draft)</title><link rel="stylesheet" href="{root}style.css"><script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script><script defer src="/_vercel/insights/script.js"></script></head><body>
+<meta name="robots" content="noindex,nofollow">{alt_links(path)}{head_extra(root, "og-en.png", "en/" + path, title, desc, "en_US", canon_to and "en/" + canon_to)}{head}<title>{e(full_title("en/" + path, title))} (draft)</title><link rel="stylesheet" href="{root}style.css"><script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script><script defer src="/_vercel/insights/script.js"></script></head><body>
 <div class="draft">DRAFT — NOT PUBLIC. Before review by legal counsel. The content is not final.</div>
 {CRAWL_EN.replace('@PRE@', pre)}
 <header class="site"><a class="logo" href="{pre}index.html">{MARK}URAZUKE</a><nav>{nav}</nav></header>
@@ -1092,7 +1103,7 @@ for f in F:
 <dt>Withdrawal condition</dt><dd>{inline(ftr(f, '撤回の条件'))}</dd>
 <dt>Addressee of inquiry</dt><dd>{inline(ftr(f, '照会先'))}　<a href="../../inquiries.html#{qslug(_fname(f['照会先']))}">inquiry letter (Japanese only)</a></dd><dt>Inquiry status</dt><dd>{inline(ftr(f, '照会'))}</dd></dl></div>
 {CV.block(f['id'], 'en', lambda x, _i=f['id']: T(x, CV.SRC, 'cit-' + _i))}
-<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').'} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
+{('<h2>Settled</h2><p><b>Corrected by the publisher</b> (detected ' + e(f['決着']['日付']) + '; ' + ('a response was received' if f['決着']['回答'] == 'あり' else 'no response to the inquiry') + ')</p>') if f.get('決着') else ''}<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').'} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
 {sens(f, True)}<h2>History</h2><ul>{hist(f, True)[0]}</ul>""")
 # 統計
 def _row_en(s):

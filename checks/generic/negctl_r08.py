@@ -32,7 +32,7 @@ CASES = {
  # 衛生行政報告例：第2表-1 全国の新規を変える → 流れの不一致
  'eisei_flow': ('eisei', None, 'checks/eisei/c1401_seishin_tables.py', r'\(b\)前年度末\+新規−解除≠本年度末'),
  # 人口動態統計：第4表 北海道 出生 男 11,066 を1増やす → 総数≠男+女
- 'jinko_dotai_t4': ('jinko_dotai', lambda d: mut_find(f'{d}/kakutei25/06_hyoR07.xlsx', '第４表', 11066, 1), 'checks/jinko_dotai/c1501_kakutei.py', r'第4表 総数≠男\+女'),
+ 'jinko_dotai_t4': ('jinko_dotai', lambda d: mut_find(f'{d}/kakutei25/07_hyoR07.xlsx', '第４表', 11066, 1), 'checks/jinko_dotai/c1501_kakutei.py', r'第4表 総数≠男\+女'),
  # 国勢調査：2025年 北海道 男 2,355,051 を1増やす → 総数≠男+女
  'kokusei_mf': ('kokusei', lambda d: mut_find(f'{d}/2025/shuyo_000040507382.xlsx', None, 2355051, 1), 'checks/kokusei/c1601_shuyo.py', r'\(a\)総数≠男\+女'),
  # 医療施設：統計表10 北海道 病院病床 86,584 を1増やす → 病院の病床≠種類の和

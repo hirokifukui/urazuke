@@ -2256,6 +2256,78 @@
    "src_commit": "abfc238+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-23"
+  },
+  "b05b2ad83c869f830cb072b19f530bed5077b6ef19ce9d98a9fd01a4570b0c4b": {
+   "ja": "警察白書 令和8年版（本文 第2章第2節）",
+   "en": "White Paper on Police 2026 edition (Reiwa 8) (main text, Chapter 2, Section 2)",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "ed19253973b55628f99e548c45cfa61783bf894ff8a5107fd228e1af584d4f8b": {
+   "ja": "令和7年の DV 相談等件数を「配偶者暴力防止法の施行以降、最多」と書き、同じ段落・前後に令和6年4月からの計上の範囲の拡大の記載がない。",
+   "en": "It describes the number of DV consultations etc. in 2025 as \"the highest since the Act on the Prevention of Spousal Violence came into force\", and there is no mention, in the same paragraph or immediately before or after it, of the expansion of the counting scope from April 2024.",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "160dc5c07e12288da116b8a9a16d56123dab153b4856ce17301a8af858f7e84d": {
+   "ja": "R078（二つの判定者の過半の型が同じ：GPT T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R078 (the majority type of the two judges is the same: GPT T4 / Gemini T4. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "36cec8e6695d355ef957a7852f1ef6b31ec1f27b7d9053cb2985d750e538df72": {
+   "ja": "Yahoo!ニュース エキスパート",
+   "en": "Yahoo! News Expert",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "589070cb40fdab93b1b75e2b2081219828f491e1ace41b759880a23796fa0390": {
+   "ja": "2024年・2025年の小中高生の自殺者数を元と同じ値で、比較の範囲（1980年以降）とともに書く。",
+   "en": "Write the numbers of suicides among elementary, junior high and high school students in 2024 and 2025 using the same values as the source, together with the scope of the comparison (since 1980).",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "b9c72cba50c234c5ba55a20ff019638b723ee6fd8f6070eca323014eda3396cf": {
+   "ja": "R078（二つの判定者の過半の型が同じ：GPT T0／Gemini T0。組ごとに各5回の過半）",
+   "en": "R078 (the majority type of the two judges is the same: GPT T0 / Gemini T0; majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "b3fa570da5d0fc5e87a613a8ae229a23792906a048d0eeddc00c57314cab9381": {
+   "ja": "FNNプライムオンライン（フジテレビ）",
+   "en": "FNN Prime Online (Fuji Television)",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "1337e1ba45a7c33213d76161b9455d6cd084f5375f6a98b9d57575bc9afe74f3": {
+   "ja": "令和7年のストーカー規制法違反の検挙 1,546件を「過去最多を更新」と書き、令和6年からの計上方法の変更の注がない。",
+   "en": "It describes the 1,546 cases cleared (kenkyo) for violations of the Anti-Stalking Act in 2025 as \"setting a new record high\", and there is no note on the change in counting method from 2024.",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "e5d10d4c5917cbc05b78d3ac8597025ce08a4f073bd878e118b61edd7a65544b": {
+   "ja": "R078（二つの判定者の過半の型に共通する型：GPT T2、T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R078 (type common to the majority types of the two judges: GPT T2, T4 / Gemini T4. Majority of 5 runs each, for each pair)",
+   "src": "publish/citations.json",
+   "src_commit": "eaa9f24+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
   }
  }
 }

@@ -24,12 +24,33 @@ def token():
     raise SystemExit('Zenodo のトークンが見つからない')
 
 
-def req(method, path, data=None, raw=None, ctype='application/json'):
+def req(method, path, data=None, raw=None, ctype='application/json', timeout=120):
     url = path if path.startswith('http') else API + path
     body = raw if raw is not None else (json.dumps(data).encode() if data is not None else None)
     r = urllib.request.Request(url, data=body, method=method, headers={'Authorization': 'Bearer ' + token(), 'Content-Type': ctype})
-    with urllib.request.urlopen(r, timeout=120) as res:
+    with urllib.request.urlopen(r, timeout=timeout) as res:
         t = res.read(); return json.loads(t) if t else {}
+
+
+def upload(bucket, fn, tries=3):
+    """ファイルを上げる。2026-11-23 に 10MB の PUT が 120 秒で時間切れになったため（2026-11-25）、待ちを 900 秒にし、3回まで試す。"""
+    import time
+    for i in range(tries):
+        try:
+            return req('PUT', bucket + '/' + os.path.basename(fn), raw=open(fn, 'rb').read(), ctype='application/octet-stream', timeout=900)
+        except Exception as ex:
+            if i == tries - 1: raise
+            print(f'アップロード失敗（{i + 1}回目）：{ex}。60秒後にやり直す', file=sys.stderr); time.sleep(60)
+
+
+def open_draft(latest, concept):
+    """新しい版の下書きを開く。前の回で作ったまま残った未公開の下書きがあれば、それを使い直す（2026-11-25）。"""
+    for x in req('GET', '/deposit/depositions?size=50&all_versions=true'):
+        if not x.get('submitted') and str(x.get('conceptrecid')) == str(concept):
+            print('残っていた下書きを使い直す：', x['id'], file=sys.stderr)
+            return req('GET', f"/deposit/depositions/{x['id']}")
+    d = req('POST', f"/deposit/depositions/{latest}/actions/newversion")
+    return req('GET', d['links']['latest_draft'])
 
 
 def meta():
@@ -51,10 +72,10 @@ if __name__ == '__main__':
         st = json.load(open(STATE)); fn, commit = sys.argv[2], sys.argv[3]
         if st.get('last_commit') == commit: print('公開リポジトリは前回の版から変わっていない：何もしない'); sys.exit(0)
         latest = st.get('latest_id', st['id'])
-        d = req('POST', f"/deposit/depositions/{latest}/actions/newversion")
-        draft = req('GET', d['links']['latest_draft'])
+        concept = req('GET', f"/deposit/depositions/{latest}").get('conceptrecid')
+        draft = open_draft(latest, concept)
         for f in draft.get('files', []): req('DELETE', f"/deposit/depositions/{draft['id']}/files/{f['id']}")
-        req('PUT', draft['links']['bucket'] + '/' + os.path.basename(fn), raw=open(fn, 'rb').read(), ctype='application/octet-stream')
+        upload(draft['links']['bucket'], fn)
         day = datetime.date.today().isoformat()
         z = json.load(open(os.path.join(ROOT, '.zenodo.json'))); z.update(version=day, publication_date=day)
         req('PUT', f"/deposit/depositions/{draft['id']}", {'metadata': z})
@@ -63,5 +84,5 @@ if __name__ == '__main__':
         json.dump(st, open(STATE, 'w'), indent=1); print('新しい版を公開した：', st['latest_doi'])
     elif cmd == 'release':
         st = json.load(open(STATE)); fn = sys.argv[2]
-        req('PUT', st['bucket'] + '/' + os.path.basename(fn), raw=open(fn, 'rb').read(), ctype='application/octet-stream')
+        upload(st['bucket'], fn)
         d = req('POST', f"/deposit/depositions/{st['id']}/actions/publish"); st.update(state=d['state'], submitted=d['submitted']); json.dump(st, open(STATE, 'w'), indent=1); print(st)

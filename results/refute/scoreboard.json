@@ -727,15 +727,41 @@
     "SK-A1"
    ],
    "date": "2026-11-20"
+  },
+  {
+   "round": "R077",
+   "n": 1,
+   "支持": 0,
+   "反証": 1,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "SK-C2"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "round": "R079",
+   "n": 1,
+   "支持": 1,
+   "反証": 0,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "SK-C2"
+   ],
+   "date": "2026-11-30"
   }
  ],
  "total": {
-  "n": 218,
-  "支持": 138,
-  "反証": 17,
+  "n": 220,
+  "支持": 139,
+  "反証": 18,
   "判定不能": 63,
-  "rounds": 44,
-  "rounds_adopted": 43
+  "rounds": 46,
+  "rounds_adopted": 45
  },
  "events": [
   {
@@ -2444,6 +2470,22 @@
    "q": "Q3",
    "verdict": "支持",
    "date": "2026-11-20",
+   "plain": false
+  },
+  {
+   "id": "SK-C2",
+   "round": "R077",
+   "q": "Q2",
+   "verdict": "反証",
+   "date": "2026-11-30",
+   "plain": false
+  },
+  {
+   "id": "SK-C2",
+   "round": "R079",
+   "q": "Q1",
+   "verdict": "支持",
+   "date": "2026-11-30",
    "plain": false
   }
  ]

@@ -1,0 +1,7 @@
+cid	rec	url	fetched_utc	status	file	sha256	datePublished
+P-JH-20261130-01	JH-A1	https://news.yahoo.co.jp/expert/articles/adacc302f5dd6221671d327e0b314aedcf2b8bf7	2026-11-30T11:23:59+00:00	200	P-JH-20261130-01.html	285daa4464e114b3a752bfad9e065823c576490ca6bc10f289d61b6998fe85eb	2026-11-26T14:39:17+09:00
+P-ST-20261130-01	ST-I2	https://www.nippon.com/ja/articles/-/54830	2026-11-30T11:23:59+00:00	200	P-ST-20261130-01.html	ea5bcdc1fd12986c7cd88da8269dc9727fcf09cddcfc5a0547dc8ff3fd0049e5	2026-09-15T06:00:00+09:00
+P-ST-20261130-02	ST-I2	https://www.fnn.jp/articles/-/1017363	2026-11-30T11:24:00+00:00	200	P-ST-20261130-02.html	3637b149766f79b255b30da58e713f7ff51c1484ec068eee81be175047c37ad6	2026-03-19T10:00:00+09:00
+P-STD-20261130-01	ST-D1	https://www.npa.go.jp/hakusyo/r08/honbun/html/cc2212000.html	2026-11-30T11:24:00+00:00	200	P-STD-20261130-01.html	d1f4a6bbe9c459ac5c90789a5b5cd297e1ad090fa605934ccd3815ede08f77f3	
+P-KP-20261130-01	KP-C1	https://www.gender.go.jp/kaigi/senmon/boryoku/siryo/pdf/bo105-3.pdf	2026-11-30T11:24:01+00:00	200	P-KP-20261130-01.pdf	cc85da824bfbd9206ec5949bdce2b2ba5a855c7cb655ca6aeabee1d2db003a40	
+P-GY-20261130-01	GY-Q1	https://news.livedoor.com/article/detail/25810446	2026-11-30T11:24:01+00:00	取得できず（HTTPError: HTTP Error 404: Not Found）			

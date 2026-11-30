@@ -14864,6 +14864,142 @@
    "src_commit": "abfc238+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-22"
+  },
+  "1286f3a17de9788f3adeae5c29874651f94822975b117c2e0ea0226e29ccbba3": {
+   "ja": "公表元が訂正（回答なし）",
+   "en": "Corrected by the publisher (no response)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "a6704dadf14bc3f23e42e064677f9d796518baa01f5f1d0c17371222d50bed8b": {
+   "ja": "報道発表ページ（2026-11-29 の写し、訂正後。訂正前の「令和6年5月13日」は publish/settled.tsv）",
+   "en": "Press release page (copy of 2026-11-29, after correction; the pre-correction `令和6年5月13日` (13 May 2024) is in publish/settled.tsv)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "c5b399671cbcadb7826dc07e7523044a0c3662aaee544a0f511c047ab8486bef": {
+   "ja": "問題性別就労指導プログラム及び就労問題アセスメントツール開発のための調査研究業務 報告書",
+   "en": "Report on the Research Project for Developing an Employment Guidance Program by Problem Type and an Employment Problem Assessment Tool",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "5ad22209f5e793071730fb84107bd088ecf2f1e8a9a31d831e0d2cebe223d0fd": {
+   "ja": "就労指導プログラム開発の委託調査：まとめの「就労支援を受けている人は就労しやすい」は、希望・意欲を含まない回帰に拠る（同じ報告は「相関分析にとどまる」）",
+   "en": "Commissioned study for developing an employment guidance program: the summary's statement that \"people receiving employment support find employment more easily\" rests on a regression that does not include wishes or motivation (the same report states that the analysis \"remains a correlation analysis\")",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "66d4b6202b3ea4b16f82c4b9fbc1a9f19368cc5f42226646e5b2f689ba2e0e62": {
+   "ja": "記載は確定／希望・意欲の違いが関連に占める大きさは資料から分からない",
+   "en": "The statement is established / how much differences in wishes and motivation account for the association cannot be determined from the material",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "9bd8fce51dc8ea3e38b3438bda0d7c988bf98a24561406a54c2c595a0904e640": {
+   "ja": "第I章 目的（1頁）",
+   "en": "Chapter I, Purpose (p. 1)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "6a293821089e3e509a595c624e89be9a6d52e882cddaf8683837ccf196efaa2f": {
+   "ja": "第II章 まとめ（6頁）",
+   "en": "Chapter II, Summary (p. 6)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "227576da732df049633353b84c13f20464f452eed2da6aad6748c57727ec9ab9": {
+   "ja": "第V章 3.(2) データセット（144頁）",
+   "en": "Chapter V, 3.(2) Dataset (p. 144)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "e8e4205dfb5b4ad91e8cd6f87321489f84a38de3202c8bbd609c7ebd33778554": {
+   "ja": "148頁",
+   "en": "p. 148",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "8d9473bae5c3b6b7d6c58ceafb6dc90dc8964aedfed01fba23857052de47b77a": {
+   "ja": "第V章 分析結果（145頁。図表100 は147頁の画像）",
+   "en": "Chapter V, Analysis results (p. 145; Figure/Table 100 is an image on p. 147)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "6dfaf7e97c77c1def6ff642bc38f89fa5b083685d16f48cb5f02c9ed26edc6ee": {
+   "ja": "149頁",
+   "en": "p. 149",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "3a06aa214a6bfff8f87cc2d30f6e9eb95d7d3f628d641beaa736c6927de36e4f": {
+   "ja": "第V章 4.(2)（152頁）",
+   "en": "Chapter V, 4.(2) (p. 152)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "ed7654e0e7b879cd49e53d0ed9fac2ae67d4dad61ef8d3d45eb237e027e82c95": {
+   "ja": "156頁",
+   "en": "p. 156",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "3e2b4b6a7651ac4ed821c6431a03eca094f3d6858182d8db25dc8d146cfa0c0c": {
+   "ja": "報告書の第II章（調査結果のまとめ、6頁）は「SCRP データの分析の結果、就労支援を受けている人は就労しやすいことが明らかになった」と書き、これを就労指導プログラムの内容の根拠に挙げる。根拠の第V章 3.(2)（144〜147頁）は、保護観察終了時に職に就いているかを被説明変数とするロジスティック回帰で、対象は令和元・2年の出所者のうち欠損を除き、出所から保護観察終了まで13か月以下で期間満了の者に限った 16,499人。「就労支援あり」のオッズ比は全体 1.25（図表100、147頁）。図表100 の説明変数は就労支援の有無と受刑中に基本的に変化しない属性で、表注の統制変数は出所年月と所属刑務所。第I章（1頁）は就労支援の対象を「受けることを希望し、その支援の対象となる者」と書き、希望しない者の中に出所後の就職見込みのない者がいるとも書くが、希望・就労意欲を表す変数は図表100 にない。結果は保護観察終了時の一時点の有職で、就労の継続はこの推定の対象外。第V章 4.(2)（152頁）は「本分析では相関分析にとどまっており、因果関係を論じることは難しい」と書く。",
+   "en": "Chapter II of the report (summary of survey results, p. 6) states that \"the analysis of SCRP data made clear that people receiving employment support find employment more easily,\" and cites this as a basis for the content of the employment guidance program. The basis, Chapter V, 3.(2) (pp. 144–147), is a logistic regression whose dependent variable is whether a person is employed at the end of probation; the subjects are limited to 16,499 persons released in 2019 and 2020 who, excluding missing data, had 13 months or less from release to the end of probation and completed their term. The odds ratio for \"employment support received\" is 1.25 overall (Figure/Table 100, p. 147). The explanatory variables in Figure/Table 100 are whether employment support was received and attributes that basically do not change during imprisonment, and the control variables given in the table note are the year and month of release and the prison of affiliation. Chapter I (p. 1) describes those covered by employment support as \"those who wish to receive it and are eligible for that support,\" and also states that among those who do not wish to receive it are persons with no prospect of finding work after release, but Figure/Table 100 contains no variable representing wishes or motivation to work. The outcome is employment at a single point in time, the end of probation, and continuation of employment is outside the scope of this estimate. Chapter V, 4.(2) (p. 152) states that \"this analysis remains a correlation analysis, and it is difficult to discuss causal relationships.\"",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "eef5523673bd0dce564f3c3f9195054f62ba4fc7d7827f5707f978a2c6dc3bd1": {
+   "ja": "問題性別就労指導プログラム及び就労問題アセスメントツール開発のための調査研究業務 報告書（令和4年度 法務省委託事業、令和5年3月）",
+   "en": "Report on the Research Project for Developing an Employment Guidance Program by Problem Type and an Employment Problem Assessment Tool (FY2022 project commissioned by the Ministry of Justice, March 2023)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "cb4239a46f3d20d362ef578e6ac7549825745a7524891c9a940ecbea6d35fb31": {
+   "ja": "別系統で支持（R079 Q1。R077 Q2 は頁番号の誤りで反証 → 頁を直して書き直した）",
+   "en": "Supported by an independent model (R079 Q1. R077 Q2 resulted in a refutation due to an error in page numbers → rewritten with the pages corrected)",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
+  },
+  "0beabd0a3fd012b450d070f86e886d4a851a89855cea8cf2a3e5d4fb9aa9cf37": {
+   "ja": "就労支援の希望・就労意欲など対象の条件をそろえた比較、またはそれを説明変数に含めた分析が報告書または補足資料に示された場合。",
+   "en": "If the report or supplementary material presents a comparison in which conditions of the subjects, such as the wish to receive employment support and motivation to work, are matched, or an analysis that includes them as explanatory variables.",
+   "src": "publish/findings.json",
+   "src_commit": "a1280e5+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-11-30"
   }
  }
 }

@@ -62,7 +62,7 @@ KS-A1	第2表 昭和4年	kensatsu/2025/25-00-02.xlsx::25-00-02	554909|153436|305
 KS-I1	第2表 平成16年	kensatsu/2025/25-00-02.xlsx::25-00-02	20988|24615	row
 KJ-L1	報道発表ページ	kensetsu_juchu/press/joho04_hh_001301.html	令和8年6月12日|差替前と比較した新旧表	page
 KJ-L1	修正情報のページ（最新の項目）	kensetsu_juchu/press/fr4_000033_shusei.html	令和７年６月３０日訂正公表	page
-KJ-I1	報道発表ページ	kensetsu_juchu/press/joho04_hh_001301.html	令和6年5月13日|令和6年度計分	page
+KJ-I1	報道発表ページ（2026-11-29 の写し、訂正後。訂正前の「令和6年5月13日」は publish/settled.tsv）	kensetsu_juchu/press/joho04_hh_001301.html	令和7年5月13日|令和6年度計分	page
 KJ-I1	記者発表資料 PDF 表紙	kensetsu_juchu/nendo/R06_press.pdf	令和7年5月13日公表	page
 KC-A1	令和5年度カード 沖縄県 単年度収支	kessan_card/pref/R05_pref_card.xlsx::48沖縄県	単年度収支|-1179138	row
 KC-A1	令和5年度カード 沖縄県 実質収支	kessan_card/pref/R05_pref_card.xlsx::48沖縄県	実質収支|4438368|5617504	row
@@ -167,3 +167,8 @@ HR-Q1	4-4-3図（再犯率、裁判確定から5年）	housouken/houkoku55/00117
 NK-K2	答弁書 衆質200第64号「一について」	kokkai_src/shuisho/shu/200/b200064.htm	九百四名|百九名	page
 NK-K2	再犯防止推進白書 令和4年版 特2-1-4表	saihan/R04/zentai_*.pdf	認知症診断者|893	page
 NK-K2	再犯防止推進白書 令和4年版 本文（検査の対象）	saihan/R04/zentai_*.pdf	60 歳以上又はその言動や生活状況等|認知症スクリーニング検査を実施	page
+SK-C2	第I章 目的（1頁）	moj_kyosei_kensho/001396881.pdf	受けることを希望し|年間約	page
+SK-C2	第II章 まとめ（6頁）	moj_kyosei_kensho/001396881.pdf	SCRP データの分析の結果|就労しやすいことが明らかになった	page
+SK-C2	第V章 3.(2) データセット（144頁）	moj_kyosei_kensho/001396881.pdf	16,499|保護観察期間の満了	page
+SK-C2	第V章 分析結果（145頁。図表100 は147頁の画像）	moj_kyosei_kensho/001396881.pdf	図表100|オッズ比	page
+SK-C2	第V章 4.(2)（152頁）	moj_kyosei_kensho/001396881.pdf	相関分析にとどまっており|因果関係を論じることは難しい	page
