@@ -1208,7 +1208,8 @@ page_en('data.html', 'Data', f"""<h1>Data and reproduction</h1><ul><li><a href="
 # 404（2026-11-25）：どの階層でも出るので、リンクは絶対パス（page() が 404.html のときだけ切り替える）
 page('404.html', 'ページが見つかりません', """<h1>ページが見つかりません</h1><p>この URL のページはありません。URL を確かめるか、下のページから探してください。</p>
 <ul><li><a href="/">トップ</a></li><li><a href="/records/">記録の一覧</a></li></ul>
-<p lang="en">Page not found. See the <a href="/en/">English top page</a> or the <a href="/en/records/">list of records</a>.</p>""")
+<p lang="en">Page not found. See the <a href="/en/">English top page</a> or the <a href="/en/records/">list of records</a>.</p><script>/* 2026-11-30：照会のメールの「…inquiries.html（「○○ 御中」の欄）」が、メールの中で全角の括弧ごとリンクになって、ここに来ていた。括弧の前までのページへ、照会文なら該当する部署の欄へ移す */
+(function(){var p;try{p=decodeURIComponent(location.pathname)}catch(e){return}var m=p.match(/^([/][^（「]*?[.]html)[（「]/);if(!m)return;var h='';var n=p.match(/「(.+?)[ 　]*御中/);if(m[1]==='/inquiries.html'&&n)h='#q-'+n[1].replace(/[ 　_（）()]+/g,'');location.replace(m[1]+h);})();</script>""")
 _nm = TS.save_missing()
 print('en: translations missing', _nm, '(run translate/translate.py, then build again)' if _nm else '')
 open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nDisallow: /\n')
