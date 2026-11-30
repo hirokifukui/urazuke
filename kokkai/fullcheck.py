@@ -33,6 +33,8 @@ def run(r):
     return {**{k: v for k, v in r.items() if k not in ('gpt',)}, 'source': s, 'claude': j}
 if __name__ == '__main__':
     R = [json.loads(l) for l in open(os.path.join(D, 'refuted2.jsonl'), encoding='utf-8') if json.loads(l)['gpt']['result'] == '別系統で支持']
+    # 2026-11-30：広い範囲での照らし直しは死亡事例検証の報告（第N次）だけが対象。虐待相談件数などは series_check で照らし直し済みなので渡さない（渡すと第N次が取れずに止まっていた）
+    R = [r for r in R if re.search(r'第(\d+)次', r['source']['name'])]
     with cf.ThreadPoolExecutor(3) as ex, open(os.path.join(D, 'classified3.jsonl'), 'w', encoding='utf-8') as w:
         for x in ex.map(run, R):
             w.write(json.dumps(x, ensure_ascii=False) + '\n'); print(x['date'], x['source']['name'][-7:], len(x['source']['text']), x['claude'].get('type'), x['claude'].get('speech_quote_ok'), x['claude'].get('source_quote_ok'), '|', x['claude'].get('explanation', '')[:200], flush=True)

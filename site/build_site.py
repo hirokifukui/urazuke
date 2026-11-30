@@ -125,7 +125,7 @@ ol.flow li:not(:last-child)::after{content:"";position:absolute;right:-1.05rem;t
 ol.flow .fn{font-size:.75rem;color:var(--sub);letter-spacing:.1em}
 ol.flow b{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:1.15rem;letter-spacing:.08em}
 ol.flow li span:last-child{font-size:.82rem;color:var(--sub);line-height:1.6}
-table.resp td.rk{font-size:.8rem;line-height:1.5}table.resp td.rk b{font-family:"Hiragino Mincho ProN",serif;font-size:1rem;margin-right:.3rem}table.resp td.z{color:var(--sub);text-align:center}table.resp td.fix b,table.resp td.late b{color:var(--acc)}table.resp tr.rsum td{border-top:2px solid var(--line,#ccc)}ol.tl{list-style:none;margin:.6rem 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 0}ol.tl li{display:flex;flex-direction:column;padding:.2rem 1rem .2rem .7rem;border-left:2px solid var(--acc);font-size:.85rem}ol.tl li b{font-family:"Hiragino Mincho ProN",serif;font-size:1.05rem;font-weight:600}ol.tl li span{color:var(--sub)}ol.tl li.open{border-left-style:dashed}p.loop{margin:.9rem 0 0;font-size:.9rem;color:var(--sub)}p.loop b{color:var(--acc);font-weight:600}
+table.resp td.rk{font-size:.8rem;line-height:1.5}table.resp td.rk b{font-family:"Hiragino Mincho ProN",serif;font-size:1rem;margin-right:.3rem}table.resp td.z{color:var(--sub);text-align:center}table.resp td.fix b,table.resp td.late b{color:var(--acc)}table.resp tr.grp th{font-weight:400;color:var(--sub);font-size:.75rem;text-align:left;border-bottom:1px solid var(--line)}table.resp tr.rsum td{border-top:2px solid var(--line,#ccc)}ol.tl{list-style:none;margin:.6rem 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 0}ol.tl li{display:flex;flex-direction:column;padding:.2rem 1rem .2rem .7rem;border-left:2px solid var(--acc);font-size:.85rem}ol.tl li b{font-family:"Hiragino Mincho ProN",serif;font-size:1.05rem;font-weight:600}ol.tl li span{color:var(--sub)}ol.tl li.open{border-left-style:dashed}p.loop{margin:.9rem 0 0;font-size:.9rem;color:var(--sub)}p.loop b{color:var(--acc);font-weight:600}
 .why{margin:2.6rem 0 0;padding:1.3rem 1.5rem;border-left:3px solid var(--acc);background:var(--paper)}
 .why b{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;letter-spacing:.08em}.why p{margin:.4rem 0 0;max-width:40em}
 .nums.top{margin:2.6rem 0 0}
@@ -817,9 +817,9 @@ _rowj = lambda f: f'<tr data-v="{f["影響"]}" data-k="{e(f["区分"].split("（
 rows = type_rows(_rowj, F)
 opts = lambda xs: ''.join(f'<option>{e(x)}</option>' for x in xs)
 # 照会への対応の一覧（2026-11-30）。照会先（省庁・局）ごとに、照会の状態を事実の区分だけで数え、記録の ID を並べる。意図の言葉は使わない。
-RESP_COLS = [('ans', '回答あり', 'Responded'), ('fix', '回答なしで訂正', 'Corrected without responding'),
-             ('late', '期限までに回答なし', 'No response by the deadline'), ('wait', '回答待ち（期限前）', 'Awaiting response (before deadline)'),
-             ('none', '未照会', 'Not yet sent')]
+RESP_COLS = [('none', '未照会', 'Not yet sent'), ('wait', '回答待ち（期限前）', 'Awaiting response (before deadline)'),
+             ('ans', '回答あり', 'Responded'), ('fix', '回答なしで訂正', 'Corrected without responding'),
+             ('late', '期限までに回答なし', 'No response by the deadline')]   # 2026-11-30：左に進行中（時系列）、右に結果。回答のない二つを右端に並べる
 def resp_kind(f):
     q, d = f['照会'], f.get('決着')
     if q.startswith('未照会'): return 'none'
@@ -842,7 +842,7 @@ def resp_table(en=False):
     lead = ('<p class="muted">Each record\'s inquiry, counted by the office it was sent to. "Corrected without responding": the publisher changed the cited passage while no response to the inquiry had arrived (see each record for the dates and before/after copies). Deadline: 30 days after the inquiry.</p>'
             if en else '<p class="muted">記録ごとの照会を、照会先ごとに数えています。「回答なしで訂正」は、照会への回答が届かないまま、公表元が記録の箇所を直したものです（日付と前後の写しは各記録のページに）。期限は照会日から30日です。</p>')
     return (('<h2>Responses to inquiries</h2>' if en else '<h2>照会への対応</h2>') + lead
-            + '<div class="tw"><table class="resp"><tr><th>' + ('Sent to' if en else '照会先') + '</th>' + ''.join(f'<th>{nm(c)}</th>' for c in cols) + '</tr>' + rows + sums + '</table></div>')
+            + '<div class="tw"><table class="resp"><tr class="hd grp"><th></th>' + ''.join(f'<th colspan="{n_}">{g_}</th>' for g_, n_ in [(('In progress' if en else '進行中'), sum(c[0] in ('none', 'wait') for c in cols)), (('Outcome' if en else '結果'), sum(c[0] in ('ans', 'fix', 'late') for c in cols))] if n_) + '</tr><tr><th>' + ('Sent to' if en else '照会先') + '</th>' + ''.join(f'<th>{nm(c)}</th>' for c in cols) + '</tr>' + rows + sums + '</table></div>')
 
 page('records/index.html', '記録', f"""<h1>記録</h1><p class="muted">{len(F)} 件。区分は「進め方」、確実さ・確認の状態は「方法」を参照。</p>
 {resp_table()}<h2>記録の一覧</h2>

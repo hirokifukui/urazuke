@@ -23,5 +23,5 @@ step python3 kokkai/confirm.py "$D"   # 2026-11-21：載せる候補を、主張
 step python3 kokkai/diagnose.py "$D"   # 2026-11-21：確かめで型が合わなかった候補の原因（根拠・足りない情報）を残す
 step python3 kokkai/report.py "$D"
 step python3 kokkai/export.py "$D"   # 2026-11-21 再開：3回判定・二者の反証・確認の反証を通ったものだけ（METHODS r57）
-[ -n "$FAIL" ] && python3 crawl/notify.py "⚠️ URAZUKE 国会答弁の回 $D：失敗した段 $FAIL（$O/weekly.log）"
+[ -n "$FAIL" ] && python3 crawl/notify.py "⚠️ URAZUKE 国会答弁の回 ${D}：失敗した段${FAIL}（${O}/weekly.log）"
 exit 0
