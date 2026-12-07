@@ -64,6 +64,14 @@
    "src_commit": "untracked",
    "model": "claude-opus-5-5",
    "date": "2026-11-30"
+  },
+  "f28db61e4cd4d78f94370ad751c2100fb876141bba81972b3c45099b01267cc9": {
+   "ja": "こども家庭庁 成育局",
+   "en": "Child Development Bureau, Children and Families Agency",
+   "src": "records/index",
+   "src_commit": "untracked",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
   }
  }
 }

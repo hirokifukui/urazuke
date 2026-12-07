@@ -1728,6 +1728,22 @@
    "src_commit": "56cbd75+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-30"
+  },
+  "ffed117fdf12b8e007b58118abe778c586cbd2b214c656ed25b7e4c739eee585": {
+   "ja": "予防のためのこどもの死亡検証（CDR）体制整備モデル事業",
+   "en": "Model Project for Establishing Systems of Child Death Review (CDR) for Prevention",
+   "src": "site/build_site.py",
+   "src_commit": "060e3d3+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "8ad71ef1ae39449fb0c019fb175b8039a45375c1f36a65313862a78a5109cab3": {
+   "ja": "こども家庭庁・国立成育医療研究センター",
+   "en": "Children and Families Agency and National Center for Child Health and Development",
+   "src": "site/build_site.py",
+   "src_commit": "060e3d3+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
   }
  }
 }

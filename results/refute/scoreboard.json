@@ -753,15 +753,29 @@
     "SK-C2"
    ],
    "date": "2026-11-30"
+  },
+  {
+   "round": "R080",
+   "n": 2,
+   "支持": 2,
+   "反証": 0,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "CD-A1",
+    "CD-A2"
+   ],
+   "date": "2026-12-07"
   }
  ],
  "total": {
-  "n": 220,
-  "支持": 139,
+  "n": 222,
+  "支持": 141,
   "反証": 18,
   "判定不能": 63,
-  "rounds": 46,
-  "rounds_adopted": 45
+  "rounds": 47,
+  "rounds_adopted": 46
  },
  "events": [
   {
@@ -2486,6 +2500,22 @@
    "q": "Q1",
    "verdict": "支持",
    "date": "2026-11-30",
+   "plain": false
+  },
+  {
+   "id": "CD-A1",
+   "round": "R080",
+   "q": "Q2",
+   "verdict": "支持",
+   "date": "2026-12-07",
+   "plain": false
+  },
+  {
+   "id": "CD-A2",
+   "round": "R080",
+   "q": "Q3",
+   "verdict": "支持",
+   "date": "2026-12-07",
    "plain": false
   }
  ]

@@ -1,0 +1,138 @@
+# 巡回の報告（2026-12-06、前回 2026-11-29）
+**状態：変化あり**
+
+- HEAD を送った URL：8561。前回 200 で今回 200 以外：64。
+- 取り直して比べた URL：2819。中身が変わった資料：0。取得に失敗：0。
+
+## 入口のページの新しいリンク（前回からの新規。詳しくは WATCH.md）
+  - 2026年12月2日掲載 被保護者調査（令和８年９月分概数） NEW　https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/09.html
+  - 2026年11月30日掲載 医療施設動態調査（令和8(2026)年9月末概数） NEW　https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2609.html
+  - 2026年12月4日掲載 「人口動態統計月報（概数）」令和８（2026）年７月分 NEW　https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2026/07.html
+  - 誰一人取り残されない学びの保障に向けた不登校対策推進本部（第6回）　https://www.mext.go.jp/b_menu/shingi/chousa/shotou/185/kaisai/1422183_00006.htm
+  - 衛生行政報告例　https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450027
+  - 会議資料 moj｜法制審議会ー刑事法（犯罪被害者関係）部会｜法制審議会開催予定表（令和８年１２月）｜https://www.moj.go.jp/content/001475055.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜【別添】オンライン傍聴注意事項［449KB］｜https://www.mhlw.go.jp/content/11305000/001773547.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜別紙［46KB］｜https://www.mhlw.go.jp/content/11121000/001773209.pdf
+  - 会議資料 mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜令和８年度健康危機における保健活動推進会議プログラム」［299KB］｜https://www.mhlw.go.jp/content/10901000/001774413.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［112KB］｜https://www.mhlw.go.jp/content/001772903.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：848KB］｜https://www.mhlw.go.jp/content/001772904.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：1.1MB］｜https://www.mhlw.go.jp/content/001773333.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３－１［PDF形式：1.1MB］｜https://www.mhlw.go.jp/content/001772906.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３－２［PDF形式：995KB］｜https://www.mhlw.go.jp/content/001772907.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001772908.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001772909.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料３［PDF形式：640KB］｜https://www.mhlw.go.jp/content/001772910.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［104KB］｜https://www.mhlw.go.jp/content/001745420.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：465KB］｜https://www.mhlw.go.jp/content/001761141.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：1.8MB］｜https://www.mhlw.go.jp/content/001745426.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：828KB］｜https://www.mhlw.go.jp/content/001745431.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001745437.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001745440.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料３［PDF形式：631KB］｜https://www.mhlw.go.jp/content/001745441.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［91KB］｜https://www.mhlw.go.jp/content/001727659.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：424KB］｜https://www.mhlw.go.jp/content/001745247.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：1.6MB］｜https://www.mhlw.go.jp/content/001727660.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：224KB］｜https://www.mhlw.go.jp/content/001727661.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001727662.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001727663.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［97KB］｜https://www.mhlw.go.jp/content/001727468.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：407KB］｜https://www.mhlw.go.jp/content/001741132.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：499KB］｜https://www.mhlw.go.jp/content/001726853.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：224KB］｜https://www.mhlw.go.jp/content/001726854.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001727042.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001727043.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［110KB］｜https://www.mhlw.go.jp/content/001711143.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：336KB］｜https://www.mhlw.go.jp/content/001726847.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：223KB］｜https://www.mhlw.go.jp/content/001713019.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：437KB］｜https://www.mhlw.go.jp/content/001713021.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３［PDF形式：339KB］｜https://www.mhlw.go.jp/content/001713022.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001713023.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001713024.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［120KB］｜https://www.mhlw.go.jp/content/001666810.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：488KB］｜https://www.mhlw.go.jp/content/001684792.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：494KB］｜https://www.mhlw.go.jp/content/001666995.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-１［PDF形式：226KB］｜https://www.mhlw.go.jp/content/001667002.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-２［PDF形式：1.8MB］｜https://www.mhlw.go.jp/content/001667003.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-３［PDF形式：590KB］｜https://www.mhlw.go.jp/content/001667004.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-４［PDF形式：285KB］｜https://www.mhlw.go.jp/content/001667005.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-５［PDF形式：234KB］｜https://www.mhlw.go.jp/content/001667006.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３［PDF形式：237KB］｜https://www.mhlw.go.jp/content/001667007.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001667008.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：418KB］｜https://www.mhlw.go.jp/content/001667009.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［46KB］｜https://www.mhlw.go.jp/content/001697743.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：486KB］｜https://www.mhlw.go.jp/content/001711790.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：289KB］｜https://www.mhlw.go.jp/content/001643839.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料2-1［PDF形式：878KB］｜https://www.mhlw.go.jp/content/001676455.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料2-5［PDF形式：247KB］｜https://www.mhlw.go.jp/content/001676456.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３［PDF形式：227KB］｜https://www.mhlw.go.jp/content/001643840.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001643841.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：71KB］｜https://www.mhlw.go.jp/content/001643842.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［41KB］｜https://www.mhlw.go.jp/content/001604113.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：310KB］｜https://www.mhlw.go.jp/content/001630680.pdf
+  - 会議資料 mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：2.3MB］｜https://www.mhlw.go.jp/content/001604114.pdf
+
+## 200 以外を返した URL
+- https://www.ncnp.go.jp/nimh/seisaku/data/630/assets/excel/h27_630.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/630/assets/excel/h28_630.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/630/assets/pdf/h27_630.pdf（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/630/assets/pdf/h28_630.pdf（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h29/h29_630_houmonkango.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h29/h29_630_iryouhogo.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h29/h29_630_jititai.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h29/h29_other_totalization_630.zip?v=2022031701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h30/h30_630_houmonkango.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h30/h30_630_iryouhogo.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h30/h30_630_jititai.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/h30/h30_other_totalization_630.zip?v=2022031701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/longterm_1998_2025.xlsx?v=2026072301（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r1/r1_630_houmonkango.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r1/r1_630_iryouhogo.zip?v=2021111801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r1/r1_630_jititai.zip?v=2021111801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r1/r1_other_totalization_630.zip?v=2022031701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r1/r1_zennkoku_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r1/r1_zennkoku_tennki_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r2/r2_630_houmonkango.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r2/r2_630_iryouhogo.zip?v=2021111801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r2/r2_630_jititai.zip（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r2/r2_other_totalization_630.zip?v=2022031701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r2/r2_zennkoku_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r2/r2_zennkoku_tennki_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_630_houmonkango.zip?v=20230207（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_630_jititai.zip?v=2022122701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_630_shinryou.zip?v=2022122702（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_630_shisetu.zip?v=2022122701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_other_totalization_630.zip?v=2022042701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_zennkoku_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r3/r3_zennkoku_tennki_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_630_houmonkango.zip?v=2023080101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_630_jititai.zip?v=2023080101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_630_shinryou.zip?v=2023032801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_630_shisetu.zip?v=2023032801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_other_totalization_630.zip?v=2023032801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_zennkoku_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r4/r4_zennkoku_tennki_nyuuinnryou.zip?v=20230829（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_630_houmonkango.zip?v=2024070201（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_630_jititai.zip?v=2024061801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_630_shinryou.zip?v=2024061801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_630_shisetu.zip?v=2024061801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_other_totalization_630.zip?v=2024032601（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_zennkoku_nyuuinnryou.zip?v=2024032601（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r5/r5_zennkoku_tennki_nyuuinnryou.zip?v=2024032601（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_630_houmonkango.zip?v=2026111101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_630_jititai.zip?v=2025070101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_630_shinryou.zip?v=2025070101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_630_shisetu.zip?v=2025070101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_other_totalization_630.zip?v=2025070101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_zennkoku_nyuuinnryou.zip?v=2025052201（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r6/r6_zennkoku_tennki_nyuuinnryou.zip?v=2025031801（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_630_houmonkango.zip?v=2026111101（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_630_jititai.zip?v=2026072301（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_630_shinryou.zip?v=2026072301（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_630_shisetu.zip?v=2026072301（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_other_totalization_630.zip?v=2026032401（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_zennkoku_nyuuinnryou.zip?v=2026052201（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/excel/r7/r7_zennkoku_tennki_nyuuinnryou.zip?v=2026052201（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/pdf/H29_H30_zaiinkikan_revision.pdf?v=2022031701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/pdf/errata.pdf?v=2022122701（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/pdf/teigisyo(R6_630).pdf?v=2026052201（robots）
+- https://www.ncnp.go.jp/nimh/seisaku/data/assets/pdf/teigisyo(R7_630).pdf?v=2026111101（robots）

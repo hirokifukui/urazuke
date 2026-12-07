@@ -15008,6 +15008,158 @@
    "src_commit": "89a6b0a+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-30"
+  },
+  "73578906a0677b3578b2bfddb6c645ccb941f753529eb503d0002260a7bcdad4": {
+   "ja": "こどもの死亡検証モデル事業 令和6年度のまとめ：令和6年の「説明をしなかった」126件の割合を、令和5年の把握数 321件で割っている（令和6年は 310件）",
+   "en": "Child Death Review model project, FY2024 summary: the proportion for the 126 cases in 2024 where \"no explanation was given\" is calculated by dividing by 321, the number of cases identified in 2023 (the figure for 2024 is 310)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "7d429c43a4e280a764a07d0d7e559063b69a6986a57a8f49d8880d5b21a1fe96": {
+   "ja": "分母の年の食い違いは確定（本文と表6・表7）",
+   "en": "The mismatch in the year of the denominator is established (main text and Tables 6 and 7)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "6dcb05dbcf28e51386ff124603dba48a37312718cad793a9d57ac5d788a020cb": {
+   "ja": "2.4.1（21頁）",
+   "en": "2.4.1 (p. 21)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "925c33eee322237c4a7e1a627875f93bd8da4dde2e035741caeff4f688996142": {
+   "ja": "23頁",
+   "en": "p. 23",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "6af7c52fd645c9d60ab4af0aa6a40e525117b2d8fece7dedf772818a6a3bb3f7": {
+   "ja": "2.4.1（20頁）",
+   "en": "2.4.1 (p. 20)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "44f21b07fc217a044dc8845b95c48522895040a713944718a880ee6991ce536e": {
+   "ja": "22頁",
+   "en": "p. 22",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "a0ed5f0953efb74ac2a7f39d48b721dac3040523329d98fb24a0ec1cddc3ca86": {
+   "ja": "まとめの 2.4.1（21頁）は「令和 6 年に説明をしなかったとして把握した事例数は 126 件であり、把握した事例数（10 自治体 321 件）に対する割合は 39.3%となる」と書く。321件は令和5年の把握数（20頁の本文、表6 の見出し）で、令和6年の把握数は 310件（20頁の本文、表7 の見出し）。126/310 は 40.6％（再計算）。同じ段落で比べる先の「同意取得のための説明が実施できた割合は 50.6％」は令和6年の値（157/310）。310件から説明した157件を除くと153件で、126件とは27件違う。本文の「すべては把握しきれなかった」という結論は、どちらの分母でも変わらない。",
+   "en": "Section 2.4.1 of the summary (p. 21) states: \"The number of cases identified in 2024 as cases where no explanation was given is 126, and the proportion relative to the number of cases identified (321 cases in 10 municipalities) is 39.3%.\" The figure of 321 cases is the number identified in 2023 (main text on p. 20, heading of Table 6); the number identified in 2024 is 310 (main text on p. 20, heading of Table 7). 126/310 is 40.6% (recalculated). The figure it is compared with in the same paragraph, \"the proportion in which an explanation to obtain consent could be given was 50.6%\", is the 2024 value (157/310). Subtracting the 157 cases in which an explanation was given from 310 leaves 153, which differs from 126 by 27. The conclusion in the main text that \"not all could be identified\" does not change with either denominator.",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "1903837aff06e9e61d05545609fdfa108aa1ee57ab7a6a3fed2b0738cd51dd2a": {
+   "ja": "別系統で支持（R080 Q3）",
+   "en": "Supported by an independent model (R080 Q3)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "d4c3e17fe3944f08d87e1154732d3b2432203f0ef42b839d9b24809998824703": {
+   "ja": "126件が令和5年の事例であること、または令和6年の把握数を 321件とする説明が示された場合。",
+   "en": "If it is shown that the 126 cases are cases from 2023, or an explanation is given that puts the number of cases identified in 2024 at 321.",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "78f8c792915a2e08a369d79a4a2a2600a2abdd1bbaa86f039b11e09de2b82cd0": {
+   "ja": "予防のためのこどもの死亡検証体制整備モデル事業 参加自治体による事業実績報告書および事後評価のまとめ",
+   "en": "Model Project for Establishing a Child Death Review System for Prevention: Summary of Project Performance Reports and Post-Evaluations by Participating Local Governments",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "00084eebc44e5ffc3e1d1cb4e570b7100b905eaf078fe5ffad15bd6e84d6ba9a": {
+   "ja": "こどもの死亡検証モデル事業 令和6年度のまとめ：表7 の同意 87件に対し、死因の内訳の和は 98件",
+   "en": "Child Death Review Model Project, FY2024 summary: against 87 consents in Table 7, the breakdown by cause of death sums to 98",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "7b269024059a146632becf7b9a389d2a929b9f2c6fa4ffea8b59c60a0a4b0878": {
+   "ja": "表の中の和の食い違いは確定（表の値から）／どの値が違うかは要照会",
+   "en": "The discrepancy in the sum within the table is established (from the table values) / which value differs requires inquiry",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "0fcef923983973bd8fd98a1090d933817d8d3e882047f1bec469cdec4f17e81f": {
+   "ja": "表7（24頁）",
+   "en": "Table 7 (p. 24)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "d972b5c0aa1dc355f2557755d7d1c0fc3c796aea4b1656475e7cbe4023edb027": {
+   "ja": "公表にあたっての修正（1頁）",
+   "en": "Modifications for publication (p. 1)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "b14396c68a4a017fc58253627445225c756b37e2a5be0e4542e4f42b3460f5cc": {
+   "ja": "まとめの表7（令和6年における同意取得状況、24頁）で、同意の件数は 87。同じ行の「事例の死因」に挙げた件数（病死・自然死 64、交通事故 5、転倒・転落 1、溺水 6、窒息 6、中毒 1、自殺 10、その他及び不詳の外因 2、不詳の死 3）の和は 98 で、87 と 11 違う。同じ表の不同意 70 は死因の和 70 と一致し、同意と不同意の和 157 は表の説明件数 157、2.4.1 の本文（20頁）の「説明が実施できた件数は 157 例」「同意が得られたのは 87 例」と一致する。表6（令和5年）の同意 98・不同意 76 は、それぞれ死因の和と一致する。1事例に複数の死因を数えるという注はない。まとめの1頁は「個人が特定されることのないように、部分的に数値の統合や、表を改編する等の修正を加えた」と書く。どの死因の値が違うか、差の 11 が何を表すかは資料から決まらない。",
+   "en": "In Table 7 of the summary (status of consent acquisition in 2024, p. 24), the number of consents is 87. The counts listed in the same row under `事例の死因` (cause of death of the case) (illness/natural death 64, traffic accident 5, fall 1, drowning 6, suffocation 6, poisoning 1, suicide 10, other and unknown external causes 2, unknown death 3) sum to 98, which differs from 87 by 11. In the same table, non-consent 70 matches the sum of causes of death, 70, and the sum of consent and non-consent, 157, matches the number of explanations in the table, 157, and the text of 2.4.1 (p. 20), \"the number of cases in which an explanation could be given was 157\" and \"consent was obtained in 87 cases\". In Table 6 (2023), consent 98 and non-consent 76 each match the sum of causes of death. There is no note stating that multiple causes of death are counted for a single case. Page 1 of the summary states that \"modifications such as partially combining figures or restructuring tables were made so that individuals cannot be identified\". Which cause-of-death value differs, and what the difference of 11 represents, cannot be determined from the material.",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "b387cdf6d716306f25ee0659da1c5753e70d35907e476e645c4544cfc6391f22": {
+   "ja": "予防のためのこどもの死亡検証体制整備モデル事業 参加自治体による事業実績報告書および事後評価のまとめ（令和6年度、こども家庭庁・国立成育医療研究センター、2026-11-25）",
+   "en": "Model Project for Establishing a Child Death Review System for Prevention: Summary of Project Performance Reports and Post-Evaluations by Participating Local Governments (FY2024, Children and Families Agency and National Center for Child Health and Development, 2026-11-25)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "e6da89e676e5d7656ee3744540f07a6dd14786f97e33cbbb931abcfc68076c9d": {
+   "ja": "別系統で支持（R080 Q2）",
+   "en": "Supported by an independent model (R080 Q2)",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "e53b38189ace7b5c7d36ddee95d58d5a457b54a62095be357f4b3d5032330b0e": {
+   "ja": "表7 の同意の死因が1事例に複数数えられていることを示す注・説明、または表7 の同意の件数・死因の件数の訂正が示され、和が合う場合。",
+   "en": "If a note or explanation is shown indicating that causes of death for consents in Table 7 are counted more than once per case, or if a correction of the number of consents or the cause-of-death counts in Table 7 is shown and the sum matches.",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "9a1479f39776b7d4bd18f9b49b38eaa9a37e4e13b4c0802b3f4de01d2cfed563": {
+   "ja": "こども家庭庁 成育局 母子保健課",
+   "en": "Maternal and Child Health Division, Child Development Bureau, Children and Families Agency",
+   "src": "publish/findings.json",
+   "src_commit": "5f9752a+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
   }
  }
 }

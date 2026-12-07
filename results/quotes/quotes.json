@@ -2772,5 +2772,69 @@
     "text": "本分析では相関分析にとどまっており、因果関係を論じることは難しい。"
    }
   ]
+ },
+ {
+  "id": "CD-A1",
+  "label": "表7（24頁）",
+  "glob": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+  "tokens": [
+   "表 7",
+   "780 人"
+  ],
+  "hits": [
+   {
+    "file": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+    "where": "26頁",
+    "text": "表 7 令和 6 年における同意取得状況"
+   }
+  ]
+ },
+ {
+  "id": "CD-A1",
+  "label": "公表にあたっての修正（1頁）",
+  "glob": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+  "tokens": [
+   "数値の統合",
+   "表を改編"
+  ],
+  "hits": [
+   {
+    "file": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+    "where": "3頁",
+    "text": "つつ、個人が特定されることのないように、部分的に数値の統合や、表を改編する等の修正"
+   }
+  ]
+ },
+ {
+  "id": "CD-A2",
+  "label": "2.4.1（21頁）",
+  "glob": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+  "tokens": [
+   "126 件",
+   "39.3%"
+  ],
+  "hits": [
+   {
+    "file": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+    "where": "23頁",
+    "text": "たようである。また、令和 6 年に説明をしなかったとして把握した事例数は 126 件であり、"
+   }
+  ]
+ },
+ {
+  "id": "CD-A2",
+  "label": "2.4.1（20頁）",
+  "glob": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+  "tokens": [
+   "310 件",
+   "50.6％"
+  ],
+  "hits": [
+   {
+    "file": "cdr_model/20261125_policies_boshihoken_child-death-review_37.pdf",
+    "where": "22頁",
+    "text": "ル事業で把握した件数は 10 自治体 310 件であり、そのうち同意取得のための説明が実施で"
+   }
+  ]
  }
 ]

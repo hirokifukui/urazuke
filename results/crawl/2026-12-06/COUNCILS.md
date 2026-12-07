@@ -1,0 +1,93 @@
+# 検討会・審議会の資料（2026-12-06）
+- 入口 8、見つかった PDF 1864、新しいもの 224、取得 60、エラー 79
+
+- moj｜法制審議会ー刑事法（犯罪被害者関係）部会｜法制審議会開催予定表（令和８年１２月）｜https://www.moj.go.jp/content/001475055.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜【別添】オンライン傍聴注意事項［449KB］｜https://www.mhlw.go.jp/content/11305000/001773547.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜別紙［46KB］｜https://www.mhlw.go.jp/content/11121000/001773209.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜令和８年度健康危機における保健活動推進会議プログラム」［299KB］｜https://www.mhlw.go.jp/content/10901000/001774413.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［112KB］｜https://www.mhlw.go.jp/content/001772903.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：848KB］｜https://www.mhlw.go.jp/content/001772904.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：1.1MB］｜https://www.mhlw.go.jp/content/001773333.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３－１［PDF形式：1.1MB］｜https://www.mhlw.go.jp/content/001772906.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３－２［PDF形式：995KB］｜https://www.mhlw.go.jp/content/001772907.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001772908.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001772909.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料３［PDF形式：640KB］｜https://www.mhlw.go.jp/content/001772910.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［104KB］｜https://www.mhlw.go.jp/content/001745420.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：465KB］｜https://www.mhlw.go.jp/content/001761141.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：1.8MB］｜https://www.mhlw.go.jp/content/001745426.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：828KB］｜https://www.mhlw.go.jp/content/001745431.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001745437.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001745440.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料３［PDF形式：631KB］｜https://www.mhlw.go.jp/content/001745441.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［91KB］｜https://www.mhlw.go.jp/content/001727659.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：424KB］｜https://www.mhlw.go.jp/content/001745247.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：1.6MB］｜https://www.mhlw.go.jp/content/001727660.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：224KB］｜https://www.mhlw.go.jp/content/001727661.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001727662.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001727663.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［97KB］｜https://www.mhlw.go.jp/content/001727468.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：407KB］｜https://www.mhlw.go.jp/content/001741132.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：499KB］｜https://www.mhlw.go.jp/content/001726853.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：224KB］｜https://www.mhlw.go.jp/content/001726854.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001727042.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001727043.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［110KB］｜https://www.mhlw.go.jp/content/001711143.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：336KB］｜https://www.mhlw.go.jp/content/001726847.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：223KB］｜https://www.mhlw.go.jp/content/001713019.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２［PDF形式：437KB］｜https://www.mhlw.go.jp/content/001713021.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３［PDF形式：339KB］｜https://www.mhlw.go.jp/content/001713022.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001713023.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：144KB］｜https://www.mhlw.go.jp/content/001713024.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［120KB］｜https://www.mhlw.go.jp/content/001666810.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：488KB］｜https://www.mhlw.go.jp/content/001684792.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：494KB］｜https://www.mhlw.go.jp/content/001666995.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-１［PDF形式：226KB］｜https://www.mhlw.go.jp/content/001667002.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-２［PDF形式：1.8MB］｜https://www.mhlw.go.jp/content/001667003.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-３［PDF形式：590KB］｜https://www.mhlw.go.jp/content/001667004.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-４［PDF形式：285KB］｜https://www.mhlw.go.jp/content/001667005.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料２-５［PDF形式：234KB］｜https://www.mhlw.go.jp/content/001667006.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３［PDF形式：237KB］｜https://www.mhlw.go.jp/content/001667007.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001667008.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：418KB］｜https://www.mhlw.go.jp/content/001667009.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［46KB］｜https://www.mhlw.go.jp/content/001697743.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：486KB］｜https://www.mhlw.go.jp/content/001711790.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：289KB］｜https://www.mhlw.go.jp/content/001643839.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料2-1［PDF形式：878KB］｜https://www.mhlw.go.jp/content/001676455.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料2-5［PDF形式：247KB］｜https://www.mhlw.go.jp/content/001676456.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料３［PDF形式：227KB］｜https://www.mhlw.go.jp/content/001643840.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料１［PDF形式：286KB］｜https://www.mhlw.go.jp/content/001643841.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜参考資料２［PDF形式：71KB］｜https://www.mhlw.go.jp/content/001643842.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事次第［41KB］｜https://www.mhlw.go.jp/content/001604113.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜議事録［PDF形式：310KB］｜https://www.mhlw.go.jp/content/001630680.pdf
+- mhlw｜精神保健医療福祉の今後の施策推進に関する検討会｜資料１［PDF形式：2.3MB］｜https://www.mhlw.go.jp/content/001604114.pdf
+- エラー：moj 第１４回国際連合犯罪防止刑事司法会議（京都コングレス） HTTPError
+- エラー：moj 第１４回国際連合犯罪防止刑事司法会議（京都コングレス） HTTPError
+- エラー：moj 第１４回国際連合犯罪防止刑事司法会議（京都コングレス） HTTPError
+- エラー：moj 法制審議会ー刑事法（犯罪被害者関係）部会 HTTPError
+- エラー：moj 「地域再犯防止推進モデル事業」（再犯防止等推進調査地方公共団体委託事業）の平成31年度開始分の公募について HTTPError
+- エラー：moj 地域再犯防止推進モデル事業（第２次公募）の委託先の選定結果を公表します。 HTTPError
+- エラー：moj 地域再犯防止推進モデル事業（第１次公募）の委託先の選定結果を公表します。 HTTPError
+- エラー：moj 「地域再犯防止推進モデル事業」（再犯防止等推進調査地方公共団体委託事業）の第２次公募について HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError

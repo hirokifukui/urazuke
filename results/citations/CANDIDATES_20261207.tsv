@@ -1,0 +1,15 @@
+cid	rec	url	fetched_utc	status	file	sha256	datePublished
+P-JH-20261207-01	JH-A1	https://www.kyobun.co.jp/article/2026112002	2026-12-07T11:25:14+00:00	200	P-JH-20261207-01.html	bd445a44eaa6908ccb347ffd9dd9f6d740bfd1d19a74c640083bbb08c69707d9	2026-11-20T20:55:00+09:00
+P-JH-20261207-02	JH-A1	https://www.kyobun.co.jp/article/2026102604	2026-12-07T11:25:16+00:00	200	P-JH-20261207-02.html	b34d851929a5d3ce5628bd94cec51406b3d24a1330877b5ee225c66f9692527d	2026-10-26T20:55:00+09:00
+P-JH-20261207-03	JH-A1	https://manapri.net/student-suicide-490-record-pace-2026/	2026-12-07T11:25:19+00:00	200	P-JH-20261207-03.html	cf598b32254339ad06160faa135a6b105b8417c9ef8839d06752894e9745b832	2026-11-22T09:51:08+0900
+P-JH-20261207-04	JH-A1	https://note.com/lifelink/n/n007797076288	2026-12-07T11:25:19+00:00	200	P-JH-20261207-04.html	701b6b2803b6cfbab1a9e4afe70d27b57cc0fd8bc27671a9fca94acb4e76251a	2026-03-28T15:07:32.000+0
+P-ST-20261207-05	ST-D1	https://sp.m.jiji.com/article/show/3736554	2026-12-07T11:25:20+00:00	取得できず（HTTPError: HTTP Error 404: Not Found）			
+P-ST-20261207-06	ST-D1	https://www.japantimes.co.jp/news/2026/03/19/japan/crime-legal/domestic-violence-consultation-record/	2026-12-07T11:25:21+00:00	robots.txt で拒否（取得しない）			
+P-ST-20261207-07	ST-I2	https://sp.m.jiji.com/article/show/3736551	2026-12-07T11:25:21+00:00	取得できず（HTTPError: HTTP Error 404: Not Found）			
+P-ST-20261207-08	ST-I2	https://newsdig.tbs.co.jp/articles/-/2462140?display=1	2026-12-07T11:25:21+00:00	200	P-ST-20261207-08.html	2fa68f875be4ff58de484d78e24b5fd969afae56cc62b54cf0df2d8af2b05c5d	2026-02-12T10:06:04+09:00
+P-ST-20261207-09	ST-I2	https://sp.m.jiji.com/article/show/3533370	2026-12-07T11:25:21+00:00	取得できず（HTTPError: HTTP Error 404: Not Found）			
+P-ST-20261207-10	ST-C1	https://www.sp-network.co.jp/column-report/column/kiki-topics/20261026.html	2026-12-07T11:25:23+00:00	200	P-ST-20261207-10.html	3fa7bd134d89ae9f820b779e5d882f529ef3e133cbad500a10edf6a8bf75c01a	2026-10-26T07:58:59+00:00
+P-GY-20261207-11	GY-Q1	http://www3.nhk.or.jp/news/html/20240924/k10014590631000.html	2026-12-07T11:25:26+00:00	取得できず（HTTPError: HTTP Error 404: Not Found）			
+P-GY-20261207-12	GY-Q1	https://news.ntv.co.jp/category/society/a2be98832eee4e9c94097eddd921034f	2026-12-07T11:25:26+00:00	200	P-GY-20261207-12.html	4bf1709bfbf773c01daabdd8d3f32c9796da9ae0ad801e9214ec893ea96ef5d3	2024-09-13T14:10:00+09:00
+P-KP-20261207-13	KP-C1	https://www.sangiin.go.jp/jpn/shiryo/chousa/rippou_chousa/backnumber/2026pdf/20260522034.pdf	2026-12-07T11:25:28+00:00	200	P-KP-20261207-13.pdf	a0e41ff03c727c87d61b159b25f420be0a11166888a3f7814225b6b1e37f69dc	
+P-SK-20261207-14	SK-A1	https://note.com/jca_library/n/nd7b813588b50	2026-12-07T11:25:28+00:00	200	P-SK-20261207-14.html	9866b14a76f869ff14921fdf333b9315f04bb5d3b68cb67f39d689ebcebc93ae	2025-10-15T12:55:48.000+0

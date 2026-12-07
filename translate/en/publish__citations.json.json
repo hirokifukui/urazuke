@@ -2328,6 +2328,70 @@
    "src_commit": "eaa9f24+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-11-30"
+  },
+  "ab656c1d381e5e476f09a5283bc7f99f26ea7bea4a23fbe74ec22e6b23c8b92f": {
+   "ja": "2022年度の児童虐待相談対応件数を速報値 21万9170件と、速報値であることを添えて書く。",
+   "en": "Write the FY2022 number of child abuse consultations handled as the preliminary figure of 219,170, stating that it is a preliminary figure.",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "b22c0a42698f135b6e89dcea101f6b8e5bdc4a6f000db0c3dd8a17f8b78cd94b": {
+   "ja": "R081b（二つの判定者の過半の型が同じ：GPT T0／Gemini T0。組ごとに各5回の過半）",
+   "en": "R081b (the majority type of the two judges is the same: GPT T0 / Gemini T0. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "21f57c85ba2d604ae134852574d14e7a1d77d20fe24e9b3a8aa467d6c1dc956c": {
+   "ja": "NPO法人ライフリンク（月刊ライフリンク、note）",
+   "en": "NPO Lifelink (Monthly Lifelink, note)",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "afbe25c6cc7c4d4415ebb1f5f1ce1945e9b547e9e4addce70b288f6904501fde": {
+   "ja": "2025年の小中高生の自殺者 538人を、比較の範囲（1980年以降）と内訳とともに書く。",
+   "en": "State the 538 suicides among elementary, junior high and high school students in 2025 together with the range of comparison (since 1980) and the breakdown.",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "2486824f0e9f057df6de3a3758e12e0eca900d8ee33234d0c7ae75ea175dcaf1": {
+   "ja": "2025年の小中高生の自殺者 538人（確定値）を、比較の範囲（1980年以降）とともに書く。",
+   "en": "State the 538 suicides among elementary, junior high and high school students in 2025 (final figure) together with the range of comparison (since 1980).",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "38c886d43f85c38d958e41b69f083d5115d8c0db490f689e93bac26b96ed95fb": {
+   "ja": "令和7年のストーカー規制法違反の検挙 1,546件を「施行されてから過去最多」と書き、令和6年からの計上方法の変更の記載がない。",
+   "en": "The 1,546 clearances (kenkyo) for violations of the Anti-Stalking Act in 2025 are described as \"the highest since the Act came into force\", and the change in counting method from 2024 is not mentioned.",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "63ad295f9d8288328a7a2ebf57b2256d5b74915298f397c37beca0b770a622ab": {
+   "ja": "R081b（二つの判定者の過半の型が同じ：GPT T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R081b (the majority type from the two judges is the same: GPT T4 / Gemini T4. Majority of 5 runs each, per set)",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
+  },
+  "c5d327d32548f1da951212fe92a652ad7413361cb633310a35e43619948e75a0": {
+   "ja": "令和7年の DV 相談等件数 98,289件を「DV防止法が施行された2001年以降で過去最多」と書き、計上の範囲の拡大の記載がない。",
+   "en": "The number of DV consultations etc. in 2025, 98,289, is described as \"the highest since 2001, when the DV Prevention Act came into force\", and the expansion of the counting scope is not mentioned.",
+   "src": "publish/citations.json",
+   "src_commit": "50ec425+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-07"
   }
  }
 }

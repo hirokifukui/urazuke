@@ -442,6 +442,7 @@ STATS = [
  # r20 BEGIN
  # r20 END
  ('seishin630','精神保健福祉資料（630調査）','国立精神・神経医療研究センター','results/seishin630/FINDINGS.md','630'),
+ ('cdr','予防のためのこどもの死亡検証（CDR）体制整備モデル事業','こども家庭庁・国立成育医療研究センター','results/cdr_model/FINDINGS.md','CD'),
 ]
 NSRC = sum(1 for fn in glob.glob(os.path.join(R,'publish/source_manifests/*.tsv')) for i, l in enumerate(open(fn)) if i > 0 and l.strip())  # MANIFEST の行（見出しの行を除く）
 SC = json.load(open(os.path.join(R, 'results/scope/scope.json')))
@@ -450,7 +451,7 @@ LV = {3:('影響 大','結論・指標に関わる','報告書の結論や要約
 PRE_FIELD = {'労働・経済'}
 PRE = {'maikin', 'roudouryoku', 'cpi', 'chinkin', 'karoshi', 'kensetsu-juchu', 'sna', 'kessan', 'kessan-card'}
 FIELD = [('司法・犯罪', ['hanzai-hakusho','keisatsu','stalker','saihan','moj-sexoffender','kyosei-so','yakubutsu','boryoku','shokugyo','sib','shiho','kensatsu','kyosei','kyosei-ninchi','koumuin-chokai','hogo','iryokansatsu','koutsuu']),
- ('医療・福祉', ['jisatsu','jisatsu-hakusho','seishin630','eisei','kanja','iryosd','gyakutai','shogai-gyakutai','shibo-jirei','seiho']),
+ ('医療・福祉', ['jisatsu','jisatsu-hakusho','seishin630','eisei','kanja','iryosd','gyakutai','shogai-gyakutai','shibo-jirei','cdr','seiho']),
  ('教育', ['monka','kyoin-chokai','futoko','monka-kihon']),
  ('人口', ['jinko-dotai','kokusei','juki-idou','jinko-suikei']),
  ('労働・経済', ['maikin','roudouryoku','cpi','chinkin','karoshi','kensetsu-juchu','sna']),
@@ -471,7 +472,7 @@ YOMI = {'hanzai-hakusho': 'はんざいはくしょ', 'keisatsu': 'はんざい�
         'kessan-card': 'ちほうざいせいじょうきょうちょうさ', 'shibo-jirei': 'こどもぎゃくたいによるしぼうじれい', 'shogai-gyakutai': 'しょうがいしゃぎゃくたい',
         'kyosei-so': 'きょうせいきょくせいはんざいしゃ', 'yakubutsu': 'やくぶつじはんしゃ', 'boryoku': 'ぼうりょくぼうし', 'shokugyo': 'しょくぎょうくんれん',
         'sib': 'しょうねんいんしゅついんしゃ', 'kyosei-ninchi': 'けいじしせつのにんちしょう', 'kyoin-chokai': 'こうりつがっこうきょうしょくいん',
-        'koumuin-chokai': 'こうむいんのちょうかいしょぶん', 'seishin630': 'せいしんほけんふくししりょう'}
+        'koumuin-chokai': 'こうむいんのちょうかいしょぶん', 'seishin630': 'せいしんほけんふくししりょう', 'cdr': 'こどものしぼうけんしょう'}
 def _pub_rank(o):
     for k, x in enumerate(PUB_ORDER):
         if o.startswith(x): return k

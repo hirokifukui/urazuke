@@ -4,7 +4,7 @@
 出力：results/fingerprint/<日付>/SOURCES.tsv・HEAD.tsv・SUMMARY.md。
 HEAD は本文を取らない。ホストごとに1本・1秒の間隔。robots.txt で拒否される URL は送らない。web.archive.org は送らない（固定された写し）。
 途中で止めても、HEAD.tsv にある URL は飛ばして続きから回る。"""
-import csv, glob, hashlib, os, sys, time, threading, urllib.parse, urllib.request, urllib.robotparser, collections, datetime
+import csv, glob, hashlib, os, sys, time, threading, urllib.parse, urllib.request, urllib.robotparser, urllib.error, collections, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RAW = os.path.join(ROOT, 'data/raw')
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15 URAZUKE-fingerprint (+https://urazuke.org)'
@@ -66,8 +66,17 @@ def head(day):
         with lock: open(hp, 'a', encoding='utf-8').write('\t'.join(str(v).replace('\t', ' ').replace('\n', ' ') for v in vals) + '\n')
 
     def run(host, us):
+        # robots.txt は自分の UA で取る（2026-12-07）。RobotFileParser.read() は Python-urllib の UA で取りに行き、
+        # それを 403 で断るサーバー（NCNP など）では全体を拒否と読んでしまっていた。自分の UA での応答の扱いは Python と同じ
+        # （401・403 は全体を拒否、それ以外の 4xx は全体を許可）。
         rp = urllib.robotparser.RobotFileParser(f'https://{host}/robots.txt')
-        try: rp.read()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f'https://{host}/robots.txt', headers={'User-Agent': UA}), timeout=30) as _r:
+                rp.parse(_r.read().decode('utf-8', 'ignore').splitlines())
+        except urllib.error.HTTPError as _e:
+            if _e.code in (401, 403): rp.disallow_all = True
+            elif 400 <= _e.code < 500: rp.allow_all = True
+            else: rp = None
         except Exception: rp = None
         for u in us:
             now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
