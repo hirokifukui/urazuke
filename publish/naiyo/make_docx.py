@@ -47,5 +47,9 @@ for s, b in P:
     r.font.name = 'ＭＳ 明朝'; r._element.rPr.rFonts.set(qn('w:eastAsia'), 'ＭＳ 明朝')
 # sectPr を最後に戻す（add_paragraph は sectPr の前に入るので通常は不要。念のため確かめる）
 assert body[-1].tag == qn('w:sectPr')
+import unicodedata as _u
+_stem = os.path.splitext(os.path.basename(out))[0]
+_w = sum(2 if _u.east_asian_width(c) in "WFA" else 1 for c in _stem)
+if _w > 40: sys.exit(f"ファイル名が長い（半角換算 {_w} 字、上限 40）。e内容証明は「使用できない文字列」で弾く。短い名前（例 CDA1A2.docx）にする（2026-12-12）")
 d.save(out)
 print(f'{out}：{n} 字、段落 {len(P)}、目安 {pages:.1f} 枚')
