@@ -15160,6 +15160,14 @@
    "src_commit": "5f9752a+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-07"
+  },
+  "9a08bbc1c616a2bc7d3fe2668e14bfaf4211ccff59970ea0f6a60ab5cb4f41b7": {
+   "ja": "こども家庭庁 成育局 母子保健課（追加の照会 2026-12-12）",
+   "en": "Children and Families Agency, Child Development Bureau, Maternal and Child Health Division (additional inquiry 2026-12-12)",
+   "src": "publish/findings.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-12"
   }
  }
 }

@@ -11,6 +11,7 @@ src, out = sys.argv[1], sys.argv[2]
 T = os.path.join(os.path.dirname(os.path.abspath(__file__)), '_template', 'template01.docx')
 md = unicodedata.normalize('NFC', open(src, encoding='utf-8').read())
 md = md.replace('照会日：（送付時に記入）', '照会日：この文書の差出日（内容証明の日付印の日）')
+md = md.replace('%', 'パーセント').replace('％', 'パーセント')   # e内容証明は % ％ を受け付けない（2026-12-12）
 paras = []
 for line in md.splitlines():
     s = line.rstrip()

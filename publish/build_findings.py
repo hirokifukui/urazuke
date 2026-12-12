@@ -219,7 +219,7 @@ F = [f for f in F if f['id'] not in _HOLD]
 os.makedirs('publish/cards', exist_ok=True)
 _PEND = {l.split('\t')[0] for l in open('publish/inquiry_pending.tsv', encoding='utf-8') if l.strip() and not l.startswith('id')} if os.path.exists('publish/inquiry_pending.tsv') else set()
 _METH = {r['id']: r.get('方法', '') for r in csv.DictReader(open('publish/inquiry_extra.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/inquiry_extra.tsv') else {}   # 2026-11-30：送付の方法
-_DELIV = {r['id']: r.get('配達日', '') for r in csv.DictReader(open('publish/naiyo/sent.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/naiyo/sent.tsv') else {}   # 内容証明の配達日（crawl/naiyo_track.py）
+_DELIV = {i: r.get('配達日', '') for r in csv.DictReader(open('publish/naiyo/sent.tsv', encoding='utf-8'), delimiter='\t') for i in r['id'].split(',')} if os.path.exists('publish/naiyo/sent.tsv') else {}   # 内容証明の配達日（crawl/naiyo_track.py）
 _EXTRA = {r['id']: (r['照会日'], r['期限']) for r in csv.DictReader(open('publish/inquiry_extra.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/inquiry_extra.tsv') else {}
 _SENT0 = json.load(open('publish/inquiry_sent.json')) if os.path.exists('publish/inquiry_sent.json') else None
 keys = ['id','統計','区分','格付け','確実さ','確認','照会先','要旨','撤回の条件','再現','根拠','業務との関係']
