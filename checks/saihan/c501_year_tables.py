@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""検算 c501（b 版の比較）：再犯防止推進白書（平成30年版〜令和7年版）の全体版 PDF にある「年 次」で始まる表
+"""検算 c501（b 版の比較）：再犯防止推進白書（平成30年版〜令和8年版）の全体版 PDF にある「年 次」で始まる表
 （成果指標の推移など。行が年、列が数値）を版ごとに読み、同じ表・同じ年の行の数値の並びを突き合わせる。
 表の鍵：「年 次」の見出し行の文字（空白を除く）。年の行：「平成 27 年」「28」「令和元年」「２」など（前の年から1ずつ）。
 正誤表（2025-12-26 公表）の訂正箇所が、版の間の食い違いとして出るかも見る（陽性対照）。
@@ -8,7 +8,7 @@ import re, unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; TXT = ROOT / 'data/derived/saihan'; OUT = ROOT / 'results/saihan'; OUT.mkdir(parents=True, exist_ok=True)
-EDS = ['H30', 'R01', 'R02', 'R03', 'R04', 'R05', 'R06', 'R07']
+EDS = ['H30', 'R01', 'R02', 'R03', 'R04', 'R05', 'R06', 'R07', 'R08']
 vals = defaultdict(dict); cnt = Counter()
 for ed in EDS:
     p = TXT / f'{ed}.txt'

@@ -1,4 +1,4 @@
-# 再犯防止推進白書（平成30年版〜令和7年版の全体版 PDF）から、効果検証の結果を述べる文を抜き出す（記録 YK-C1 の型の総点検、H038）。
+# 再犯防止推進白書（平成30年版〜令和8年版の全体版 PDF）から、効果検証の結果を述べる文を抜き出す（記録 YK-C1 の型の総点検、H038）。
 import os, re, glob, subprocess, json
 OUT = 'results/saihan/kouka_wording'; os.makedirs(OUT, exist_ok=True)
 PAT = re.compile(r'(効果検証|処遇効果|再犯抑止効果|指導効果|受講効果|効果が(認め|確認|示唆|見られ|み られ|あ)|示唆され|有意)')

@@ -1744,6 +1744,14 @@
    "src_commit": "060e3d3+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-07"
+  },
+  "ecebad6a6d041de2b6e3d04afa949ceba5f6c41d39c230e1a8f5bb9b7a467a86": {
+   "ja": "少年院在院者のいわゆる「闇バイト」に関する特別調査",
+   "en": "Special Survey on So-called 'Yami Baito' (Illicit Part-time Jobs) among Juveniles in Juvenile Training Schools",
+   "src": "site/build_site.py",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
   }
  }
 }

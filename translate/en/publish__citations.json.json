@@ -2392,6 +2392,174 @@
    "src_commit": "50ec425+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-07"
+  },
+  "2d397733b14dbdb1220386ef4d60720d631c7166d4a01aa9c55b924054da9777": {
+   "ja": "にゅうちゃう",
+   "en": "Nyuchau",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "d258f09f0bb91745e183d98fb96d53652a53a25e26cb1f380191b749914cbb01": {
+   "ja": "マイナビニュース",
+   "en": "Mynavi News",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "315593fdcd2747d29bb14164d5af738065ce1907fc122f687423d09a24150d4f": {
+   "ja": "共同通信（NEWSjp）",
+   "en": "Kyodo News (NEWSjp)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "dc22290f23bebf554ebb90a95d011a749f67564fafe5446f91169cfeabdcebdb": {
+   "ja": "産経新聞",
+   "en": "The Sankei Shimbun",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "d16ca80af68ea49536c6cf2402d043f5a0b3b0f5e59148810ac97245956f24d3": {
+   "ja": "全再犯の群の率（27.3％と38％）を引き、再犯の可能性が2割程度低下したと書く。迷惑防止条例違反者に効果が認められなかったことは書くが、群の間の罪名構成の差の注は書かない。",
+   "en": "Cites the rates for the all-reoffending groups (27.3% and 38%) and states that the likelihood of reoffending fell by about 20%. It states that no effect was found for persons who violated nuisance prevention ordinances, but does not include a note on the difference in offence composition between the groups.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "1c1d9b8329245070e46bb98a16ee9d48292a4d51727999f3dc71a5661e712758": {
+   "ja": "R084（二つの判定者の過半の型に共通する型：GPT T4／Gemini T2、T4。組ごとに各5回の過半）",
+   "en": "R084 (type common to the majority types of the two judges: GPT T4 / Gemini T2, T4. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "c4b4ac3515d02e4a1814da2db15bd0166c5a30a6e413eb7b72a0dd37d59697d0": {
+   "ja": "再犯防止推進白書 令和8年版（全体版 93頁）",
+   "en": "White Paper on Recidivism Prevention, 2026 edition (Reiwa 8) (full version, p. 93)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "73930bcf9b27368e033d5305f33496d9fbf4ef308a2bdac6c9b3731886ff98bb": {
+   "ja": "R082（二つの判定者の過半の型が同じ：GPT T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R082 (the majority types of the two judges are the same: GPT T4 / Gemini T4. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "67f7722d14d0ef37c698b0ab981963170ab42630a7b6db6f2e4de9276aa4d377": {
+   "ja": "性犯罪の再犯率の差（11.1ポイント）と「示唆」を元と同じに書く。",
+   "en": "State the difference in sexual reoffending rates (11.1 points) and the word \"suggests\" exactly as in the original.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "f096a04bf8b9638b2641d99ebac6752cf16ef6243d7dc014609db3cd685bcf7d": {
+   "ja": "R082（二つの判定者の過半の型が同じ：GPT T0／Gemini T0。組ごとに各5回の過半）",
+   "en": "R082 (the majority type of the two judges is the same: GPT T0 / Gemini T0. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "e8bb9bc5ae319bea11f86ba963d5180b68ce48568c8a3ea6021cbfe51d249b54": {
+   "ja": "再犯防止推進白書 令和8年版（全体版 70頁）",
+   "en": "White Paper on Recidivism Prevention, 2026 edition (Reiwa 8) (full version, p. 70)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "bb0b1f1a47eb3880dee9910691c99895899f0b9fa086e2042b8be7da4208a60d": {
+   "ja": "元の「示唆された」を「認められた」とし、刑事施設の受講群・未受講群の比較や受講者どうしの比較で有意差がないこと、効果量が小さいことを書かずに「再犯率の低下等」と引く。",
+   "en": "The original \"was suggested\" is changed to \"was found\", and it is cited as \"a reduction in the reoffending rate, etc.\" without stating that there was no significant difference in the comparison between the participant and non-participant groups in penal institutions or in the comparison among participants, or that the effect size was small.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "7d2b769ff14c7a2dee1c9814a64098ab5a89f42a6f74a685e627fd56b70a2cda": {
+   "ja": "R082（二つの判定者の過半の型に共通する型：GPT T3、T4／Gemini T2、T3、T4。組ごとに各5回の過半）",
+   "en": "R082 (types common to the majority types of the two judges: GPT T3, T4 / Gemini T2, T3, T4. Majority of 5 runs for each pair)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "f1d6d7054d99ab53660e13e321b35b9afc3c346bfc89c78366fcf73d84593b05": {
+   "ja": "538人を、統計のある1980年以降で最多として元と同じに引く。",
+   "en": "Cites the 538 persons as the highest since 1980, the first year for which statistics exist, in the same way as the source.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "1595e64c1aab48fe97d2f8fe13c0b6345911b184d436e353d665f3ed14ce4c7a": {
+   "ja": "R084（二つの判定者の過半の型が同じ：GPT T0／Gemini T0。組ごとに各5回の過半）",
+   "en": "R084 (the majority type of the two judges is the same: GPT T0 / Gemini T0; majority of 5 runs each per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "6fdfd23c7872f9af0cd73c4211fd22f9903107d11ae4a7af25e2984c32fef1f4": {
+   "ja": "538人を、比較できる1980年以降で最も多いとして元と同じに引く。",
+   "en": "Cites the 538 persons as the most since 1980, the first year from which comparison is possible, in the same way as the source.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "549afdd76ab2a360a9ddbca2ce52476884a84d77d43708e99b12438545f5f6ec": {
+   "ja": "公明党（【主張】、公明新聞）",
+   "en": "Komeito ([Opinion], Komei Shimbun)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "9d8181f6cbc3c4b668630722ff0c10455daa5c9e67d6a40e957cad733581150e": {
+   "ja": "令和7年の検挙 1,546件を「法施行後最多」と書き、令和6年からの計上方法の変更を書かない。",
+   "en": "Describes the 1,546 cases cleared (kenkyo) in 2025 as \"the highest since the law took effect\" and does not mention the change in the counting method from 2024.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "87644dcb2d492fc6626291067d532e4bc2a94c3b19570da9bf1c25690daefdff": {
+   "ja": "R084（二つの判定者の過半の型が同じ：GPT T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R084 (the majority type of the two judges is the same: GPT T4 / Gemini T4. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "cb87a9c67536ff9e0549586abce3212b51dfe01c67878414cfe1975891ee5e31": {
+   "ja": "60歳以上の受刑者の14％・約1300人の推計を元と同じに引く。",
+   "en": "Cite the estimate of 14% of prisoners aged 60 or over, about 1300 people, in the same way as the original.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "4c31f50984e3ca8d679101d2515465a9ea49f94c6994e283d038730fca07bb93": {
+   "ja": "2015年の簡易検査による約14％・約1,300人の推計を元と同じに引く。",
+   "en": "Cite the estimate of about 14%, about 1,300 people, based on the 2015 simplified test in the same way as the original.",
+   "src": "publish/citations.json",
+   "src_commit": "17ed164+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
   }
  }
 }

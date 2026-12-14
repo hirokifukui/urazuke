@@ -1,0 +1,74 @@
+# 巡回の報告（2026-12-13、前回 2026-12-06）
+**状態：変化あり**
+
+- HEAD を送った URL：8562。前回 200 で今回 200 以外：6。
+- 取り直して比べた URL：2890。中身が変わった資料：0。取得に失敗：0。
+
+## 入口のページの新しいリンク（前回からの新規。詳しくは WATCH.md）
+  - 令和８年版　https://www.moj.go.jp/hisho/seisakuhyouka/hisho04_00081.html
+  - 会議資料 npa｜警察庁 ストーカー総合対策・有識者検討会（一覧の中の会議のページ）｜議事概要｜https://www.npa.go.jp/bureau/safetylife/stalker/2gijigaiyou.pdf
+  - 会議資料 npa｜警察庁 ストーカー総合対策・有識者検討会（一覧の中の会議のページ）｜議事概要｜https://www.npa.go.jp/bureau/safetylife/stalker/3gijigaiyou.pdf
+  - 会議資料 moj｜法制審議会ー刑事法（犯罪被害者関係）部会｜法制審議会開催予定表（令和８年１２月）｜https://www.moj.go.jp/content/001476037.pdf
+  - 会議資料 moj｜法制審議会ー刑事法（犯罪被害者関係）部会｜PDF版｜https://www.moj.go.jp/content/001475909.pdf
+  - 会議資料 mhlw｜自殺｜議事次第［PDF形式：98KB］｜https://www.mhlw.go.jp/content/12201000/001776550.pdf
+  - 会議資料 mhlw｜自殺｜ヒアリング資料１ 伊藤構成員提出資料［PDF形式：1.5MB］｜https://www.mhlw.go.jp/content/12201000/001776551.pdf
+  - 会議資料 mhlw｜自殺｜ヒアリング資料２ 根岸構成員提出資料［PDF形式：7.9MB］｜https://www.mhlw.go.jp/content/12201000/001776552.pdf
+  - 会議資料 mhlw｜自殺｜ヒアリング資料３ 長瀬構成員提出資料［PDF形式：3.7MB］｜https://www.mhlw.go.jp/content/12201000/001776553.pdf
+  - 会議資料 mhlw｜自殺｜ヒアリング資料４ 馬場構成員提出資料［PDF形式：5.5MB］｜https://www.mhlw.go.jp/content/12201000/001776554.pdf
+  - 会議資料 mhlw｜自殺｜ヒアリング資料５ 高橋構成員提出資料［PDF形式：3.0MB］｜https://www.mhlw.go.jp/content/12201000/001776555.pdf
+  - 会議資料 mhlw｜自殺｜資料１－１ 自殺対策における相談支援の現況［PDF形式：1.2MB］｜https://www.mhlw.go.jp/content/12201000/001776556.pdf
+  - 会議資料 mhlw｜自殺｜資料１－２ 自殺総合対策大綱に基づく施策の実施状況・抄［PDF形式：3.2MB］｜https://www.mhlw.go.jp/content/12201000/001776557.pdf
+  - 会議資料 mhlw｜自殺｜資料２ 見直しに向けた検討の視点［PDF形式：104KB］｜https://www.mhlw.go.jp/content/12201000/001776558.pdf
+  - 会議資料 mhlw｜自殺｜資料３ 第13回自殺総合対策の推進に関する有識者会議での主なご意見［PDF形式：311KB］｜https://www.mhlw.go.jp/content/12201000/001776559.pdf
+  - 会議資料 mhlw｜自殺｜参考資料１ 自殺対策の推進体制［PDF形式：580KB］｜https://www.mhlw.go.jp/content/12201000/001776560.pdf
+  - 会議資料 mhlw｜自殺｜参考資料２ 自殺報道・自殺表現に関する勉強会等について［PDF形式：1.6MB］｜https://www.mhlw.go.jp/content/12201000/001776661.pdf
+  - 会議資料 mhlw｜自殺｜参考資料３ 自殺予防を推進するためにメディア関係者に知ってもらいたい基礎知識［PDF形式：4.2MB］｜https://www.mhlw.go.jp/content/12201000/001776562.pdf
+  - 会議資料 mhlw｜自殺｜参考資料４ 自殺対策を推進するために映画制作者と舞台・映像関係者に知ってもらいたい基礎知識［PDF形式：3.6MB］｜https://www.mhlw.go.jp/content/12201000/001776563.pdf
+  - 会議資料 mhlw｜自殺｜参考資料５ 自殺総合対策の推進に関する有識者会議の進め方［PDF形式：119KB］｜https://www.mhlw.go.jp/content/12201000/001776564.pdf
+  - 会議資料 mhlw｜自殺｜参考資料６ 自殺総合対策の推進に関する有識者会議構成員名簿［PDF形式：106KB］｜https://www.mhlw.go.jp/content/12201000/001776565.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：186KB］｜https://www.mhlw.go.jp/content/10804000/001777492.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：191KB］｜https://www.mhlw.go.jp/content/10804000/001718487.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜議事録［PDF形式：407KB］｜https://www.mhlw.go.jp/content/10804000/001721234.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：171KB］｜https://www.mhlw.go.jp/content/10804000/001653789.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜議事録［PDF形式：404KB］｜https://www.mhlw.go.jp/content/10804000/001718500.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：171KB］｜https://www.mhlw.go.jp/content/10804000/001595280.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜議事録［PDF形式：453KB］｜https://www.mhlw.go.jp/content/10804000/001592208.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：170KB］｜https://www.mhlw.go.jp/content/10804000/001521441.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜歯科衛生士による浸潤麻酔の実施に向けた研修プログラム（例）令和７年度版［PDF形式：329KB］｜https://www.mhlw.go.jp/content/10804000/001521305.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜議事録［PDF形式：348KB］｜https://www.mhlw.go.jp/content/10804000/001468205.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：170KB］｜https://www.mhlw.go.jp/content/10804000/001412624.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜議事録［PDF形式：416KB］｜https://www.mhlw.go.jp/content/10804000/001433364.pdf
+  - 会議資料 mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜開催案内［PDF形式：183KB］｜https://www.mhlw.go.jp/content/10804000/001358880.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜議事次第（PDF／83KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/36b2314d/20261210_councils_koseibo-jumbi_21189421_00.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【資料1】 こども性暴力防止法に関するシステムを当面運用しないことに伴う代替方策（骨子）（令和8年12月10日時点版）（PDF／1.6MB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/2525020f/20261210_councils_koseibo-jumbi_21189421_01.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【資料2】 こども性暴力防止法施行ガイドラインの当面の適用について ～代替運用を前提としたガイドラインの策定に向けた整理～（PDF／684KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/b6349470/20261210_councils_koseibo-jumbi_21189421_02.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料1】 令和8年11月18日の会見における大臣発言について（PDF／158KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/ff87582d/20261210_councils_koseibo-jumbi_21189421_03.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料2-1】 「こども性暴力防止法の施行に向けた準備状況に関する調査」結果概要（PDF／353KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/eff968cb/20261210_councils_koseibo-jumbi_21189421_04.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料2-2】 こども性暴力防止法の施行に向けた準備状況に関する調査について（PDF／962KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/89901583/20261210_councils_koseibo-jumbi_21189421_05.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料3】 民間中小規模事業者向けの弁護士への相談窓口（リーフレット）（PDF／235KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/943a58af/20261210_councils_koseibo-jumbi_21189421_06.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料4】 民間中小規模事業者向けの情報セキュリティ専門家への相談窓口（リーフレット）（PDF／531KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/ce54a8c5/20261210_councils_koseibo-jumbi_21189421_07.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料5】 一般的な問合せ窓口、コールセンターについて（PDF／324KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/fc1ca332/20261210_councils_koseibo-jumbi_21189421_08.pdf
+  - 会議資料 cfa｜こども性暴力防止法施行準備検討会｜【参考資料6】 こども性暴力防止法に関するQ&A（令和8年12月1日改訂）（PDF／2.1MB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/21189421-96a5-4c34-8460-a4ebbe335c88/62a3aa3c/20261210_councils_koseibo-jumbi_21189421_09.pdf
+  - 会議資料 cfa｜青少年インターネット環境の整備等に関する検討会等｜資料1 青少年インターネット環境整備法の在り方等に関する報告書 骨子（PDF／440KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80d281fc-4fdb-400a-988e-127495be7774/fcfc1a87/20261207_councils_internet-kaigi_80d281fc_03.pdf
+  - 会議資料 cfa｜青少年インターネット環境の整備等に関する検討会等｜参考資料1 第13回ワーキンググループ御議論のまとめ（PDF／574KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/80d281fc-4fdb-400a-988e-127495be7774/665f5297/20261207_councils_internet-kaigi_80d281fc_02.pdf
+  - 会議資料 cfa｜青少年インターネット環境の整備等に関する検討会等｜議事要旨（PDF／311KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/c76416e1-cd20-4147-939d-786635c83091/895013bd/20261203_councils_internet-kaigi_c76416e1_06.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜議事次第（第9回）（PDF／107KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/711dc0d0/20261209_councils_shingikai_gyakutai_boushi_6f02f41c_00.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜【資料1】児童虐待からこどもを守る緊急的な対応について（PDF／303KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/277abdcf/20261209_councils_shingikai_gyakutai_boushi_6f02f41c_01.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜【資料2】こども包括支援基盤の強化に向けて（PDF／2.9MB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/c9ed65ef/20261210_councils_shingikai_gyakutai_boushi_6f02f41c_10.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜【資料3】一時保護施設等における業務継続計画（BCP）の策定等について（PDF／562KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/ccade231/20261209_councils_shingikai_gyakutai_boushi_6f02f41c_03.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜【資料4】一時保護施設等における虐待防止の強化について（PDF／767KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/13e198b4/20261209_councils_shingikai_gyakutai_boushi_6f02f41c_07.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜【参考資料1】児童虐待防止対策部会_委員名簿（PDF／422KB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/b24633fe/20261209_councils_shingikai_gyakutai_boushi_6f02f41c_08.pdf
+  - 会議資料 cfa｜児童虐待防止対策部会｜委員提出資料（PDF／4.4MB）｜https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/6f02f41c-1311-4568-8568-0feb27de7795/ad11a57b/20261209_councils_shingikai_gyakutai_boushi_6f02f41c_09.pdf
+  - 会議資料 gender｜内閣府 男女共同参画局 暴力に関する専門調査会（DV、性犯罪・性暴力）｜ワンストップ支援センター運営のためのガイドラインの策定に向けて [PDF形式:823KB]｜https://www.gender.go.jp/kaigi/senmon/boryoku/siryo/pdf/bo3-1-1.pdf
+  - 会議資料 gender｜内閣府 男女共同参画局 暴力に関する専門調査会（DV、性犯罪・性暴力）｜令和５年改正配偶者暴力防止法の附則に基づく検討スケジュール[PDF形式:117KB]｜https://www.gender.go.jp/kaigi/senmon/boryoku/siryo/pdf/bo3-1-2.pdf
+  - 会議資料 gender｜内閣府 男女共同参画局 暴力に関する専門調査会（DV、性犯罪・性暴力）｜沖縄県女性相談支援センター提出資料[PDF形式:3.20MB]｜https://www.gender.go.jp/kaigi/senmon/boryoku/siryo/pdf/bo3-1-3.pdf
+  - 会議資料 gender｜内閣府 男女共同参画局 暴力に関する専門調査会（DV、性犯罪・性暴力）｜大阪府女性相談支援センター提出資料 [PDF形式:3.84MB]｜https://www.gender.go.jp/kaigi/senmon/boryoku/siryo/pdf/bo3-1-4.pdf
+  - 会議資料 gender｜内閣府 男女共同参画局 暴力に関する専門調査会（DV、性犯罪・性暴力）｜最高裁判所提出資料[PDF形式:462KB]｜https://www.gender.go.jp/kaigi/senmon/boryoku/siryo/pdf/bo3-1-5.pdf
+
+## 200 以外を返した URL
+- https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031368126&fileKind=2（404）
+- https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031530270&fileKind=2（404）
+- https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031672741&fileKind=2（404）
+- https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031797656&fileKind=2（404）
+- https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031805776&fileKind=2（404）
+- https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031911224&fileKind=2（404）

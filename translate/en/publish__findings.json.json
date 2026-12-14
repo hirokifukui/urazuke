@@ -15168,6 +15168,62 @@
    "src_commit": "17ed164+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-12"
+  },
+  "d4a57778732e73b245eda97a49b0a89c4f945ebecc8db2d6df3d90acd89c4ee0": {
+   "ja": "少年院在院者に対するいわゆる「闇バイト」に関する特別調査結果について",
+   "en": "Results of the Special Survey of Juvenile Training School Inmates on So-Called \"Yami Baito\" (Illicit Part-Time Jobs)",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "276fc583ee5f21625c827a533d7d3192338c60127caf98ee4dac981aa90af2cc": {
+   "ja": "少年院の「闇バイト」特別調査：「ある」と答えた人だけに尋ねた問いの n が 1,680（前問の「ある」は延べ 491）",
+   "en": "Juvenile training school \"yami baito\" special survey: the n for the question asked only of those who answered \"yes\" is 1,680 (the \"yes\" answers to the previous question total 491, counting multiple answers)",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "1df358491493e3956974ae38cdade0d1f51c5586092f15d9805c14183d29eaf3": {
+   "ja": "表の n と前問の人数の食い違いは確定（表の値から）／1,680 の集計対象は要照会",
+   "en": "The discrepancy between the table's n and the number of persons in the previous question is established (from the table values) / what population the 1,680 counts requires inquiry",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "6b271872138a029ad692d620a72096e8d4ca4c21b29631f15136934a833bba12": {
+   "ja": "【資料編】単純集計表（PDF の6頁）の問い「前問で「ある」と答えた人だけ答えてください。頼まれたのはどのような仕事ですか【複数回答】」は n=1,680 で、10行の割合はすべて人数/1,680（例：指定された場所に荷物を届ける仕事 239人・14.2％、指定された場所で荷物を受け取る仕事 216人・12.9％）。前問「過去にSNSやメッセージアプリなどを通じて知らない人に頼まれて仕事をしたことがありますか【複数回答】」（5頁、n=1,711）で「ない」は 1,255人。「ある」を選んだ延べ人数は 491（お金はもらっていない 107、お金をもらった 384）、「ない」以外の人は 456 で、1,680 はどちらも超える。前問の「ある」を選んだ人を分母にすると、荷物を届ける仕事は少なくとも 48.7％（239/491、再計算）。仕事内容の人数の和は延べ 946 で、1,680 とも違う。資料の1頁は「無効回答等により、各項目の回答数は回収数と一致しない」と書く。1,680 の集計対象と、差が生じた理由は資料から決まらない。本文のまとめ（3・4）はこの問いの割合を使っていない。",
+   "en": "In the [Materials section] simple tabulation table (page 6 of the PDF), the question \"Answer only if you answered 'yes' to the previous question. What kind of work were you asked to do? [multiple answers]\" has n=1,680, and the percentages in all 10 rows are number of persons/1,680 (e.g. work delivering packages to a designated place: 239 persons, 14.2%; work receiving packages at a designated place: 216 persons, 12.9%). In the previous question, \"Have you ever done work you were asked to do by a stranger via SNS, a messaging app or similar? [multiple answers]\" (page 5, n=1,711), 1,255 persons answered \"no\". The total number of \"yes\" selections, counting multiple answers, is 491 (did not receive money 107, received money 384), and the number of persons other than \"no\" is 456; 1,680 exceeds both. Using those who selected \"yes\" in the previous question as the denominator, work delivering packages is at least 48.7% (239/491, recalculated). The sum of persons across the types of work is 946, counting multiple answers, which also differs from 1,680. Page 1 of the material states that \"due to invalid responses etc., the number of responses for each item does not match the number collected.\" The population counted in the 1,680 and the reason the difference arose cannot be determined from the material. The summary in the main text (3 and 4) does not use the percentages from this question.",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "46dbce1b3908e1885cde73b0ac79f56a944c7154d2bc92474faaffa926913bc5": {
+   "ja": "少年院在院者に対するいわゆる「闇バイト」に関する特別調査結果について（法務省矯正局、令和8年4月）",
+   "en": "Results of the Special Survey of Juvenile Training School Inmates on So-Called \"Yami Baito\" (Illicit Part-Time Jobs) (Correction Bureau, Ministry of Justice, April 2026)",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "921bbe48f5dbfb7a466b5ce0367ee9cdf7af98006ec141e9ccbffd005032ca42": {
+   "ja": "別系統で支持（R083 Q2）",
+   "en": "Supported by an independent model (R083 Q2)",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
+  },
+  "d021fe683952935045986decf3941ee0527dbc6475acb8c263fbb9ca74247f76": {
+   "ja": "この問いを前問の回答にかかわらず全員に尋ねたことを示す注・説明、または n・割合の訂正が示され、前問の「ある」と合う場合。",
+   "en": "If a note or explanation is shown indicating that this question was asked of all respondents regardless of their answer to the previous question, or if a correction of the n and percentages is shown that matches the \"yes\" answers to the previous question.",
+   "src": "publish/findings.json",
+   "src_commit": "478d75b+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-14"
   }
  }
 }

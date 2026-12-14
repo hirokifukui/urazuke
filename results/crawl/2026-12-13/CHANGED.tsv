@@ -1,0 +1,7 @@
+url	kind	path	old	new	note
+https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031368126&fileKind=2	200以外を返した	data/raw/estat/unlabeled_000031368126.pdf			404
+https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031530270&fileKind=2	200以外を返した	data/raw/estat/unlabeled_000031530270.pdf			404
+https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031672741&fileKind=2	200以外を返した	data/raw/keisatsu/estat/H29_kakutei_000031672741.pdf			404
+https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031797656&fileKind=2	200以外を返した	data/raw/keisatsu/estat/H30_kakutei_000031797656.pdf			404
+https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031805776&fileKind=2	200以外を返した	data/raw/keisatsu/estat/H29teisei_kakutei_000031805776.pdf			404
+https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031911224&fileKind=2	200以外を返した	data/raw/keisatsu/estat/R01_kakutei_000031911224.pdf			404

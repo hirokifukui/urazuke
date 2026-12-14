@@ -65,7 +65,7 @@ def part2_screening():
         t = flat(open(f).read()).replace('，', '、')
         for m in re.finditer(r'.{0,12}人に対して検査を実施.{0,90}', t):
             print('犯罪白書', Path(f).name[:3], m.group(0))
-    for y in ('R04', 'R06', 'R07'):
+    for y in ('R04', 'R06', 'R07', 'R08'):
         p = glob.glob(str(RAW / f'saihan/{y}/zentai_*.pdf'))[0]
         t = flat(pdftext(p))
         for m in re.finditer(r'.{0,40}人に認知症スクリーニング検査等を実施.{0,60}', t):

@@ -767,15 +767,28 @@
     "CD-A2"
    ],
    "date": "2026-12-07"
+  },
+  {
+   "round": "R083",
+   "n": 1,
+   "支持": 1,
+   "反証": 0,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "YB-A1"
+   ],
+   "date": "2026-12-14"
   }
  ],
  "total": {
-  "n": 222,
-  "支持": 141,
+  "n": 223,
+  "支持": 142,
   "反証": 18,
   "判定不能": 63,
-  "rounds": 47,
-  "rounds_adopted": 46
+  "rounds": 48,
+  "rounds_adopted": 47
  },
  "events": [
   {
@@ -2516,6 +2529,14 @@
    "q": "Q3",
    "verdict": "支持",
    "date": "2026-12-07",
+   "plain": false
+  },
+  {
+   "id": "YB-A1",
+   "round": "R083",
+   "q": "Q2",
+   "verdict": "支持",
+   "date": "2026-12-14",
    "plain": false
   }
  ]
