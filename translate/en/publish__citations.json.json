@@ -2560,6 +2560,70 @@
    "src_commit": "17ed164+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-14"
+  },
+  "f6371e442867e39310f1fc569476eaa34781a7a05bf4c846c45958905f055c7b": {
+   "ja": "令和6年の対応状況（警察庁）",
+   "en": "Status of Responses in 2024 (National Police Agency)",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "4e029ea2628c00dfc81f37f0ff6d2baa22ebf82237a23a42d530a13131405602": {
+   "ja": "同 注３",
+   "en": "Same, note 3",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "3b54af2d5384d2b16470e3fd3d462029e38c63aed36146f36b4ed4d995b78584": {
+   "ja": "令和6年の DV 相談件数 94,937件を「過去最多を更新」と書き、令和6年4月からの計上の範囲の拡大を書かない。男性の相談 2002年の142件から「およそ200倍」とも書く。",
+   "en": "Describes the 94,937 DV consultations in 2024 as having \"set a new record high\" and does not mention the expansion of the counting scope from April 2024. It also states that consultations from men are \"about 200 times\" the 142 in 2002.",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "ae6fb9a39636911e9551fccfc7118df019249a703f3335148ced2f0a30a3f7b4": {
+   "ja": "日蓮宗新聞社（論説）",
+   "en": "Nichiren-shu Shimbun (editorial)",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "75871d4afc35dcbae27d48233a1540ab08006371be098b81bda1a951aa7c1fb2": {
+   "ja": "令和4年度の児童虐待相談対応件数を「過去最多の21万９１７０件（速報値）」と書く。",
+   "en": "States the number of child abuse consultations handled in FY2022 as 'a record high of 219,170 (preliminary figure)'.",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "530698a9aab82b64b6694b55b496112493b9abec3d7fc1d52db7507ddc96e3df": {
+   "ja": "R085b（二つの判定者の過半の型が同じ：GPT T0／Gemini T0。組ごとに各5回の過半）",
+   "en": "R085b (the majority type of the two judges is the same: GPT T0 / Gemini T0. Majority of 5 runs each, per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "d4bc5084cfc849e7d7e5f88b459fd44689d8f0f233d4d896fd72c94b52f24e80": {
+   "ja": "2025年のストーカー規制法違反の検挙 1,546件を「過去最多」と書き、令和6年からの計上方法の変更を書かない。",
+   "en": "Describes the 1,546 clearances (kenkyo) for violations of the Anti-Stalking Act in 2025 as \"the highest on record\" and does not mention the change in the counting method from 2024.",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "85ee03291b1140480e60b455eb8e66c607f21fa3abce7549a6882dd9e808f06f": {
+   "ja": "R085b（二つの判定者の過半の型が同じ：GPT T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R085b (the majority type of the two judges is the same: GPT T4 / Gemini T4; majority of 5 runs for each pair)",
+   "src": "publish/citations.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
   }
  }
 }

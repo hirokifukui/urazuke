@@ -1,9 +1,9 @@
 """c3601 学校基本統計 表1（初等中等教育機関、専修学校・各種学校の学校数、在学者数、教員数）。
-令和8年度速報（令和8年8月26日）と令和7年度確定（令和7年12月26日）の公表資料（PDF）。
+令和8年度速報（令和8年8月26日）・令和8年度確定（令和8年12月16日、2026-12-22 追加）と令和7年度確定（令和7年12月26日）の公表資料（PDF）。
 各行は「（前年度差）」の行と「値」の行の組。
 (a) 計=国立+公立+私立（学校数・在学者数）
 (b) 女性の比率 = うち女性/計（小数1位、±0.051）
-(c) 版間：速報の 値−前年度差 が、前年度の確定の値と同じか（女性の比率は 差が比率の差）
+(c) 版間：令和8年度（速報・確定）の 値−前年度差 が、前年度の確定の値と同じか（女性の比率は 差が比率の差）
 使い方: c3601_hyo1.py [root]   出力: results/monka_kihon/c3601.tsv"""
 import sys, os, re, subprocess, unicodedata
 root = sys.argv[1] if len(sys.argv) > 1 else '.'
@@ -49,7 +49,7 @@ def parse(fn):
     return res
 
 P = {}
-for ed, fn in (('R08速報', 'R08_sokuho.pdf'), ('R07確定', 'R07_kakutei.pdf')):
+for ed, fn in (('R08速報', 'R08_sokuho.pdf'), ('R08確定', 'R08_kakutei.pdf'), ('R07確定', 'R07_kakutei.pdf')):
     P[ed] = parse(fn)
     miss = [r for r in ROWS if r not in P[ed] and not (ed == 'R07確定' and r == '高等学校(通信制)')]  # 令和7年度確定の表1には通信制の行がない
     if miss: out.append((ed, '', '読めない行', ','.join(miss), ''))
@@ -59,13 +59,14 @@ for ed, fn in (('R08速報', 'R08_sokuho.pdf'), ('R07確定', 'R07_kakutei.pdf')
         chk(ed, name, '女性比率', v[10], v[9] / v[8] * 100 if v[8] else 0, 0.051)
         chk(ed, name, '前年度差 計=国+公+私（学校数）', d[0], d[1] + d[2] + d[3])
         chk(ed, name, '前年度差 計=国+公+私（在学者数）', d[4], d[5] + d[6] + d[7])
-if 'R08速報' in P and 'R07確定' in P:
-    labels = ['学校数計', '国立', '公立', '私立', '在学者数計', '国立', '公立', '私立', '教員数計', 'うち女性', '女性比率']
+labels = ['学校数計', '国立', '公立', '私立', '在学者数計', '国立', '公立', '私立', '教員数計', 'うち女性', '女性比率']
+for ed8, w in (('R08速報', '速報'), ('R08確定', '確定')):
+    if ed8 not in P or 'R07確定' not in P: continue
     for name in ROWS:
-        if name not in P['R08速報'] or name not in P['R07確定']: continue
-        d, v = P['R08速報'][name]; v7 = P['R07確定'][name][1]
+        if name not in P[ed8] or name not in P['R07確定']: continue
+        d, v = P[ed8][name]; v7 = P['R07確定'][name][1]
         for k in range(11):
-            chk('版間', name, f'{labels[k]}：速報の値−差=前年度確定', v7[k], v[k] - d[k], 0.051 if k == 10 else 0)
+            chk('版間', name, f'{labels[k]}：{w}の値−差=前年度確定', v7[k], v[k] - d[k], 0.051 if k == 10 else 0)
 os.makedirs(os.path.join(root, 'results/monka_kihon'), exist_ok=True)
 with open(os.path.join(root, 'results/monka_kihon/c3601.tsv'), 'w') as fo:
     fo.write('版\t行\t式\t表の値\t計算値\n')

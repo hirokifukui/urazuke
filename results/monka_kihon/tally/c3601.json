@@ -4,10 +4,10 @@
  "label": "",
  "note": "学校基本調査 表1：計＝国立＋公立＋私立、比率、版間",
  "source": "check",
- "compared": 236,
+ "compared": 417,
  "mismatched": 0,
  "explained": null,
  "read_failures": 0,
- "script_sha256": "32d1e3036e48f39335b7f2ce1959da255fb7d30d06ae942f73d87e1d48a8e766",
- "written_utc": "2026-11-17T12:34:07Z"
+ "script_sha256": "2289072858481baab46299dcbcbe44ea3ffb6659aacba4fbbb4908b75c2f2804",
+ "written_utc": "2026-12-22T06:51:43Z"
 }

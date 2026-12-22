@@ -15224,6 +15224,14 @@
    "src_commit": "478d75b+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-14"
+  },
+  "a9c48b69c17046ec8caadb451a53095a9397854bfbb9773886e8986e59c70fa2": {
+   "ja": "公表元が訂正（30日までに回答なし）",
+   "en": "Corrected by the publishing agency (no response within 30 days)",
+   "src": "publish/findings.json",
+   "src_commit": "b3ffb8e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
   }
  }
 }

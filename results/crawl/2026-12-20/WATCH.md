@@ -1,0 +1,23 @@
+# 入口のページ（2026-12-20）
+
+- hanzai_hakusho（犯罪白書の版の一覧（Web 版と全文 PDF））：型に合うリンク 67、MANIFEST にない 57、前回からの新規 0
+- saihan（再犯防止推進白書の版の一覧）：型に合うリンク 9、MANIFEST にない 9、前回からの新規 0
+- seishin630（630調査の資料の一覧（?v= の版の番号も見る））：型に合うリンク 65、MANIFEST にない 5、前回からの新規 0
+- jisatsu（自殺の統計（各年））：型に合うリンク 12、MANIFEST にない 0、前回からの新規 0
+- kyosei（矯正統計（e-Stat、年の一覧））：型に合うリンク 20、MANIFEST にない 20、前回からの新規 0
+- kensatsu（検察統計（e-Stat、年の一覧））：型に合うリンク 20、MANIFEST にない 20、前回からの新規 0
+- keisatsu（犯罪統計（e-Stat））：型に合うリンク 17、MANIFEST にない 17、前回からの新規 1
+  - 新着 令和８年１～11月犯罪統計 [1件] 1件 公開（更新）日 2026-12-16　https://www.e-stat.go.jp/stat-search/files?toukei=00130001&tstat=000001251541&page=1
+- npa（警察庁の報道発表）：型に合うリンク 9、MANIFEST にない 9、前回からの新規 1
+  - 令和８年中の月別自殺者数について（11月末の暫定値）　https://www.npa.go.jp/news/release/2026/20261211002.html
+- mhlw（厚労省の報道発表）：型に合うリンク 3、MANIFEST にない 3、前回からの新規 0
+- mhlw_toukei（厚労省の最近公表の統計）：型に合うリンク 98、MANIFEST にない 98、前回からの新規 0
+- mext（文科省の報道発表）：型に合うリンク 7、MANIFEST にない 7、前回からの新規 0
+- estat_new（e-Stat の新着）：型に合うリンク 5、MANIFEST にない 5、前回からの新規 2
+  - 人口動態調査　https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450011
+  - 福祉行政報告例　https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450046
+- moj（法務省 白書・統計）：型に合うリンク 3、MANIFEST にない 3、前回からの新規 0
+- moj_hogo_kensho（保護局の効果検証の一覧）：型に合うリンク 8、MANIFEST にない 1、前回からの新規 0
+- moj_kyosei_kensho（矯正研修所 効果検証センター）：型に合うリンク 20、MANIFEST にない 0、前回からの新規 0
+- moj_kyosei_koukai（矯正局の各種公表資料）：型に合うリンク 9、MANIFEST にない 3、前回からの新規 0
+- shibo_jirei（こども虐待による死亡事例等の検証結果）：型に合うリンク 6、MANIFEST にない 0、前回からの新規 0

@@ -124,9 +124,16 @@
    "sources": 8562,
    "changed": 0,
    "records": 68
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "週1回の巡回",
+   "sources": 8564,
+   "changed": 0,
+   "records": 69
   }
  ],
  "interval_days": 7,
- "next": "2026-12-20",
+ "next": "2026-12-27",
  "active": true
 }
