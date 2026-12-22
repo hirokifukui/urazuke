@@ -2624,6 +2624,142 @@
    "src_commit": "b3ffb8e+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-22"
+  },
+  "40b2f860df3152ee2f15709db84d9a76dedfbbbfc5e5e2523c5cc694090d852a": {
+   "ja": "警察庁「ストーカー行為等の規制等の在り方に関する有識者検討会」第1回 資料3（令和8年10月）",
+   "en": "National Police Agency, \"Expert Panel on the Regulation of Stalking and Related Acts\", 1st meeting, Material 3 (October 2026)",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "21296752afe72e9a922f2603481a05fcbdeddd9eeb26722cc18cc8f8b19791ae": {
+   "ja": "こども家庭庁「予防のためのこどもの死亡検証体制整備モデル事業」事業実績のまとめ（令和6年度）",
+   "en": "Children and Families Agency, \"Model Project for Establishing Child Death Review Systems for Prevention\", Summary of Project Results (FY2024)",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "ba63de15be58b05fb646c5f205c3014e53cd8532b6ee226eb27cb500b5eb1654": {
+   "ja": "週刊TAKAPI",
+   "en": "Weekly TAKAPI",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "d78db03ef805cae41383c370d05a1916f003a776bddaa5f8d81be1e958193f4e": {
+   "ja": "事業実績のまとめ（令和6年度）2.4.1",
+   "en": "Summary of Project Results (FY2024) 2.4.1",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "52c73e5bbc253a9d4000f6da747c02c64f656e57a9a691f7b1e04d10e399f3af": {
+   "ja": "同 表7 令和6年における同意取得状況",
+   "en": "Same document, Table 7: Status of Consent Obtained in 2024",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "35e6d4d4afed63026280c9dfed3993a20bc02b48fbe17fbb32d8bb00f2d4d5c2": {
+   "ja": "24頁",
+   "en": "p. 24",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "7cf2596ae9210f9783065a42ea28ec4465b1e036406a37d7b19f5d68c15f3301": {
+   "ja": "説明 157件・同意 87件を本文の数として書き、表7の同意 87件と死因別の内訳の和 98件の差 11件を書く。",
+   "en": "Give explanation 157 cases and consent 87 cases as the figures in the main text, and state the difference of 11 between the 87 consents in Table 7 and the sum of the breakdown by cause of death, 98.",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "dc434a140ea4052cdf4e1ed6c629a31910fd94f3c44ae141fdb26f35037fc168": {
+   "ja": "令和6年に説明が実施できた件数は 157例、同意が得られたのは 87例。表7の同意 87件に対し、同じ行の死因の内訳の和は 98件（記録 CD-A1）。",
+   "en": "In 2024, explanations could be given in 157 cases, and consent was obtained in 87 cases. Against the 87 consents in Table 7, the sum of the breakdown by cause of death in the same row is 98 (record CD-A1).",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "a5d333154bb3aa0378991014b5e0f72f03f31e3888e8e81d5322bfd399e4341b": {
+   "ja": "こども家庭庁が事業実績のまとめを公表",
+   "en": "The Children and Families Agency publishes the summary of project results",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "17d9de9f4e47e1d5d4141e0b0ca9e0478e53dfbf03a79877387051a923e6fa0f": {
+   "ja": "エス・ピー・ネットワーク（危機管理トピックス）",
+   "en": "S.P. Network (Crisis Management Topics)",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "c961446fc77305c85a3b29f25dbe81754ae2459cd5478eb91b01c6a75e5d22df": {
+   "ja": "有識者検討会 第1回 資料3（警察庁）",
+   "en": "Expert Study Group, 1st meeting, Document 3 (National Police Agency)",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "5d03bb29ee099191536f03dac6af51548d365318620ab6f4876e11418bc8ac18": {
+   "ja": "同 注",
+   "en": "Same, note",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "d8abaa8e7bbb2ba3bb6540af83b1bfa8eaeff90941811facc8ac9cead59c3f46": {
+   "ja": "検討会の資料3の課題の文（6,548人のうち497人がその後再発、大多数はその後行うことはない）を写し、「再発*」の注の文（期間中・同一被害者・罪に当たる行為に限る）を載せていない。",
+   "en": "Copies the issue statement in Document 3 of the study group (of 6,548 persons, 497 subsequently had a recurrence; the great majority do not subsequently do so), but does not include the text of the note on 'recurrence*' (limited to the period of the order, the same victim, and acts constituting an offence).",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "fdf41e053be070a2c2095b7178b03cb18d9c9c122a254b58203ec50a13214128": {
+   "ja": "497人（7.6％）を「再び同法の違反行為をしていた」と書き、注にある禁止命令等の期間中・同一の被害者という範囲を書かない。",
+   "en": "Writes that 497 persons (7.6%) 'had again committed violations of the same Act', and does not state the scope given in the note: during the period of the prohibition order etc. and against the same victim.",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "1f728fb3fb66f2f261942a43d0052ce56edbae37326e7c231ce2628e151be4c6": {
+   "ja": "令和4年7月から令和7年6月までに禁止命令等を受けた者 6,548人のうち 497人（約7.6％）が「その後再発*」。同じ頁の注は、再発を、禁止命令等の期間中に、同一の被害者に対し、ストーカー規制法の罪に当たる行為をした場合に限る（記録 ST-C1）。",
+   "en": "Of the 6,548 persons who received prohibition orders etc. between July 2022 and June 2025, 497 (about 7.6%) 'subsequently had a recurrence*'. The note on the same page limits recurrence to cases where, during the period of the prohibition order etc., the person committed an act constituting an offence under the Stalker Regulation Act against the same victim (record ST-C1).",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "a256a794e58d9d5b109ffee2348edef227efed80d4cb18f4aba9f238474ab00a": {
+   "ja": "有識者検討会 第1回の資料3を公表",
+   "en": "Document 3 of the 1st meeting of the Expert Study Group published",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
+  },
+  "d78a052c2ebfb68551d23e72886955a2b6928bb93433accf5c3d1678a474f527": {
+   "ja": "有識者検討会が報告書を公表",
+   "en": "Expert Study Group publishes its report",
+   "src": "publish/citations.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-22"
   }
  }
 }

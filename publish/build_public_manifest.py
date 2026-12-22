@@ -25,13 +25,14 @@ for dp, dn, fn in os.walk('data/raw'):
                     if 'kyoi/' in line: continue
                     w.write(line)
             if dst not in pub: pub.append(dst)
+# 除外の一覧を先に書く（その sha256 が PUBLIC_FILES.tsv に入るため。2026-12-22）
+with open('publish/EXCLUDED_FILES.tsv', 'w') as w:
+    w.write('path\t理由\n')
+    for p in sorted(exc): w.write(f'{p}\t個人名を含みうる資料、またはキャッシュ\n')
+    w.write('data/raw/**\t原データは再配布しない（取得元 URL と sha256 を source_manifests/ で公開）\n')
 with open('publish/PUBLIC_FILES.tsv', 'w') as w:
     w.write('path\tbytes\tsha256\n')
     for p in sorted(set(pub)):
         if p.endswith('PUBLIC_FILES.tsv'): continue
         w.write(f'{p}\t{os.path.getsize(p)}\t{sha(p)}\n')
-with open('publish/EXCLUDED_FILES.tsv', 'w') as w:
-    w.write('path\t理由\n')
-    for p in sorted(exc): w.write(f'{p}\t個人名を含みうる資料、またはキャッシュ\n')
-    w.write('data/raw/**\t原データは再配布しない（取得元 URL と sha256 を source_manifests/ で公開）\n')
 print('public', len(set(pub)), 'excluded', len(exc))
