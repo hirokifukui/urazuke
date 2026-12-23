@@ -15232,6 +15232,14 @@
    "src_commit": "b3ffb8e+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-22"
+  },
+  "ed65fb2303ded66f51bdd4f9c494f1bdf3a34125f3dbaf13f649e537460193d3": {
+   "ja": "期限までに回答なし",
+   "en": "No response by the deadline",
+   "src": "publish/findings.json",
+   "src_commit": "b375145+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-23"
   }
  }
 }

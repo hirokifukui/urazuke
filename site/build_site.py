@@ -741,7 +741,7 @@ page('overview.html', '統計', f"""
 {STAGES}{_cite_branch()}
 <h2 class="tierh">確かめたこと</h2>{VERIFIED}
 <h2 class="tierh">記録</h2>{RECS}{TIERS}
-<div class="nums lead"><div><b>{NSTAT_IN}</b><span>検証した統計（重点領域）</span></div><div><b>{len(INSCOPE)}</b><span>記録（発見）</span></div><div><b>{d2}</b><span>別系統の検証で支持</span></div><div><b>{NS[1]}</b><span>照会中</span></div></div>
+<div class="nums lead"><div><b>{NSTAT_IN}</b><span>検証した統計（重点領域）</span></div><div><b>{len(INSCOPE)}</b><span>記録（発見）</span></div><div><b>{d2}</b><span>別系統の検証で支持</span></div><div><b>{len(F) - NS[0]}</b><span>照会した記録</span></div></div>
 <h2 class="sub">検証のために取得・保存している資料</h2><div class="nums big"><div><b>{SC['numeric_cells']/1e4:,.0f}万</b><span>数値セル（取得した表に含まれる数値の個数）</span></div><div><b>{SC['files']:,}</b><span>取得した資料ファイル</span></div><div><b>{SC['pdf_pages']:,}</b><span>PDF の頁</span></div><div><b>{SC['bytes']/1e9:.1f} GB</b><span>資料の総量</span></div></div>
 <p class="muted">上の数は取得した資料の規模で、すべてを個別に照合した数ではありません。数え方は<a href="data.html#scope">データ</a>に書いています。取得元の URL・sha256・取得日時の一覧（MANIFEST の {NSRC:,} 行）も公開します。数の違い（行・URL の種類・手元のファイル）は<a href="data.html#scope">データ</a>に書いています。個人名を含みうる資料は数えていません。</p>
 
@@ -873,7 +873,7 @@ for f in F:
 <dt>撤回の条件</dt><dd>{e(f['撤回の条件'])}</dd>
 <dt>照会先</dt><dd>{e(f['照会先'])}　<a href="../inquiries.html#{qanchor(f)}">照会文</a></dd><dt>照会の状態</dt><dd>{e(f['照会'])}</dd>{('<dt>照会の送付</dt><dd>' + e(f['照会方法']) + ('。配達 ' + e(f['配達日']) if f.get('配達日') else '') + '</dd>') if f.get('照会方法') else ''}</dl></div>
 {CV.block(f['id'], 'ja')}
-{setblock(f)}{revblock(f)}<h2>回答</h2><p class="muted">{'まだ照会していません（公開の日の照会の後に記録になったため、追加の照会を送ります）。' if f['照会'].startswith('未照会') else ('照会日 ' + f.get('照会日', '') + '。' + ('照会への回答はありません。' if f['決着']['回答'] != 'あり' else '') if f.get('決着') else '照会中です（照会日 ' + f.get('照会日', '') + '、回答の期限の目安 ' + f.get('期限', '') + '）。')}回答があれば、手を加えずに全文をここに載せ、論評は付けません。回答が記録の誤りを示した場合は、記録を訂正または撤回します。</p>
+{setblock(f)}{revblock(f)}<h2>回答</h2><p class="muted">{'まだ照会していません（公開の日の照会の後に記録になったため、追加の照会を送ります）。' if f['照会'].startswith('未照会') else ('照会日 ' + f.get('照会日', '') + '。' + ('照会への回答はありません。' if f['決着']['回答'] != 'あり' else '') if f.get('決着') else ('照会日 ' + f.get('照会日', '') + '。期限の目安（' + f.get('期限', '') + '）までに、照会への回答は届いていません。') if f['照会'].startswith('期限までに回答なし') else ('照会日 ' + f.get('照会日', '') + '。回答日 ' + f.get('回答日', '') + '。') if f['照会'].startswith('回答あり') else '照会中です（照会日 ' + f.get('照会日', '') + '、回答の期限の目安 ' + f.get('期限', '') + '）。')}回答があれば、手を加えずに全文をここに載せ、論評は付けません。回答が記録の誤りを示した場合は、記録を訂正または撤回します。</p>
 {sens(f)}<h2>経過</h2><ul>{hist(f)[0]}</ul>""")
 # ---- 統計
 def _row(s):
@@ -901,7 +901,12 @@ by = {}
 for f in F:
     if not f['照会'].startswith('未照会'): by.setdefault((_bureau(f['照会先']) + ('（追加の照会 ' + f['照会日'] + '）' if f.get('照会日') and f['照会日'] != SENT['date'] else '')), []).append(f)
 _pend = [f['id'] for f in F if f['照会'].startswith('未照会')]
-st = ''.join(f'<tr><td>{e(k)}</td><td>{len(v)}</td><td>照会中</td><td>{v[0]["期限"]}</td></tr>' for k, v in by.items())
+def _qst(v, en=False):
+    L = {'wait': ('照会中', 'Inquiry pending'), 'ans': ('回答あり', 'Response received'), 'fix': ('回答なしで訂正', 'Corrected without a response'), 'late': ('期限までに回答なし', 'No response by the deadline')}
+    c = {}
+    for f in v: c[resp_kind(f)] = c.get(resp_kind(f), 0) + 1
+    return ('; ' if en else '、').join(L[k][en] + ('' if len(c) == 1 else f' {n}') for k, n in c.items())
+st = ''.join(f'<tr><td>{e(k)}</td><td>{len(v)}</td><td>{_qst(v)}</td><td>{v[0]["期限"]}</td></tr>' for k, v in by.items())
 if _pend: st += f'<tr><td>追加の照会（送付前）</td><td>{len(_pend)}</td><td>未照会</td><td>—</td></tr>'
 page('inquiries.html', '照会', f"""<h1>照会</h1><p class="muted">照会と同時に「照会中」として公開し、回答は全文を載せます（担当職員の氏名・個人の連絡先などは省きます）。照会から30日を目安に、回答の有無を記録に記します。照会の後に記録の根拠の資料が取得元で差し替えられ、引用した箇所が変わった場合は、照会の状態に「資料の改訂あり」と添え、前後の箇所と差し替え前の写しを記録のページに載せます（差し替えの理由は判断しません）。</p>
 <table><tr><th>照会先</th><th>項目</th><th>状態</th><th>期限</th></tr>{st}</table><h2>照会文（{SENT['date']} 送付。追加の照会はその日付）</h2>{iq}""")
@@ -1053,7 +1058,7 @@ page_en('overview.html', 'Statistics', f"""
 {STAGES_EN}{_cite_branch(True)}
 <h2 class="tierh">What was confirmed</h2>{VERIFIED_EN}
 <h2 class="tierh">Records</h2>{RECS_EN}{TIERS_EN}
-<div class="nums lead"><div><b>{NSTAT_IN}</b><span>statistics verified (focus areas)</span></div><div><b>{len(INSCOPE)}</b><span>records (findings)</span></div><div><b>{d2}</b><span>supported by an independent model</span></div><div><b>{NS[1]}</b><span>inquiries pending</span></div></div>
+<div class="nums lead"><div><b>{NSTAT_IN}</b><span>statistics verified (focus areas)</span></div><div><b>{len(INSCOPE)}</b><span>records (findings)</span></div><div><b>{d2}</b><span>supported by an independent model</span></div><div><b>{len(F) - NS[0]}</b><span>records inquired about</span></div></div>
 <h2 class="sub">Sources fetched and stored for verification</h2><div class="nums big"><div><b>{SC['numeric_cells']/1e6:,.1f} million</b><span>numeric cells (numbers contained in the fetched tables)</span></div><div><b>{SC['files']:,}</b><span>source files fetched</span></div><div><b>{SC['pdf_pages']:,}</b><span>PDF pages</span></div><div><b>{SC['bytes']/1e9:.1f} GB</b><span>total size of sources</span></div></div>
 <p class="muted">These figures describe the size of the fetched sources, not the number of values individually checked. How they are counted is described under <a href="data.html#scope">Data</a>. A list of source URLs, sha256 hashes and fetch times ({NSRC:,} entries) is also published. Sources that may contain personal names are not counted.</p>
 <h2>Browse by statistic</h2><div class="grid3">{boxes_en}</div>
@@ -1176,7 +1181,7 @@ for f in F:
 <dt>Withdrawal condition</dt><dd>{inline(ftr(f, '撤回の条件'))}</dd>
 <dt>Addressee of inquiry</dt><dd>{inline(ftr(f, '照会先'))}　<a href="../../inquiries.html#{qanchor(f)}">inquiry letter (Japanese only)</a></dd><dt>Inquiry status</dt><dd>{inline(ftr(f, '照会'))}</dd></dl></div>
 {CV.block(f['id'], 'en', lambda x, _i=f['id']: T(x, CV.SRC, 'cit-' + _i))}
-{setblock(f, en=True)}<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else (('Inquiry sent ' + f.get('照会日', '') + '. ' + ('' if f['決着']['回答'] == 'あり' else 'No response to the inquiry.')) if f.get('決着') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').')} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
+{setblock(f, en=True)}<h2>Response</h2><p class="muted">{'No inquiry sent yet (this record was added after the inquiries of the publication day; a further inquiry will be sent).' if f['照会'].startswith('未照会') else (('Inquiry sent ' + f.get('照会日', '') + '. ' + ('' if f['決着']['回答'] == 'あり' else 'No response to the inquiry.')) if f.get('決着') else ('Inquiry sent ' + f.get('照会日', '') + '. No response had arrived by the deadline (' + f.get('期限', '') + ').') if f['照会'].startswith('期限までに回答なし') else ('Inquiry sent ' + f.get('照会日', '') + '. Response received ' + f.get('回答日', '') + '.') if f['照会'].startswith('回答あり') else 'Inquiry pending (sent ' + f.get('照会日', '') + '; response expected by ' + f.get('期限', '') + ').')} Any response will be published here in full, unedited and without comment. If a response shows the record to be wrong, the record will be corrected or withdrawn.</p>
 {sens(f, True)}<h2>History</h2><ul>{hist(f, True)[0]}</ul>""")
 # 統計
 def _row_en(s):
@@ -1191,7 +1196,7 @@ for s, n, o, path, p in STATS:
 <h2>Records</h2><ul>{recs or f'<li class="muted">{inline(T(CHK[s], SRC_S, "chk")) if CHK.get(s) else "Under verification; no published records"}</li>'}</ul>{vtab_en(s)}
 <h2>Working notes</h2><div class="box"><p><b>These are working notes that have not been through the refutation check. Please do not cite them as records.</b> They include candidates, unconfirmed discrepancies and withdrawn inferences, so they are kept in the public repository, not on the site (Japanese only): <a href="https://github.com/hirokifukui/urazuke/blob/main/{path}"><code>{path}</code></a>. Checks that agreed are listed in the table of checks above.</p></div>""")
 # 照会（照会文は日本語だけ）
-st_en = ''.join(f'<tr><td>{inline(T(k, SRC_F, "inq"))}</td><td>{len(v)}</td><td>Inquiry pending</td><td>{v[0]["期限"]}</td></tr>' for k, v in by.items())
+st_en = ''.join(f'<tr><td>{inline(T(k, SRC_F, "inq"))}</td><td>{len(v)}</td><td>{_qst(v, True)}</td><td>{v[0]["期限"]}</td></tr>' for k, v in by.items())
 page_en('inquiries.html', 'Inquiries', f"""<h1>Inquiries</h1><p class="muted">Each inquiry is published as “inquiry pending” when it is sent, and responses are published in full, omitting only staff names, personal contact details and details that could identify third parties. Whether a reply was received is noted in the record about 30 days after the inquiry.</p>
 <table><tr><th>Addressee</th><th>Items</th><th>Status</th><th>Deadline</th></tr>{st_en}</table><h2>Inquiry letters (sent {SENT['date']})</h2><p>The inquiry letters are addressed to Japanese government bodies and are written in Japanese only. See the <a href="../inquiries.html" lang="ja" hreflang="ja">Japanese page</a>.</p><p>If, after an inquiry, a source behind a record is replaced at its origin and the quoted passage changes, the inquiry status is marked “source revised”, and the record page shows the passage before and after and a pre-revision copy (Wayback Machine) where available. We do not judge the reason for the revision.</p>""")
 GLO_EN = f'<h2 id="glossary">Glossary of English terms</h2><p>The English version is a translation; the Japanese is authoritative. The following renderings are fixed and used on every English page. Words that attribute intent (cover-up, manipulation, falsification, concealment and the like) are not used in English either. Translations of the names of statistics and agencies are in <code>translate/glossary.tsv</code>.</p>{glo_table(True)}'

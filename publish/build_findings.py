@@ -238,6 +238,11 @@ for f in F:
     _d0, _dl = f.get('照会日') or (_SENT or {}).get('date'), f.get('期限') or (_SENT or {}).get('deadline')   # 2026-11-29：全体の照会日ではなく、記録ごとの照会日・期限と比べる（追加の照会の記録で日付がずれていた）
     if _d0 and f['照会'].startswith('照会中') and any(r['quote_changed'] and r['detected'] >= _d0 for r in f['改訂']):
         f['照会'] = ('期限までに回答なし・資料の改訂あり' if _dl and _dtm.date.today().isoformat() > _dl else '照会中・資料の改訂あり')
+# 回答と期限切れ（2026-12-23）：回答は publish/replies.tsv（id・日付）に行があるもの。期限を過ぎて回答の行がなければ「期限までに回答なし」。
+_RP = {r['id']: r['日付'] for r in csv.DictReader(open('publish/replies.tsv', encoding='utf-8'), delimiter='\t')} if os.path.exists('publish/replies.tsv') else {}
+for f in F:
+    if f['id'] in _RP: f['照会'] = '回答あり'; f['回答日'] = _RP[f['id']]
+    elif f['照会'] == '照会中' and f.get('期限') and _dtm.date.today().isoformat() > f['期限']: f['照会'] = '期限までに回答なし'
 # 決着（publish/settled.tsv。2026-11-29）：公表元が記録の箇所を直した（回答の有無を問わない）と LLM の段が資料で確かめた記録。
 # 列：id・日付（直ったことを検出した日）・決着（公表元が訂正）・回答（あり／なし）・説明（何がどう直ったか。資料の引用だけ）。ここに行があれば照会の状態をこれで置き換える。
 _SE = _json.load(open('publish/settled_evidence.json', encoding='utf-8')) if os.path.exists('publish/settled_evidence.json') else {}
