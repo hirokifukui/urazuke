@@ -1,0 +1,93 @@
+# 検討会・審議会の資料（2026-12-27）
+- 入口 8、見つかった PDF 1763、新しいもの 81、取得 60、エラー 79
+
+- moj｜法制審議会ー刑事法（犯罪被害者関係）部会｜法制審議会開催予定表（令和９年１月）｜https://www.moj.go.jp/content/001479029.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜注意事項［99KB］｜https://www.mhlw.go.jp/content/11400000/001782633.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜□別添１「義肢等補装具専門家会議」開催要綱［102KB］｜https://www.mhlw.go.jp/content/11400000/001782630.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜□別添２「義肢等補装具専門家会議」参集者名簿［44KB］｜https://www.mhlw.go.jp/content/11400000/001782631.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0526a-1.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0519-1a.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0519-1b.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0519-1c.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0519-1d.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0519-1e.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0512-1a.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/05/dl/k0512-1b.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0421-1a.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0421-1b.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0421-1c.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0421-1d.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0421-1e.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0421-1f.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1a.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1b.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1c.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1d.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1e.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1f_0001.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1f_0002.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1f.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1g.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1h.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1i.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1j_0001.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1j_0002.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1j.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1k_0001.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1k_0002.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1k_0003.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1k.pdf
+- mhlw｜児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0414-1l.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1a_1.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1a_2.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1a_3.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1a_4.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1a.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1b.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1c.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1d.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1e.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1f.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1g.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1h.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1i.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1j_1.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1j_2.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1j.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0406-1k.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0401-1a.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0401-1b.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0401-1c_1.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0401-1c_2.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0401-1c_3.pdf
+- mhlw｜児童部会児童虐待等要保護事例の検証に関する専門委員会｜PDF｜https://www.mhlw.go.jp/seisaku/kaigi/2010/04/dl/k0401-1c.pdf
+- エラー：moj 第１４回国際連合犯罪防止刑事司法会議（京都コングレス） HTTPError
+- エラー：moj 第１４回国際連合犯罪防止刑事司法会議（京都コングレス） HTTPError
+- エラー：moj 第１４回国際連合犯罪防止刑事司法会議（京都コングレス） HTTPError
+- エラー：moj 法制審議会ー刑事法（犯罪被害者関係）部会 HTTPError
+- エラー：moj 「地域再犯防止推進モデル事業」（再犯防止等推進調査地方公共団体委託事業）の平成31年度開始分の公募について HTTPError
+- エラー：moj 地域再犯防止推進モデル事業（第２次公募）の委託先の選定結果を公表します。 HTTPError
+- エラー：moj 地域再犯防止推進モデル事業（第１次公募）の委託先の選定結果を公表します。 HTTPError
+- エラー：moj 「地域再犯防止推進モデル事業」（再犯防止等推進調査地方公共団体委託事業）の第２次公募について HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会社会的養護専門委員会被措置児童等虐待事例の分析に関するワーキンググループ HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError
+- エラー：mhlw 児童部会児童虐待防止のための親権の在り方に関する専門委員会 HTTPError

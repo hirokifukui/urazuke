@@ -1752,6 +1752,22 @@
    "src_commit": "17ed164+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-14"
+  },
+  "5cfad4634072bf28b8c810359ed07d17597a48c17dccb0baf076d0af1067b0cd": {
+   "ja": "推移の表の版間（当初の版と令和7年度版を含む、式 4,571、不一致は説明のある改訂だけ）、状況の表の内訳（令和4〜7年度、式 24、不一致 1：令和7年度の刑事告発の内訳の件数の和 166 と児童生徒性暴力等の人数 168。単位が件数と人数で違う）、資料の表題の版間（MK-L1）、令和6年度の差し替え後の資料と概要・結果のページの値（MK-U1）、令和4年度の公表の取組状況の中身の集計（作業ノート）、免許失効データベースの登録件数（MK-L2）",
+   "en": "Between editions of the trends table (including the original edition and the FY2025 edition (Reiwa 7); 4,571 equations; the only mismatches are revisions with an explanation), the breakdown in the status table (FY2022 to FY2025; 24 equations; 1 mismatch: for FY2025, the sum of the breakdown of criminal complaints, 166 cases, and the number of persons for sexual violence etc. against children and students, 168. The units differ: cases and persons), the document titles between editions (MK-L1), the values in the replaced FY2024 documents and on the summary and results pages (MK-U1), a tally of the contents of the status of publication efforts for FY2022 (working notes), and the number of entries registered in the licence revocation database (MK-L2)",
+   "src": "site/build_site.py",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "e745c468985f70a9aa4f1d00504e75bd4f1a0d74a93bc7a48279e71e13e8b9c5": {
+   "ja": "GY-Q1 の要旨は「速報値と確定値の差の理由は、速報・確定値・訂正予定の資料に書かれていない。計上方法の変更の有無を確かめたい」としていた。確定値の公表時（令和6年9月24日）の厚生労働省の報道発表資料の別紙は、一部の地方自治体が児童虐待相談に該当しない事案（非該当事案）まで含めた数字を計上していたこと（注１）と、訂正作業の後に公表したことを書いていた。記録の撤回の条件（確定値の公表資料に減少の理由が書かれていた場合）に当たる。この報道発表資料を取得していなかった（取得していたのは同じ日の結果の概要と統計表）。元の主張を取り下げ、報道発表資料の記載と、4,327件のうち非該当事案の除外による分は資料から決まらないことに書き直した（R088 Q2 で支持）。引かれ方の候補の記事（2024-09-25）から見つけた。照会の文面と照会日（2026-11-20）は記録に残す。",
+   "en": "The summary of GY-Q1 stated: \"The reason for the difference between the preliminary figures and the final figures is not stated in the preliminary release, the final figures, or the materials on the planned correction. We want to confirm whether there was a change in the counting method.\" An attachment to the Ministry of Health, Labour and Welfare press release issued when the final figures were published (24 September 2024) stated that some local governments had counted figures that included cases not falling under child abuse consultations (non-applicable cases) (Note 1), and that the figures were published after correction work. This meets the record's withdrawal condition (if the reason for the decrease was stated in the materials publishing the final figures). This press release had not been obtained (what had been obtained were the summary of results and the statistical tables from the same day). The original claim was withdrawn and rewritten to state what the press release says, and that the portion of the 4,327 cases attributable to the exclusion of non-applicable cases cannot be determined from the materials (supported in R088 Q2). This was found from an article (2024-09-25) that was a candidate for how it is cited. The text of the inquiry and the inquiry date (2026-11-20) are kept in the record.",
+   "src": "site/build_site.py",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
   }
  }
 }

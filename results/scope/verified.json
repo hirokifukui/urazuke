@@ -705,7 +705,7 @@
  },
  "gyakutai": {
   "compared": 4322,
-  "mismatched": 25,
+  "mismatched": 40,
   "explained": 0,
   "read_failures": 0,
   "checks_compare": 2,
@@ -728,7 +728,7 @@
     "label": "",
     "source": "check",
     "compared": 1080,
-    "mismatched": 25,
+    "mismatched": 40,
     "read_failures": 0,
     "explained": 0,
     "note": "児童虐待相談対応件数：速報値と確定値（自治体別）、前年度の値、増減の算術",
@@ -828,7 +828,7 @@
   ]
  },
  "jinko-dotai": {
-  "compared": 632,
+  "compared": 2178,
   "mismatched": 25,
   "explained": 25,
   "read_failures": 0,
@@ -839,7 +839,7 @@
     "check": "c1501",
     "label": "",
     "source": "check",
-    "compared": 632,
+    "compared": 2178,
     "mismatched": 25,
     "read_failures": 0,
     "explained": 25,
@@ -1476,7 +1476,7 @@
   ]
  },
  "monka-kihon": {
-  "compared": 792,
+  "compared": 973,
   "mismatched": 0,
   "explained": 0,
   "read_failures": 0,
@@ -1487,7 +1487,7 @@
     "check": "c3601",
     "label": "",
     "source": "check",
-    "compared": 236,
+    "compared": 417,
     "mismatched": 0,
     "read_failures": 0,
     "explained": 0,
@@ -1532,7 +1532,7 @@
   ]
  },
  "saihan": {
-  "compared": 3543,
+  "compared": 3544,
   "mismatched": 17,
   "explained": 8,
   "read_failures": 19,
@@ -1579,7 +1579,7 @@
     "check": "c501",
     "label": "",
     "source": "check",
-    "compared": 95,
+    "compared": 96,
     "mismatched": 2,
     "read_failures": 16,
     "explained": 2,

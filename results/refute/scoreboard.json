@@ -780,15 +780,54 @@
     "YB-A1"
    ],
    "date": "2026-12-14"
+  },
+  {
+   "round": "R086",
+   "n": 1,
+   "支持": 1,
+   "反証": 0,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "MK-U1"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "round": "R087",
+   "n": 1,
+   "支持": 1,
+   "反証": 0,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "MK-U1"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "round": "R088",
+   "n": 1,
+   "支持": 1,
+   "反証": 0,
+   "判定不能": 0,
+   "controls": 2,
+   "adopted": true,
+   "records": [
+    "GY-Q1"
+   ],
+   "date": "2026-12-28"
   }
  ],
  "total": {
-  "n": 223,
-  "支持": 142,
+  "n": 226,
+  "支持": 145,
   "反証": 18,
   "判定不能": 63,
-  "rounds": 48,
-  "rounds_adopted": 47
+  "rounds": 51,
+  "rounds_adopted": 50
  },
  "events": [
   {
@@ -2537,6 +2576,30 @@
    "q": "Q2",
    "verdict": "支持",
    "date": "2026-12-14",
+   "plain": false
+  },
+  {
+   "id": "MK-U1",
+   "round": "R086",
+   "q": "Q2",
+   "verdict": "支持",
+   "date": "2026-12-28",
+   "plain": false
+  },
+  {
+   "id": "MK-U1",
+   "round": "R087",
+   "q": "Q2",
+   "verdict": "支持",
+   "date": "2026-12-28",
+   "plain": false
+  },
+  {
+   "id": "GY-Q1",
+   "round": "R088",
+   "q": "Q2",
+   "verdict": "支持",
+   "date": "2026-12-28",
    "plain": false
   }
  ]

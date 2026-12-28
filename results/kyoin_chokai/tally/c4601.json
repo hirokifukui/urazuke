@@ -4,10 +4,10 @@
  "label": "",
  "note": "教員の懲戒処分（児童生徒性暴力等）の推移の表：和と合計、版間",
  "source": "check",
- "compared": 3702,
- "mismatched": 16,
- "explained": 16,
+ "compared": 4591,
+ "mismatched": 20,
+ "explained": 20,
  "read_failures": 0,
- "script_sha256": "7351ce6f55d0fe95a1194684c807873d873da6757ace62d0ce96be2754f15c28",
- "written_utc": "2026-11-17T12:30:18Z"
+ "script_sha256": "90baad3e7f85b3cc4a3f37c682d4055dc1ec77c1b85240e925e2f18e628fba1b",
+ "written_utc": "2026-12-28T12:06:46Z"
 }

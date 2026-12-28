@@ -15240,6 +15240,182 @@
    "src_commit": "b375145+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-23"
+  },
+  "8221aaf125502b978245edf941a9696ab30e6677fae118a37098fa5da337ee81": {
+   "ja": "教員の懲戒処分 令和6年度：差し替え後の一覧は 4,894人、概要とページの本文は 4,883人のまま",
+   "en": "Disciplinary actions against teachers, FY2024: the list after replacement gives 4,894 persons, while the summary and the body text of the page still give 4,883",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "213fb9b8c3e6a555324ab76416886208db73542485725ddbc0780d5dbf5b5e96": {
+   "ja": "値の食い違いは確定（同じ指標の資料の値）／どちらが最終の値かは要照会",
+   "en": "The disagreement between values is established (values in materials for the same indicator) / which value is final requires inquiry",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "089ec87254a858c99e734b4669edbd68e088b8d2fec8ca0cd0872385d528f636": {
+   "ja": "概要（4,883人・485人）",
+   "en": "Summary (4,883 persons, 485 persons)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "d9f2c7823f2359d46d2ffc2132a5347fcad28fd5e199731d5a8ab4d1f070ea97": {
+   "ja": "概要の更新の注",
+   "en": "Update note in the summary",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "f39a003bbb2d63318174f745ab0ea7d1e651da803321660a8ff44a35cad14794": {
+   "ja": "資料 2-1-1 合計の行（4,894）",
+   "en": "Material 2-1-1, total row (4,894)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "f81a7e5d6ecace3191a2c9cf7df4cc271bd9749967e48d300f9a669c7d6471ec": {
+   "ja": "資料 2-4-2 合計の行（492）",
+   "en": "Material 2-4-2, total row (492)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "e6b254974699f1a87d2e96daf404ea76d95a8551417563eed58631daa0e5b9fb": {
+   "ja": "資料 2-2-1 合計の行（2,510）",
+   "en": "Material 2-2-1, total row (2,510)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "750f2d367c76998addb280b6e5326d2443563eed8bb6b5b7d4b3482dd13e9390": {
+   "ja": "結果のページの本文（4,883人）",
+   "en": "Body text of the results page (4,883 persons)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "563e4f454f4e3a8abd0c6caf32562311516d508ac00dd7cf460c68fddf127315": {
+   "ja": "結果のページの本文（7,087人）",
+   "en": "Body text of the results page (7,087 persons)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "27477b32842f485546a60c6432a872b1877e6332802d7f9eab3f15e93bce4abe": {
+   "ja": "資料 1-1-2 合計の行（7,090）",
+   "en": "Material 1-1-2, total row (7,090)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "16c1f6352c4adb880fb7e3617497293429e06a22403e818c0bc916df791dccea": {
+   "ja": "令和7年度の概要（令和6年度 485人）",
+   "en": "FY2025 summary (FY2024: 485 persons)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "26a313da8c0b215ca58f05a37d4344c270ceccb7bf68012c48ecad4ec31e5c46": {
+   "ja": "令和7年度の結果のページの本文（令和6年度 4,894人）",
+   "en": "Body text of the FY2025 results page (FY2024: 4,894 persons)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "f7a034301a6c1e9e97fb9b519f968862abf3bf4727b3c56befb7c6834a10251d": {
+   "ja": "令和6年度の調査結果のページで、資料の一部が 2026-12-18 付のファイルに差し替わった。差し替え後の資料 2-1-1（懲戒処分等の状況一覧）の合計の総計は 4,894、2-4-1（不適切な指導等）の発生件数の合計と 2-4-2 の合計の総計は 492、2-2-1（交通違反・交通事故）の合計の総計は 2,510。令和6年度の調査結果（概要）の4頁は、懲戒処分等を受けた教育職員を 4,883人、不適切指導を 485人、表の交通違反・交通事故の令和6年度の総計を 2,506 と書き、令和6年度の結果のページの本文も 4,883人・485人と書く。精神疾患による病気休職者数は、令和6年度の概要の2頁と資料 1-1-2 の合計が 7,090、令和6年度の結果のページの本文が 7,087人。令和6年度の概要の2頁に「※数値に更新があったため令和８年12月21日更新（下線部）」とあり、4頁に同じ注はない。令和7年度の調査結果（概要）の4頁は、本文で令和6年度の不適切指導を 485人と書き、同じ頁の表では令和6年度の不適切指導の総計を 492、交通違反・交通事故を 2,510、合計を 4,894 とする。令和7年度の結果のページの本文も、令和6年度を不適切指導 485人、懲戒処分等 4,894人と書く。免職・停職・減給・戒告の人数はどの資料でも同じで、差は訓告等の欄にある（交通 4＋不適切指導 7＝全体 11）。差し替え前の資料（2025-12-17 付）の総計は 4,883・485・2,506 で、令和6年度の概要と同じだった。どの値がいつ変わったかを示す対照表・正誤表は資料にない。",
+   "en": "On the FY2024 survey results page, some of the materials were replaced with files dated 2026-12-18. In the replaced materials, the grand total of the total row of Material 2-1-1 (list of disciplinary actions etc.) is 4,894; the grand total of the total for the number of occurrences in 2-4-1 (inappropriate guidance etc.) and the grand total of the total row of 2-4-2 are 492; and the grand total of the total row of 2-2-1 (traffic violations and traffic accidents) is 2,510. Page 4 of the FY2024 survey results (summary) states that 4,883 education personnel received disciplinary actions etc. and 485 for inappropriate guidance, and gives 2,506 as the FY2024 grand total for traffic violations and traffic accidents in its table; the body text of the FY2024 results page also states 4,883 persons and 485 persons. For the number of staff on sick leave due to mental illness, page 2 of the FY2024 summary and the total of Material 1-1-2 give 7,090, and the body text of the FY2024 results page gives 7,087 persons. Page 2 of the FY2024 summary carries the note \"*Updated on 21 December 2026 because figures were updated (underlined parts)\"; page 4 has no such note. Page 4 of the FY2025 survey results (summary) states in its text that inappropriate guidance in FY2024 was 485 persons, while the table on the same page gives the FY2024 grand total for inappropriate guidance as 492, for traffic violations and traffic accidents as 2,510, and the total as 4,894. The body text of the FY2025 results page also states, for FY2024, 485 persons for inappropriate guidance and 4,894 persons for disciplinary actions etc. The numbers for dismissal, suspension, pay cut and official reprimand are the same in all materials; the difference lies in the column for admonitions etc. (traffic 4 + inappropriate guidance 7 = overall 11). The grand totals in the materials before replacement (dated 2025-12-17) were 4,883, 485 and 2,506, the same as in the FY2024 summary. The materials contain no comparison table or errata showing which values changed and when.",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "051126407aa1bc43f88bb1bd32e583366e1b522507f7c84849477b65d7d824e2": {
+   "ja": "公立学校教職員の人事行政状況調査（文部科学省）令和6年度（2026-12-18 付の資料の差し替え後）・令和7年度",
+   "en": "Personnel Administration Survey of Public School Staff (discipline, sexual offences etc.) (Ministry of Education, Culture, Sports, Science and Technology), FY2024 (after the replacement of materials dated 2026-12-18) and FY2025",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "9879db1147019b03c7e9ed4b87c33caf40920f0857eee839716c2344a69aeec9": {
+   "ja": "別系統で支持（R087 Q2。R086 Q2 で支持の後、令和7年度の資料の箇所を足して書き直した）",
+   "en": "Supported by an independent model (R087 Q2. After being supported in R086 Q2, rewritten to add the passages in the FY2025 materials)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "f3838838c6da9a0a3e3ea6b02598c4b01eb883ee53f3274e9885f53a5bd48fb5": {
+   "ja": "485人・4,883人・2,506・7,087人が、492・4,894・2,510・7,090 と別の範囲（集計対象・時点）であることを示す記述、または概要・結果のページの値の更新が確認された場合。",
+   "en": "If a statement is found showing that 485 persons, 4,883 persons, 2,506 and 7,087 persons cover a different scope (aggregation target or point in time) from 492, 4,894, 2,510 and 7,090, or if an update of the values in the summary or on the results page is confirmed.",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "eb457da8613f3cf3b90fc26626edbee7b4279686009ecaf7b18168b166ca8910": {
+   "ja": "数値と経緯の記載は確定（確定値の公表時の報道発表資料）／4,327件のうち非該当事案の除外による分は資料から決まらない",
+   "en": "The figures and the account of the background are established (press release at publication of the final figures) / The portion of the 4,327 cases due to the exclusion of non-applicable cases cannot be determined from the materials",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "a5faa072bba1c932a76426147d14d426905defde195e0270d6b0688ed312d7ee": {
+   "ja": "訂正のお知らせ（令和8年12月25日）",
+   "en": "Correction notice (25 December 2026)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "1f4762820fe2053bfb7f1dc3dfc5c82e3e02d41f62c66215f70f734e402a49db": {
+   "ja": "確定値の報道発表資料（令和6年9月24日）別紙の注１",
+   "en": "Note 1 of the attachment to the press release on the final figures (24 September 2024)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "8d252f5da676afc1d0074fed7085936664889ec62ff8674801d4c01aab3c401c": {
+   "ja": "令和4年度の児童虐待相談対応件数は、速報値 219,170（こども家庭庁）から確定値 214,843（厚生労働省、令和6年9月24日）へ 4,327件減った。確定値の公表時の報道発表資料の別紙は、一部の地方自治体が記入要領において求める数値とは異なる数値を計上した報告表を報告していたこと、その例として児童虐待相談対応件数に、判定会議等により児童虐待相談に該当しない事案（非該当事案）まで含めた数字が計上されていたこと（注１）、誤りのあった地方自治体の報告表の訂正作業が終了したため公表したことを書く。注１は一例として書かれており、4,327件の差のうち非該当事案の除外による分は資料から決まらない。同じ公表の結果の概要と報告の概要には、令和4年度の訂正の経緯の記載はない（報告の概要の利用上の注意(3)は令和3年度以前について書く）。自治体別で減少の大きい6つは埼玉県 −1,641、東京都 −1,360、京都府 −521、江戸川区 −313、富山県 −180、名古屋市 −94。令和3年度以前の訂正のお知らせ（令和8年12月25日）の別紙1で、令和3年度の報告表第49は富山県が「○」（訂正あり）、埼玉県・東京都・京都府・名古屋市が「×」（誤りはあるが、当時の資料が廃棄済み又は保存資料の内容では訂正不能）。令和4年度の e-Stat の表の値は 2026-12-28 の取得でも 214,843。",
+   "en": "The number of child abuse consultations handled in FY2022 decreased by 4,327, from the preliminary figure of 219,170 (Children and Families Agency) to the final figure of 214,843 (Ministry of Health, Labour and Welfare, 24 September 2024). The attachment to the press release at publication of the final figures states that some local governments had submitted report tables recording figures different from those required by the reporting guidelines; that, as an example, the number of child abuse consultations handled had included cases judged by assessment meetings or similar to fall outside child abuse consultations (non-applicable cases) (Note 1); and that the figures were published because the work of correcting the report tables of the local governments with errors had been completed. Note 1 is given as one example, and the portion of the 4,327-case difference due to the exclusion of non-applicable cases cannot be determined from the materials. The summary of results and the summary of the report in the same publication contain no account of the background to the FY2022 correction (notes on use (3) in the summary of the report concern FY2021 and earlier). The six local governments with the largest decreases are Saitama Prefecture −1,641, Tokyo Metropolis −1,360, Kyoto Prefecture −521, Edogawa City −313, Toyama Prefecture −180 and Nagoya City −94. In Attachment 1 of the correction notice for FY2021 and earlier (25 December 2026), for report table No. 49 for FY2021, Toyama Prefecture is marked \"○\" (corrected), and Saitama Prefecture, Tokyo Metropolis, Kyoto Prefecture and Nagoya City are marked \"×\" (contains errors, but cannot be corrected because the materials of the time have been discarded or the content of the retained materials does not allow it). The value in the e-Stat table for FY2022 is 214,843 also when retrieved on 2026-12-28.",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "4fedfdcca0adf1e0969505b71d8c0d1433a4502f7a9c3080ec94f280e7528e04": {
+   "ja": "別系統で支持（R088 Q2。元の要旨「差の理由は資料に書かれていない」は、確定値の公表時の報道発表資料の別紙（注１）により撤回の条件に当たり、2026-12-28 に取り下げて書き直した。元の要旨は R027 Q6 で支持されていた）",
+   "en": "Supported by an independent model (R088 Q2. The original summary, \"the reason for the difference is not stated in the materials\", met the withdrawal condition owing to the attachment (Note 1) to the press release at publication of the final figures, and was withdrawn and rewritten on 2026-12-28. The original summary had been supported in R027 Q6)",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "16debb25150c3793baf5c236e37b3856787d598ac06318644ce725eebc78be90": {
+   "ja": "4,327件の差の内訳（非該当事案の除外による分とそれ以外）が公表資料に示された場合。",
+   "en": "If the breakdown of the 4,327-case difference (the portion due to the exclusion of non-applicable cases and the remainder) is shown in published materials.",
+   "src": "publish/findings.json",
+   "src_commit": "6283d88+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
   }
  }
 }

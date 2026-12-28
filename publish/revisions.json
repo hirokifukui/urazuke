@@ -24,5 +24,18 @@
   "before": "ページ本文：令和6年5月13日",
   "after": "（新しい版で見つからない）",
   "wayback_before": "https://web.archive.org/web/20261122092847/https://www.mlit.go.jp/report/press/joho04_hh_001301.html"
+ },
+ {
+  "id": "MK-L1",
+  "label": "令和6年度 結果のページ（資料 2-7 まで）",
+  "detected": "2026-12-27",
+  "url": "https://www.mext.go.jp/a_menu/shotou/jinji/1411820_00009.htm",
+  "file": "kyoin_chokai/pages/1411820_00009.htm",
+  "sha256_old": "5932263de267dc95c81a3b37fff611005ec11d3844c86e39d96bc22adac2a192",
+  "sha256_new": "905181c7d291012d21d5969c176292ddbff82ff4c2c19bc3903337210b9192a8",
+  "quote_changed": false,
+  "before": "ページ本文：2-7 懲戒処分に関する処分基準の内容（令和7年10月1日現在）（PDF:668KB）",
+  "after": "ページ本文：2-7 懲戒処分に関する処分基準の内容（令和7年10月1日現在）（PDF:668KB）",
+  "wayback_before": "https://web.archive.org/web/20261219204007/https://www.mext.go.jp/a_menu/shotou/jinji/1411820_00009.htm"
  }
 ]

@@ -2760,6 +2760,54 @@
    "src_commit": "b375145+uncommitted",
    "model": "claude-opus-5-5",
    "date": "2026-12-22"
+  },
+  "a40b32a4f3b8f599f1f6ca3ac5dd6b3655a316e34c764e72e3afeb06886b9289": {
+   "ja": "NPO法人ライフリンク（月刊ライフリンク）",
+   "en": "NPO Lifelink (Monthly Lifelink)",
+   "src": "publish/citations.json",
+   "src_commit": "e5bc59e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "f850e7ac5cb8d99e6cbc10a382b15cc06b763f7713155bbd4747e3ad4a2a4372": {
+   "ja": "529人・538人を、統計のある1980年以降で2年連続の過去最多として元と同じに引く。",
+   "en": "Cites the figures of 529 and 538 persons as the highest on record for two consecutive years since 1980, when statistics begin, in the same way as the source.",
+   "src": "publish/citations.json",
+   "src_commit": "e5bc59e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "857ec6871ca0c6d3e0ab930b4d7288af2720a926cec3058ebba2eb76f06505df": {
+   "ja": "確定値の報道発表資料（厚生労働省、令和6年9月24日）別紙の注１",
+   "en": "Note 1 of the attachment to the press release on the final figures (Ministry of Health, Labour and Welfare, 24 September 2024)",
+   "src": "publish/citations.json",
+   "src_commit": "e5bc59e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "5bde92748a442ac8ea79606d8531b8a02331e0bab5a9a13a7da112483c860292": {
+   "ja": "速報値 21万9,170件から確定値 21万4,843件への減少を、一部自治体の記入要領に沿わない報告の判明による再集計として書く。",
+   "en": "It states that the decrease from the preliminary figure of 219,170 cases to the final figure of 214,843 cases reflects a re-tabulation after it was found that some local governments had submitted reports that did not follow the completion guidelines.",
+   "src": "publish/citations.json",
+   "src_commit": "e5bc59e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "383f5ae5a5f18034a7173ce3fc64d8c35b7cf2e3ef61fd187a902c0cdc455e23": {
+   "ja": "R089（二つの判定者の過半の型が同じ：GPT T0／Gemini T0。組ごとに各5回の過半）",
+   "en": "R089 (the majority type of the two judges is the same: GPT T0 / Gemini T0; the majority of 5 runs for each set)",
+   "src": "publish/citations.json",
+   "src_commit": "e5bc59e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
+  },
+  "f0f13e1b7710dc28d59bda56afa5df67d825f1d6f0d1f71a9f3be7a7064c1321": {
+   "ja": "R089（二つの判定者の過半の型が同じ：GPT T4／Gemini T4。組ごとに各5回の過半）",
+   "en": "R089 (the majority type of the two judges is the same: GPT T4 / Gemini T4; majority of 5 runs each per pair)",
+   "src": "publish/citations.json",
+   "src_commit": "e5bc59e+uncommitted",
+   "model": "claude-opus-5-5",
+   "date": "2026-12-28"
   }
  }
 }
